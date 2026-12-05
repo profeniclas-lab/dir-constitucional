@@ -21,7 +21,7 @@ test('D03: quatro módulos, 28 subtópicos e 112 autorais',()=>{
  assert.equal(qs.filter(q=>q.type==='ce'&&q.answer===0).length,15);
  assert.deepEqual([...new Set(qs.map(q=>q.type))].sort(),['afirmacoes','associacao','ce','classica','lacunas','vf']);
  for(const m of mods)assert.deepEqual(getDiagnosticCards(m).map(c=>c.subtopicId),m.subtopics.map(t=>t.id));
- assert.equal(QUESTIONS.length,536);assert.equal(PENDING_MODULES.length,3);
+ assert.equal(QUESTIONS.length,620);assert.equal(PENDING_MODULES.length,0);
 });
 test('CONST-09: 16 questões por exercício; seis difíceis únicas cobrindo os cinco subtópicos em 50 sorteios',()=>{
  const m=mods[0],pool=questionsForModule(m.id);

@@ -989,7 +989,7 @@ const catalog = [
       "CONST-03",
       "CONST-10"
     ],
-    "status": "planejado",
+    "status": "disponivel",
     "legalBasis": "CF, arts. 136–144",
     "conditional": false,
     "subtopics": [
@@ -1035,7 +1035,7 @@ const catalog = [
       "CONST-06",
       "CONST-16"
     ],
-    "status": "planejado",
+    "status": "disponivel",
     "legalBasis": "CF, arts. 149, 170–232",
     "conditional": false,
     "subtopics": [
@@ -1096,7 +1096,7 @@ const catalog = [
       "CONST-17",
       "CONST-18"
     ],
-    "status": "planejado",
+    "status": "disponivel",
     "legalBasis": "Constituição estadual do RN (texto oficial e emendas)",
     "conditional": true,
     "subtopics": [

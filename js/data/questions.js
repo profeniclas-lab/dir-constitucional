@@ -1,4 +1,4 @@
-/** DIR-CONSTITUCIONAL — Fase D05: somente módulos publicados. */
+/** DIR-CONSTITUCIONAL — Fase D06: somente módulos publicados. */
 import { CONST_01_QUESTIONS } from './constitucional/const-01-questions.js';
 import { CONST_02_QUESTIONS } from './constitucional/const-02-questions.js';
 import { CONST_03_QUESTIONS } from './constitucional/const-03-questions.js';
@@ -19,5 +19,8 @@ import { CONST_17_QUESTIONS } from './constitucional/const-17-questions.js';
 import { CONST_18_QUESTIONS } from './constitucional/const-18-questions.js';
 import { CONST_19_QUESTIONS } from './constitucional/const-19-questions.js';
 import { CONST_20_QUESTIONS } from './constitucional/const-20-questions.js';
-export const QUESTIONS = [...CONST_01_QUESTIONS, ...CONST_02_QUESTIONS, ...CONST_03_QUESTIONS, ...CONST_04_QUESTIONS, ...CONST_05_QUESTIONS, ...CONST_06_QUESTIONS, ...CONST_07_QUESTIONS, ...CONST_08_QUESTIONS, ...CONST_09_QUESTIONS, ...CONST_10_QUESTIONS, ...CONST_11_QUESTIONS, ...CONST_12_QUESTIONS, ...CONST_13_QUESTIONS, ...CONST_14_QUESTIONS, ...CONST_15_QUESTIONS, ...CONST_16_QUESTIONS, ...CONST_17_QUESTIONS, ...CONST_18_QUESTIONS, ...CONST_19_QUESTIONS, ...CONST_20_QUESTIONS];
+import { CONST_21_QUESTIONS } from './constitucional/const-21-questions.js';
+import { CONST_22_QUESTIONS } from './constitucional/const-22-questions.js';
+import { CONST_23_QUESTIONS } from './constitucional/const-23-questions.js';
+export const QUESTIONS = [...CONST_01_QUESTIONS, ...CONST_02_QUESTIONS, ...CONST_03_QUESTIONS, ...CONST_04_QUESTIONS, ...CONST_05_QUESTIONS, ...CONST_06_QUESTIONS, ...CONST_07_QUESTIONS, ...CONST_08_QUESTIONS, ...CONST_09_QUESTIONS, ...CONST_10_QUESTIONS, ...CONST_11_QUESTIONS, ...CONST_12_QUESTIONS, ...CONST_13_QUESTIONS, ...CONST_14_QUESTIONS, ...CONST_15_QUESTIONS, ...CONST_16_QUESTIONS, ...CONST_17_QUESTIONS, ...CONST_18_QUESTIONS, ...CONST_19_QUESTIONS, ...CONST_20_QUESTIONS, ...CONST_21_QUESTIONS, ...CONST_22_QUESTIONS, ...CONST_23_QUESTIONS];
 export const questionsForModule = id => QUESTIONS.filter(q=>q.moduleId===id);

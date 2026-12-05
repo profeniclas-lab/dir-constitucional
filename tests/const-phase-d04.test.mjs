@@ -19,7 +19,7 @@ test('D04: 4 módulos, 28 subtópicos, 112 itens autorais com C/E equilibrado',(
  assert.equal(qs.filter(q=>q.type==='ce'&&q.answer===1).length,14);
  assert.deepEqual([...new Set(qs.map(q=>q.type))].sort(),['afirmacoes','associacao','ce','classica','lacunas','vf']);
  for(const m of mods)assert.deepEqual(getDiagnosticCards(m).map(c=>c.subtopicId),m.subtopics.map(t=>t.id));
- assert.equal(QUESTIONS.length,536);assert.equal(PENDING_MODULES.length,3);
+ assert.equal(QUESTIONS.length,620);assert.equal(PENDING_MODULES.length,0);
 });
 test('cada módulo D04 sorteia 20 itens: 14 médias e seis difíceis de subtópicos distintos',()=>{
  for(const m of mods)for(let i=0;i<50;i++){

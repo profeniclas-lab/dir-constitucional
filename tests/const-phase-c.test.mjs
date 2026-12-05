@@ -45,22 +45,22 @@ test('validador rejeita dados inválidos',()=>{
  ]){const a=clone();mutate(a);assert.ok(validateCatalog(a).length>0);}
  assert.ok(validateCatalog(null).length);
 });
-test('planejados não entram no motor pedagógico',()=>{
- assert.equal(MODULES.length,20);assert.equal(PENDING_MODULES.length,3);
+test('catálogo completo entra no motor pedagógico',()=>{
+ assert.equal(MODULES.length,23);assert.equal(PENDING_MODULES.length,0);
  for(const m of PENDING_MODULES){assert.equal(m.status,'planejado');assert.equal(getModuleById(m.id),null);assert.deepEqual(questionsForModule(m.id),[]);for(const t of m.subtopics)assert.equal(getSubtopicById(t.id),null);}
- assert.equal(QUESTIONS.length,536);assert.equal(Object.keys(LESSONS).length,134);assert.equal(Object.keys(DIAGNOSTICS).length,20);
+ assert.equal(QUESTIONS.length,620);assert.equal(Object.keys(LESSONS).length,155);assert.equal(Object.keys(DIAGNOSTICS).length,23);
  const s=createInitialState();
- assert.equal(startBankSession(s),true);assert.equal(startSimulado(s,'modulo:CONST-21',20).ok,false);
+ assert.equal(startBankSession(s),true);assert.equal(startSimulado(s,'modulo:CONST-99',20).ok,false);
 });
-test('catálogo visível e não clicável, prioridade e aviso regional',()=>{
+test('catálogo completo clicável, prioridade e aviso regional',()=>{
  const node={innerHTML:''};
  renderModules(node,createInitialState());
- assert.match(node.innerHTML,/23 módulos planejados · 20 disponíveis · 3 em preparação/);
+ assert.match(node.innerHTML,/23 módulos planejados · 23 disponíveis · 0 em preparação/);
  assert.match(node.innerHTML,/Somente se previsto no edital/);
- assert.equal((node.innerHTML.match(/<article class="module-card"/g)||[]).length,3);
- assert.equal((node.innerHTML.match(/data-module-id=/g)||[]).length,20);
+ assert.equal((node.innerHTML.match(/<article class="module-card"/g)||[]).length,0);
+ assert.equal((node.innerHTML.match(/data-module-id=/g)||[]).length,23);
  assert.match(node.innerHTML,/priority-alta/);
- assert.match(node.innerHTML,/não contam no aproveitamento/);
+ assert.match(node.innerHTML,/Todos os módulos cadastrados estão disponíveis/);
 });
 test('CSV espelha os IDs da matriz e as metas pedagógicas',()=>{
  const csv=readFileSync('docs/FASE_C_MATRIZ_CURRICULAR.csv','utf8');
