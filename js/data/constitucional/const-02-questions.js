@@ -96,21 +96,21 @@ export const CONST_02_QUESTIONS = [
     "topic": "Poder constituinte originário",
     "type": "classica",
     "difficulty": "dificil",
-    "stem": "Uma comissão propõe alterar a CF vigente por lei comum alegando exercer poder constituinte originário, mas declara não instaurar nova ordem. Qual análise é adequada?",
+    "stem": "Uma comissão propõe alterar a CF vigente por lei comum, alegando exercer poder constituinte originário. Ela não pretende instaurar uma nova ordem constitucional. Qual análise é adequada?",
     "options": [
-      "A lei comum pode substituir o rito de emenda.",
-      "A pretensão é de alteração da ordem vigente e não se torna originária por autodenominação.",
-      "A comissão é inicial porque escolheu essa denominação.",
-      "Toda comissão legislativa exerce poder ilimitado."
+      "Lei comum pode modificar a ordem vigente sem rito especial.",
+      "Trata-se de reforma, sujeita aos limites da ordem vigente.",
+      "A denominação escolhida basta para tornar o poder originário.",
+      "A comissão legislativa tem poder constituinte sem limites."
     ],
     "answer": 1,
     "optionComments": [
       "Incorreta: A rigidez impede essa substituição.",
-      "Correta: A reforma sujeita-se ao procedimento constitucional.",
+      "Correta: A proposta pretende reformar a Constituição existente, não instaurar outra ordem. O nome atribuído à comissão não muda sua natureza; aplica-se o procedimento de reforma.",
       "Incorreta: O nome não muda a natureza da atuação.",
       "Incorreta: Competência legislativa é constituída."
     ],
-    "explanation": "A reforma sujeita-se ao procedimento constitucional. Fundamento: Doutrina do poder constituinte originário; CF/1988 e ADCT.",
+    "explanation": "A proposta pretende reformar a Constituição existente, não instaurar outra ordem. O nome atribuído à comissão não muda sua natureza; aplica-se o procedimento de reforma. Fundamento: Doutrina do poder constituinte originário; CF/1988 e ADCT.",
     "concept": "O poder constituinte originário cria nova ordem constitucional e é inicial, autônomo e juridicamente incondicionado em relação ao ordenamento anterior.",
     "trap": "Tomar rótulo por natureza jurídica.",
     "examTip": "Quando a questão menciona a ausência de subordinação à Constituição anterior, pense no originário, não no reformador.",
@@ -218,19 +218,19 @@ export const CONST_02_QUESTIONS = [
     "difficulty": "dificil",
     "stem": "Parlamentares pretendem repetir hoje a revisão especial do ADCT para evitar o quórum de PEC. Qual alternativa é correta?",
     "options": [
-      "A reforma deve observar o art. 60; o rito revisor excepcional não é alternativa disponível.",
-      "A revisão pode ser convocada a cada legislatura.",
-      "O rito pode ser definido por resolução interna.",
-      "A revisão é livre se subscrita por maioria absoluta."
+      "Aplica-se o art. 60; o rito revisor do ADCT se exauriu.",
+      "O rito revisor pode ser reaberto a cada legislatura.",
+      "Uma resolução interna pode substituir o rito de PEC.",
+      "A maioria absoluta pode reabrir o rito excepcional."
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: A revisão prevista no ADCT se exauriu.",
+      "Correta: A revisão especial do ADCT foi excepcional e se exauriu. Reformas posteriores observam o art. 60 da Constituição.",
       "Incorreta: Não há autorização de revisão periódica.",
       "Incorreta: Resolução não substitui competência constitucional.",
       "Incorreta: A subscrição não reabre o mecanismo excepcional."
     ],
-    "explanation": "A revisão prevista no ADCT se exauriu. Fundamento: CF, art. 60; ADCT, art. 3º; doutrina constituinte.",
+    "explanation": "A revisão especial do ADCT foi excepcional e se exauriu. Reformas posteriores observam o art. 60 da Constituição. Fundamento: CF, art. 60; ADCT, art. 3º; doutrina constituinte.",
     "concept": "Poder constituinte derivado reformador altera a Constituição federal por emendas. É juridicamente subordinado, condicionado e limitado.",
     "trap": "Tratar procedimento temporário como permanente.",
     "examTip": "A expressão derivado indica competência instituída, não originária. Revisão prevista no ADCT não é repetível por simples decisão política.",

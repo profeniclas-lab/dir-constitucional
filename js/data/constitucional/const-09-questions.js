@@ -458,19 +458,19 @@ export const CONST_09_QUESTIONS = [
     "difficulty": "dificil",
     "stem": "Um partido afirma que basta destinar 5% do fundo partidário a programas femininos para cumprir integralmente as reservas constitucionais relativas a candidaturas femininas. Qual a avaliação?",
     "options": [
-      "Os dispositivos tratam de obrigações distintas; a destinação de programas não substitui a reserva eleitoral do § 8º.",
-      "As obrigações são idênticas, ambas de 5%.",
-      "A reserva eleitoral restringe-se ao tempo gratuito, sem verbas.",
-      "Só há obrigação quando a direção partidária assim decidir."
+      "A verba de programas não substitui a reserva eleitoral do § 8º.",
+      "Ambas as obrigações têm o mesmo percentual mínimo de 5%.",
+      "A reserva eleitoral alcança apenas o tempo gratuito, sem recursos.",
+      "A reserva de recursos eleitorais depende de decisão partidária."
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: Há bases e objetivos diferentes.",
+      "Correta: Os §§ 7º e 8º preveem obrigações diferentes. A destinação a programas de participação política feminina não substitui a reserva relativa a campanhas.",
       "Incorreta: O § 8º estabelece mínimo de 30%.",
       "Incorreta: Abrange os recursos indicados.",
       "Incorreta: O mínimo é constitucional."
     ],
-    "explanation": "Há bases e objetivos diferentes. Fundamento: CF, art. 17, III e §§ 7º–9º (EC 117/2022 e EC 133/2024).",
+    "explanation": "Os §§ 7º e 8º preveem obrigações diferentes. A destinação a programas de participação política feminina não substitui a reserva relativa a campanhas. Fundamento: CF, art. 17, III e §§ 7º–9º (EC 117/2022 e EC 133/2024).",
     "concept": "A autonomia financeira convive com controle eleitoral e regras afirmativas de alocação de recursos.",
     "trap": "Confundir promoção contínua e financiamento eleitoral.",
     "examTip": "A banca troca 5% por 30%, ou Justiça Eleitoral por Tribunal de Contas.",

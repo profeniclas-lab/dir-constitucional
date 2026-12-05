@@ -216,21 +216,21 @@ export const CONST_13_QUESTIONS = [
     "topic": "Remuneração e direitos sociais aplicáveis",
     "type": "classica",
     "difficulty": "dificil",
-    "stem": "Em dezembro de 2026, estudante vê a EC 141 reduzir jornada do art. 7º e conclui que todo servidor já passou a trabalhar exatamente 40 horas semanais imediatamente. Qual avaliação?",
+    "stem": "Em 5/12/2026, após a publicação da EC 141, um estudante conclui que todo servidor público já passou a trabalhar exatamente 40 horas semanais. Qual avaliação é adequada?",
     "options": [
-      "A EC 141 não modificou nenhum inciso referido pelo art. 39.",
-      "É necessário observar a remissão do art. 39, § 3º, as transições da EC 141 e as normas do vínculo; não há essa conclusão automática.",
-      "A jornada de todo cargo deve ser sempre de 44 horas.",
-      "Todos os servidores perdem direito ao repouso porque são estatutários."
+      "A EC 141 não modificou os dispositivos mencionados pelo art. 39, § 3º.",
+      "Devem-se considerar o art. 39, § 3º, a transição e as regras do vínculo.",
+      "A jornada de 44 horas é obrigatória para todos os cargos públicos.",
+      "O vínculo estatutário exclui a aplicação das regras constitucionais sobre repouso."
     ],
     "answer": 1,
     "optionComments": [
       "Incorreta: Modificou XIII e XV.",
-      "Correta: A emenda escalona a redução e não fixa jornada idêntica de cada serviço.",
+      "Correta: A remissão do art. 39, § 3º, e as transições da EC 141 precisam ser consideradas em conjunto com as normas do vínculo. Não se conclui que todo servidor passe imediatamente a jornada idêntica de 40 horas.",
       "Incorreta: Não há fixação universal de jornada assim.",
       "Incorreta: O inciso XV está na remissão."
     ],
-    "explanation": "A emenda escalona a redução e não fixa jornada idêntica de cada serviço. Fundamento: CF, arts. 37, X, XI, XV e 39, §§ 1º–8º; art. 7º; EC 141/2026.",
+    "explanation": "A remissão do art. 39, § 3º, e as transições da EC 141 precisam ser consideradas em conjunto com as normas do vínculo. Não se conclui que todo servidor passe imediatamente a jornada idêntica de 40 horas. Fundamento: CF, arts. 37, X, XI, XV e 39, §§ 1º–8º; art. 7º; EC 141/2026.",
     "concept": "Vencimento é componente da remuneração; subsídio é forma remuneratória em parcela única nos casos constitucionais. Direitos sociais aplicáveis aos cargos são os indicados pelo art. 39, § 3º.",
     "trap": "Confundir limite geral, vigência progressiva e jornada concreta.",
     "examTip": "Não confunda cargo estatutário com empregado público sujeito à CLT.",
@@ -578,19 +578,19 @@ export const CONST_13_QUESTIONS = [
     "difficulty": "dificil",
     "stem": "Servidora autárquica eleita vereadora possui horários incompatíveis. Pretende receber integralmente as duas remunerações sem afastamento. Qual interpretação do art. 38?",
     "options": [
-      "Deverá afastar-se e poderá optar pela remuneração, como na regra do prefeito.",
-      "Perde automaticamente o cargo efetivo.",
-      "É obrigada a abandonar o RPPS de origem.",
-      "Pode exercer ambos mesmo sem compatibilidade."
+      "Afastamento do cargo, com possibilidade de optar pela remuneração.",
+      "Perda automática do cargo efetivo em razão da incompatibilidade.",
+      "Desfiliação obrigatória do regime próprio de previdência de origem.",
+      "Exercício simultâneo dos cargos mesmo sem compatibilidade de horários."
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: Incisos II e III.",
+      "Correta: Na incompatibilidade de horários do mandato de vereadora, aplica-se a regra do prefeito: afastamento e faculdade de optar pela remuneração, nos termos do art. 38, II e III.",
       "Incorreta: A Constituição prevê afastamento, não perda automática.",
       "Incorreta: Se segurada, permanece filiada a ele.",
       "Incorreta: A condição é indispensável."
     ],
-    "explanation": "Incisos II e III. Fundamento: CF, art. 38, I–V.",
+    "explanation": "Na incompatibilidade de horários do mandato de vereadora, aplica-se a regra do prefeito: afastamento e faculdade de optar pela remuneração, nos termos do art. 38, II e III. Fundamento: CF, art. 38, I–V.",
     "concept": "O art. 38 disciplina servidor da administração direta, autárquica e fundacional no exercício de mandato.",
     "trap": "Ignorar compatibilidade de horários.",
     "examTip": "Apenas vereador tem a hipótese de exercício concomitante no art. 38.",

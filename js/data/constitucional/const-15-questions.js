@@ -36,19 +36,19 @@ export const CONST_15_QUESTIONS = [
     "difficulty": "media",
     "stem": "Qual ato não integra a enumeração do art. 59?",
     "options": [
-      "Lei delegada.",
+      "Lei delegada elaborada mediante delegação legislativa.",
       "Decreto regulamentar expedido pelo Chefe do Executivo.",
-      "Resolução.",
-      "Medida provisória."
+      "Resolução prevista no processo legislativo constitucional.",
+      "Medida provisória editada pelo Presidente da República."
     ],
     "answer": 1,
     "optionComments": [
       "Incorreta: Consta do inciso IV.",
-      "Correta: É distinto de decreto legislativo.",
+      "Correta: O decreto regulamentar não integra a enumeração do art. 59; não se confunde com decreto legislativo. Lei delegada, resolução e medida provisória estão enumeradas.",
       "Incorreta: Consta do inciso VII.",
       "Incorreta: Consta do inciso V."
     ],
-    "explanation": "É distinto de decreto legislativo. Fundamento: CF, arts. 59, 60 e 69.",
+    "explanation": "O decreto regulamentar não integra a enumeração do art. 59; não se confunde com decreto legislativo. Lei delegada, resolução e medida provisória estão enumeradas. Fundamento: CF, arts. 59, 60 e 69.",
     "concept": "O art. 59 enumera sete espécies. A espécie define procedimento, autoridade competente, matéria e, em certos casos, quórum.",
     "trap": "Confundir decreto do Executivo e decreto legislativo.",
     "examTip": "Espécie normativa não se identifica somente pelo nome; observe competência e rito.",
@@ -98,19 +98,19 @@ export const CONST_15_QUESTIONS = [
     "difficulty": "dificil",
     "stem": "Proposição pretende alterar artigo da CF por lei complementar aprovada por maioria absoluta. Qual avaliação?",
     "options": [
-      "É válida se sancionada pelo Presidente.",
-      "É válida porque LC sempre possui força constitucional.",
-      "A forma é inadequada; emenda constitucional exige procedimento e quórum do art. 60.",
-      "Pode alterar a CF se editada como medida provisória."
+      "A sanção presidencial torna válida a alteração constitucional por LC.",
+      "A aprovação por maioria absoluta confere força constitucional à LC.",
+      "Emenda constitucional exige o procedimento e quórum do art. 60.",
+      "A edição de medida provisória permite alterar o texto constitucional."
     ],
     "answer": 2,
     "optionComments": [
       "Incorreta: Sanção não substitui procedimento de emenda.",
       "Incorreta: LC é infraconstitucional.",
-      "Correta: Lei complementar não modifica a Constituição.",
+      "Correta: Lei complementar continua sendo infraconstitucional. A alteração do texto constitucional exige o procedimento específico do art. 60.",
       "Incorreta: MP não é instrumento de emenda."
     ],
-    "explanation": "Lei complementar não modifica a Constituição. Fundamento: CF, arts. 59, 60 e 69.",
+    "explanation": "Lei complementar continua sendo infraconstitucional. A alteração do texto constitucional exige o procedimento específico do art. 60. Fundamento: CF, arts. 59, 60 e 69.",
     "concept": "O art. 59 enumera sete espécies. A espécie define procedimento, autoridade competente, matéria e, em certos casos, quórum.",
     "trap": "Confundir maioria absoluta com três quintos em dois turnos.",
     "examTip": "Espécie normativa não se identifica somente pelo nome; observe competência e rito.",

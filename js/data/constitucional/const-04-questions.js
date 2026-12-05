@@ -338,19 +338,19 @@ export const CONST_04_QUESTIONS = [
     "difficulty": "dificil",
     "stem": "Em uma questão de concurso, descreve-se ingresso forçado noturno sem mandado, justificado somente por alegação vaga de flagrante. Considerando o Tema 280 do STF, qual alternativa é correta?",
     "options": [
-      "A mera condição de agente público elimina a proteção domiciliar.",
-      "A alegação vaga não substitui fundadas razões indicativas de flagrante, justificadas posteriormente.",
-      "Todo ingresso noturno é proibido inclusive em socorro.",
-      "Qualquer suspeita autoriza automaticamente entrada."
+      "A condição de agente público dispensa razões concretas de ingresso.",
+      "Exigem-se fundadas razões de flagrante, justificadas posteriormente.",
+      "O ingresso noturno é vedado mesmo em situação de socorro.",
+      "Uma suspeita genérica basta para ingresso sem mandado judicial."
     ],
     "answer": 1,
     "optionComments": [
       "Incorreta: Competência pública não afasta garantia.",
-      "Correta: O STF exige justificação concreta.",
+      "Correta: O Tema 280 exige fundadas razões indicativas de flagrante, justificadas posteriormente. Uma alegação vaga não satisfaz esse requisito.",
       "Incorreta: Há exceções constitucionais.",
       "Incorreta: O requisito de fundadas razões não é dispensado."
     ],
-    "explanation": "O STF exige justificação concreta. Fundamento: CF, art. 5º, X–XII e LXXIX; STF, RE 603616 (Tema 280).",
+    "explanation": "O Tema 280 exige fundadas razões indicativas de flagrante, justificadas posteriormente. Uma alegação vaga não satisfaz esse requisito. Fundamento: CF, art. 5º, X–XII e LXXIX; STF, RE 603616 (Tema 280).",
     "concept": "Intimidade, vida privada, honra e imagem recebem proteção constitucional com reparação cabível. A proteção de dados pessoais, inclusive digitais, é direito fundamental do inciso LXXIX.",
     "trap": "Simplificar exceção de flagrante sem requisito de justificação.",
     "examTip": "A expressão durante o dia liga-se à determinação judicial, não a desastre ou socorro.",
@@ -667,19 +667,19 @@ export const CONST_04_QUESTIONS = [
     "difficulty": "dificil",
     "stem": "Um órgão instaura processo administrativo sancionador e nega qualquer oportunidade de contestação por não se tratar de processo judicial. Qual análise é adequada?",
     "options": [
-      "Defesa só é exigida após decisão judicial.",
-      "O órgão tem liberdade ilimitada de rito.",
-      "A duração razoável substitui o contraditório.",
-      "A justificativa contraria a garantia de contraditório e ampla defesa também no processo administrativo."
+      "O direito de defesa só se torna exigível na etapa judicial.",
+      "O órgão pode definir o rito sem se sujeitar ao devido processo.",
+      "A duração razoável do processo substitui o contraditório.",
+      "Contraditório e ampla defesa também alcançam o processo administrativo."
     ],
     "answer": 3,
     "optionComments": [
       "Incorreta: A garantia alcança processo administrativo.",
       "Incorreta: O devido processo impõe limites.",
       "Incorreta: São garantias distintas.",
-      "Correta: O inciso LV abrange ambas as esferas."
+      "Correta: O art. 5º, LV, abrange as esferas judicial e administrativa. A natureza administrativa do processo não justifica negar oportunidade de defesa."
     ],
-    "explanation": "O inciso LV abrange ambas as esferas. Fundamento: CF, art. 5º, II, XXXV–XXXVII, LIII–LV e LXXVIII.",
+    "explanation": "O art. 5º, LV, abrange as esferas judicial e administrativa. A natureza administrativa do processo não justifica negar oportunidade de defesa. Fundamento: CF, art. 5º, II, XXXV–XXXVII, LIII–LV e LXXVIII.",
     "concept": "O inciso II condiciona obrigação a fundamento legal; o XXXV protege apreciação judicial de lesão ou ameaça; o XXXVI protege direito adquirido, ato jurídico perfeito e coisa julgada.",
     "trap": "Restringir garantia à Justiça.",
     "examTip": "Contraditório e ampla defesa não se restringem ao processo judicial; atenção à ameaça, não só lesão consumada.",
@@ -818,19 +818,19 @@ export const CONST_04_QUESTIONS = [
     "difficulty": "dificil",
     "stem": "Após a EC 142/2026, um material de estudo sustenta que o art. 5º não prevê expressamente tutela judicial efetiva às vítimas de infração penal, apenas garantias do acusado. Qual avaliação é correta?",
     "options": [
-      "O novo inciso revogou toda a garantia de defesa do acusado.",
-      "O material está desatualizado: o inciso LXXX passou a assegurar tutela efetiva à vítima, inclusive proteção, informação, assistência e participação processual, na forma legal.",
-      "A afirmação é correta porque a emenda alterou somente a organização policial.",
-      "A tutela à vítima só aparece no ADCT."
+      "O novo dispositivo substituiu a garantia de defesa do acusado.",
+      "O inciso LXXX passou a assegurar tutela judicial efetiva à vítima.",
+      "A emenda modificou a organização policial, sem alterar o art. 5º.",
+      "A tutela judicial à vítima foi incluída exclusivamente no ADCT."
     ],
     "answer": 1,
     "optionComments": [
       "Incorreta: O texto acrescentou proteção às vítimas sem revogar as garantias de defesa.",
-      "Correta: A EC 142/2026 incluiu essa garantia sem suprimir as demais.",
+      "Correta: A EC 142/2026 incluiu o inciso LXXX no art. 5º, prevendo tutela efetiva à vítima, inclusive proteção, informação, assistência e participação processual, na forma legal, sem suprimir as garantias do acusado.",
       "Incorreta: A emenda também alterou o art. 5º.",
       "Incorreta: A previsão está na parte permanente, inciso LXXX."
     ],
-    "explanation": "A EC 142/2026 incluiu essa garantia sem suprimir as demais. Fundamento: CF, art. 5º, XXXIX–XL, XLV–XLVII (incluído XLVI-A), LVI–LVIII, LXI–LXVI, LXXX–LXXXI; EC 142/2026, art. 1º.",
+    "explanation": "A EC 142/2026 incluiu o inciso LXXX no art. 5º, prevendo tutela efetiva à vítima, inclusive proteção, informação, assistência e participação processual, na forma legal, sem suprimir as garantias do acusado. Fundamento: CF, art. 5º, XXXIX–XL, XLV–XLVII (incluído XLVI-A), LVI–LVIII, LXI–LXVI, LXXX–LXXXI; EC 142/2026, art. 1º.",
     "concept": "Legalidade penal exige lei anterior definindo crime e pena; irretroatividade impede lei penal posterior prejudicial, com exceção da retroatividade favorável.",
     "trap": "Ignorar emenda recente ou pressupor que direitos da vítima eliminem garantias processuais.",
     "examTip": "Identifique se a questão é sobre criação de crime, aplicação temporal, prova ou pena.",
@@ -1058,19 +1058,19 @@ export const CONST_04_QUESTIONS = [
     "difficulty": "dificil",
     "stem": "Uma lei de transparência é interpretada como se autorizasse divulgar indiscriminadamente dados íntimos de todos os cidadãos. Qual resposta constitucional é adequada?",
     "options": [
-      "Transparência sempre elimina qualquer proteção individual.",
-      "Privacidade impede toda publicidade administrativa.",
-      "Aplicação imediata dos direitos torna dispensável examinar o caso.",
-      "Considerar publicidade e proteção da intimidade/dados conjuntamente, respeitando as hipóteses e limites constitucionais e legais."
+      "A publicidade administrativa prevalece em abstrato sobre a intimidade.",
+      "A proteção da intimidade impede a publicidade dos atos administrativos.",
+      "A aplicação imediata afasta a necessidade de avaliar limites no caso concreto.",
+      "Publicidade, intimidade e proteção de dados devem ser harmonizadas."
     ],
     "answer": 3,
     "optionComments": [
       "Incorreta: Não há prevalência abstrata irrestrita.",
       "Incorreta: Também não é proteção absoluta.",
       "Incorreta: A concretização exige examinar limites e fatos.",
-      "Correta: Os bens protegidos exigem harmonização."
+      "Correta: Não se presume prevalência irrestrita de um direito. Devem ser examinados os limites constitucionais e legais e as circunstâncias do caso."
     ],
-    "explanation": "Os bens protegidos exigem harmonização. Fundamento: CF, art. 5º, §§ 1º–4º; art. 60, § 4º, IV; doutrina dos limites.",
+    "explanation": "Não se presume prevalência irrestrita de um direito. Devem ser examinados os limites constitucionais e legais e as circunstâncias do caso. Fundamento: CF, art. 5º, §§ 1º–4º; art. 60, § 4º, IV; doutrina dos limites.",
     "concept": "O § 1º do art. 5º prevê aplicação imediata das normas definidoras dos direitos e garantias fundamentais. O § 2º explicita que o catálogo não é fechado.",
     "trap": "Criar hierarquia absoluta sem considerar contexto.",
     "examTip": "Não confunda o rito qualificado do § 3º com aprovação ordinária de qualquer tratado nem aplicação imediata com ausência de regulamentação.",

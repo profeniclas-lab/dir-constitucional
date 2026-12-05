@@ -218,19 +218,19 @@ export const CONST_05_QUESTIONS = [
     "difficulty": "dificil",
     "stem": "Em caso hipotético, candidata possui documentos suficientes para provar violação de direito por autoridade em concurso, sem questão de locomoção ou dados pessoais. Qual é a via constitucional em tese?",
     "options": [
-      "Mandado de injunção.",
+      "Mandado de injunção individual.",
       "Mandado de segurança individual.",
-      "Habeas corpus.",
-      "Habeas data."
+      "Habeas corpus individual.",
+      "Habeas data para acesso a registros."
     ],
     "answer": 1,
     "optionComments": [
       "Incorreta: Não se descreve omissão normativa impeditiva.",
-      "Correta: O cenário descreve direito demonstrável e ato de autoridade.",
+      "Correta: Em tese, cabe mandado de segurança individual para direito líquido e certo demonstrável por documentos, diante de ato de autoridade, fora das hipóteses de habeas corpus e habeas data.",
       "Incorreta: Não há coação à locomoção.",
       "Incorreta: O pedido não é acessar ou corrigir dados próprios."
     ],
-    "explanation": "O cenário descreve direito demonstrável e ato de autoridade. Fundamento: CF, art. 5º, LXIX; Lei 12.016/2009, arts. 1º e 23",
+    "explanation": "Em tese, cabe mandado de segurança individual para direito líquido e certo demonstrável por documentos, diante de ato de autoridade, fora das hipóteses de habeas corpus e habeas data. Fundamento: CF, art. 5º, LXIX; Lei 12.016/2009, arts. 1º e 23.",
     "concept": "Direito líquido e certo exige fatos demonstráveis de plano por prova documental ou equivalente já disponível. O MS não substitui HC ou HD.",
     "trap": "Escolher remédio apenas por existir ilegalidade.",
     "examTip": "Líquido e certo refere-se sobretudo à demonstração dos fatos, não a direito sem controvérsia jurídica.",
@@ -307,19 +307,19 @@ export const CONST_05_QUESTIONS = [
     "difficulty": "dificil",
     "stem": "Uma entidade de classe pretende proteger apenas parte dos integrantes atingidos por ato comum. Não há autorização individual especial. Segundo a Lei 12.016, qual avaliação?",
     "options": [
-      "Somente o Ministério Público pode promover tutela coletiva.",
-      "Pode impetrar em tese, se presentes pertinência e demais requisitos; autorização especial é dispensada.",
-      "É vedado porque deve abranger todos os membros.",
-      "É necessário mandato individual de todos os substituídos."
+      "A impetração coletiva é reservada ao Ministério Público.",
+      "Admite-se a impetração parcial sem autorização especial, se atendidos os requisitos.",
+      "A entidade deve necessariamente representar todos os membros no pedido.",
+      "A entidade deve obter mandato individual de todos os substituídos."
     ],
     "answer": 1,
     "optionComments": [
       "Incorreta: Há legitimados específicos na CF.",
-      "Correta: A lei permite tutela de parte do grupo.",
+      "Correta: A entidade de classe pode defender parte dos integrantes, observados pertinência e demais requisitos. A autorização especial individual é dispensada.",
       "Incorreta: A proteção pode abranger parte.",
       "Incorreta: A autorização especial não é requisito."
     ],
-    "explanation": "A lei permite tutela de parte do grupo. Fundamento: CF, art. 5º, LXX; Lei 12.016/2009, art. 21",
+    "explanation": "A entidade de classe pode defender parte dos integrantes, observados pertinência e demais requisitos. A autorização especial individual é dispensada. Fundamento: CF, art. 5º, LXX; Lei 12.016/2009, art. 21.",
     "concept": "O MS coletivo protege direitos líquidos e certos de grupo por legitimados específicos, sem exigir autorização individual especial dos substituídos.",
     "trap": "Confundir representação ordinária com substituição.",
     "examTip": "Não confundir um ano de funcionamento da associação com prazo geral de impetração.",
@@ -696,21 +696,21 @@ export const CONST_05_QUESTIONS = [
     "topic": "Ação popular",
     "type": "classica",
     "difficulty": "dificil",
-    "stem": "Cidadão pretende anular ato lesivo à moralidade, sem demonstrar perda financeira, e age de boa-fé. Qual conclusão é adequada?",
+    "stem": "Cidadão, agindo de boa-fé, pretende ajuizar ação popular para anular ato lesivo à moralidade administrativa, sem demonstrar perda financeira. Qual conclusão é adequada?",
     "options": [
-      "A má-fé é presumida quando falta dano financeiro.",
-      "A moralidade é bem tutelado expressamente; ausência de perda financeira não exclui por si o cabimento.",
-      "Somente ato com dano contábil pode ser impugnado.",
-      "Ação popular é reservada a pessoa jurídica estatal."
+      "A falta de dano financeiro faz presumir má-fé do cidadão.",
+      "A lesão à moralidade pode fundamentar a ação popular sem perda financeira.",
+      "A ação popular exige necessariamente prejuízo contábil ao erário.",
+      "A ação popular por lesão à moralidade é reservada ao ente estatal."
     ],
     "answer": 1,
     "optionComments": [
       "Incorreta: Má-fé deve ser comprovada.",
-      "Correta: O inciso protege bens além do erário.",
+      "Correta: A moralidade administrativa é bem expressamente protegido pelo art. 5º, LXXIII. Ausência de dano financeiro não afasta, por si só, o cabimento da ação.",
       "Incorreta: A tutela constitucional é mais ampla.",
       "Incorreta: Legitimidade originária é cidadã."
     ],
-    "explanation": "O inciso protege bens além do erário. Fundamento: CF, art. 5º, LXXIII; Lei 4.717/1965, arts. 1º e 9º",
+    "explanation": "A moralidade administrativa é bem expressamente protegido pelo art. 5º, LXXIII. Ausência de dano financeiro não afasta, por si só, o cabimento da ação. Fundamento: CF, art. 5º, LXXIII; Lei 4.717/1965, arts. 1º e 9º.",
     "concept": "A ação popular permite controle judicial de ato lesivo por cidadão. Não basta ser pessoa jurídica ou mero residente.",
     "trap": "Confundir lesividade moral e financeira.",
     "examTip": "Pessoa jurídica não é cidadão para esse fim. Má-fé comprovada afasta a isenção.",

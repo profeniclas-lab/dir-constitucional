@@ -274,21 +274,21 @@ export const CONST_07_QUESTIONS = [
     "topic": "Distinções entre natos e naturalizados",
     "type": "classica",
     "difficulty": "media",
-    "stem": "O português com residência permanente e reciprocidade em favor de brasileiros recebe direitos nos termos do § 1º. Isso significa necessariamente:",
+    "stem": "O português com residência permanente e reciprocidade em favor de brasileiros recebe direitos nos termos do art. 12, § 1º, da CF. Qual é o efeito dessa equiparação?",
     "options": [
-      "Equiparação de direitos, ressalvadas hipóteses constitucionais, sem naturalização automática.",
-      "Nacionalidade brasileira originária automática.",
-      "Transformação automática em brasileiro nato após um ano.",
-      "Direito irrestrito a todo cargo privativo de nato."
+      "Equiparação de direitos com ressalvas, sem naturalização automática.",
+      "Aquisição automática de nacionalidade brasileira originária.",
+      "Aquisição de nacionalidade nata após um ano de residência.",
+      "Equiparação irrestrita, inclusive para todos os cargos privativos de nato."
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: O dispositivo cuida de atribuição de direitos.",
+      "Correta: O art. 12, § 1º, trata da atribuição de direitos sob requisitos e ressalvas constitucionais; não concede naturalização automática.",
       "Incorreta: Não corresponde ao § 1º.",
       "Incorreta: Tempo não altera a hipótese.",
       "Incorreta: Há ressalvas na Constituição."
     ],
-    "explanation": "O dispositivo cuida de atribuição de direitos. Fundamento: CF, arts. 5º, LI; 12, §§ 1º–3º; 89, VII; 222",
+    "explanation": "O art. 12, § 1º, trata da atribuição de direitos sob requisitos e ressalvas constitucionais; não concede naturalização automática. Fundamento: CF, arts. 5º, LI; 12, §§ 1º–3º; 89, VII; 222.",
     "concept": "O art. 12, § 2º, veda distinções legais entre natos e naturalizados, salvo hipóteses constitucionais.",
     "trap": "Confundir condição jurídica e nacionalidade.",
     "examTip": "Exceção deve ter base na Constituição, não apenas preferência legislativa.",
@@ -338,19 +338,19 @@ export const CONST_07_QUESTIONS = [
     "difficulty": "dificil",
     "stem": "Edital de cargo administrativo comum exige nacionalidade nata, sem base em exceção expressa da Constituição. Qual parâmetro é relevante?",
     "options": [
-      "Naturalizado só pode ocupar cargo privado.",
-      "Edital tem poder constituinte reformador.",
-      "A vedação de distinção entre natos e naturalizados, salvo hipóteses constitucionais.",
-      "Toda seleção pública deve exigir nato."
+      "O naturalizado não pode exercer cargo na administração pública.",
+      "O edital pode estabelecer novas distinções constitucionais entre nacionalidades.",
+      "A distinção entre natos e naturalizados exige ressalva constitucional.",
+      "A condição de nato é requisito geral para ingresso em cargo público."
     ],
     "answer": 2,
     "optionComments": [
       "Incorreta: Não há essa exclusão geral.",
       "Incorreta: Ato administrativo não altera a CF.",
-      "Correta: Art. 12, § 2º, limita diferenciação.",
+      "Correta: O art. 12, § 2º, impede distinções entre brasileiros natos e naturalizados, salvo nos casos previstos na Constituição. O edital não pode criar nova exceção constitucional.",
       "Incorreta: Não é regra constitucional."
     ],
-    "explanation": "Art. 12, § 2º, limita diferenciação. Fundamento: CF, arts. 5º, LI; 12, §§ 1º–3º; 89, VII; 222",
+    "explanation": "O art. 12, § 2º, impede distinções entre brasileiros natos e naturalizados, salvo nos casos previstos na Constituição. O edital não pode criar nova exceção constitucional. Fundamento: CF, arts. 5º, LI; 12, §§ 1º–3º; 89, VII; 222.",
     "concept": "O art. 12, § 2º, veda distinções legais entre natos e naturalizados, salvo hipóteses constitucionais.",
     "trap": "Estender cargos privativos a toda administração.",
     "examTip": "Exceção deve ter base na Constituição, não apenas preferência legislativa.",
@@ -698,19 +698,19 @@ export const CONST_07_QUESTIONS = [
     "difficulty": "dificil",
     "stem": "Município adota hino próprio por norma local. Em prova, qual avaliação corresponde à CF?",
     "options": [
-      "Só a União pode adotar símbolos de qualquer espécie.",
-      "O hino municipal automaticamente vira símbolo nacional.",
-      "O município deve substituir o idioma oficial nacional.",
-      "A adoção de símbolo municipal é admitida pelo art. 13, § 2º, sem substituir símbolos nacionais."
+      "A União possui exclusividade na adoção de símbolos públicos.",
+      "O hino municipal integra automaticamente os símbolos nacionais.",
+      "O Município deve substituir o idioma oficial para adotar o hino.",
+      "O art. 13, § 2º, permite símbolos municipais próprios."
     ],
     "answer": 3,
     "optionComments": [
       "Incorreta: O § 2º admite outros entes.",
       "Incorreta: O âmbito é local.",
       "Incorreta: Símbolo local não altera art. 13, caput.",
-      "Correta: A autonomia simbólica é expressa."
+      "Correta: A Constituição admite símbolos próprios dos entes indicados no § 2º do art. 13. A adoção de hino municipal não substitui os símbolos nacionais."
     ],
-    "explanation": "A autonomia simbólica é expressa. Fundamento: CF, art. 13, caput e §§ 1º–2º",
+    "explanation": "A Constituição admite símbolos próprios dos entes indicados no § 2º do art. 13. A adoção de hino municipal não substitui os símbolos nacionais. Fundamento: CF, art. 13, caput e §§ 1º–2º.",
     "concept": "O art. 13 distingue idioma oficial da República e símbolos nacionais.",
     "trap": "Confundir símbolo local e nacional.",
     "examTip": "Moeda e idioma oficial não compõem a lista de quatro símbolos do § 1º.",

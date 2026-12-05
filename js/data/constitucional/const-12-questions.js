@@ -578,19 +578,19 @@ export const CONST_12_QUESTIONS = [
     "difficulty": "dificil",
     "stem": "Prefeitura contrata por prazos sucessivos atendentes para demanda rotineira e permanente, sem circunstância excepcional, embora lei autorize genericamente trabalho temporário. À luz do Tema 612, qual conclusão?",
     "options": [
-      "A reserva de vagas a pessoas com deficiência permite afastar a excepcionalidade.",
-      "Todo contrato determinado satisfaz o inciso IX, quaisquer que sejam as atividades.",
-      "A previsão legal isolada não basta; demanda ordinária permanente nas contingências normais não satisfaz excepcionalidade e temporariedade.",
-      "A lei genérica torna constitucional qualquer contratação sucessiva."
+      "A reserva de vagas para pessoas com deficiência afasta a excepcionalidade.",
+      "O prazo determinado basta para atender ao inciso IX, mesmo em demanda rotineira.",
+      "A autorização legal não supre a falta de necessidade temporária excepcional.",
+      "A lei genérica valida contratações sucessivas independentemente da necessidade."
     ],
     "answer": 2,
     "optionComments": [
       "Incorreta: São institutos distintos.",
       "Incorreta: Prazo não basta.",
-      "Correta: São requisitos cumulativos.",
+      "Correta: O Tema 612 exige requisitos cumulativos, entre eles necessidade temporária e excepcional interesse público. A previsão legal e o prazo não justificam suprir demanda permanente ordinária.",
       "Incorreta: A necessidade concreta também é requisito."
     ],
-    "explanation": "São requisitos cumulativos. Fundamento: CF, art. 37, VIII e IX; STF, Tema 612.",
+    "explanation": "O Tema 612 exige requisitos cumulativos, entre eles necessidade temporária e excepcional interesse público. A previsão legal e o prazo não justificam suprir demanda permanente ordinária. Fundamento: CF, art. 37, VIII e IX; STF, Tema 612.",
     "concept": "Contratação temporária é exceção de ingresso, não solução ordinária de provimento permanente; reserva de vagas promove acesso inclusivo.",
     "trap": "Confundir forma temporal do contrato com necessidade temporária real.",
     "examTip": "Não confunda exceção temporária com livre escolha ou percentual constitucional de reserva fixo.",

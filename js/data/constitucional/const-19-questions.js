@@ -578,19 +578,19 @@ export const CONST_19_QUESTIONS = [
     "difficulty": "dificil",
     "stem": "Em prova, afirma-se que a indispensabilidade da advocacia impede toda exceção legal de postulação direta. Como responder?",
     "options": [
-      "A afirmação generaliza indevidamente o art. 133; há hipóteses legais específicas de postulação sem advogado.",
-      "A afirmação é correta apenas contra entidades privadas.",
-      "A afirmação é correta, pois artigo revogou toda exceção.",
-      "A advocacia deixou de ser função essencial por haver exceções."
+      "A indispensabilidade admite hipóteses legais de postulação sem advogado.",
+      "A indispensabilidade admite exceção apenas perante entidades privadas.",
+      "O art. 133 afastou todas as hipóteses de postulação direta.",
+      "As exceções retiram da advocacia a condição de função essencial."
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: Exemplo: habeas corpus.",
+      "Correta: A indispensabilidade constitucional não elimina as hipóteses legais específicas de postulação direta, como o habeas corpus.",
       "Incorreta: A distinção não depende disso.",
       "Incorreta: Não foi essa interpretação.",
       "Incorreta: A regra constitucional permanece."
     ],
-    "explanation": "Exemplo: habeas corpus. Fundamento: CF, art. 133; Lei 8.906/1994.",
+    "explanation": "A indispensabilidade constitucional não elimina as hipóteses legais específicas de postulação direta, como o habeas corpus. Fundamento: CF, art. 133; Lei 8.906/1994.",
     "concept": "A advocacia desempenha função essencial à Justiça e protege a defesa técnica; inviolabilidade funcional não é imunidade absoluta.",
     "trap": "Confundir regra de proteção e exclusividade universal.",
     "examTip": "Inviolabilidade não equivale a irresponsabilidade ilimitada.",
@@ -698,19 +698,19 @@ export const CONST_19_QUESTIONS = [
     "difficulty": "dificil",
     "stem": "Governo estadual determina que defensores atuem como advogados particulares fora de suas atribuições, em horário disponível. Qual análise constitucional?",
     "options": [
-      "Defensoria perde missão constitucional caso recuse.",
-      "A atividade é autorizada automaticamente pela autonomia administrativa.",
-      "A atividade é obrigatória porque o art. 133 rege toda advocacia.",
-      "A advocacia fora das atribuições institucionais é vedada aos defensores, mesmo que haja disponibilidade de horário."
+      "A recusa em atuar como advogado particular descumpre a missão institucional.",
+      "A autonomia administrativa autoriza automaticamente a advocacia particular.",
+      "O art. 133 impõe aos defensores o exercício de advocacia particular.",
+      "A advocacia fora das atribuições institucionais é vedada aos defensores."
     ],
     "answer": 3,
     "optionComments": [
       "Incorreta: Não há tal dever.",
       "Incorreta: Autonomia não elimina vedação.",
       "Incorreta: A regra da carreira é específica.",
-      "Correta: Art. 134, § 1º."
+      "Correta: A vedação do art. 134, § 1º, incide sobre advocacia fora das atribuições institucionais. Disponibilidade de horário não afasta a regra."
     ],
-    "explanation": "Art. 134, § 1º. Fundamento: CF, arts. 5º, LXXIV, 134–135; EC 80/2014.",
+    "explanation": "A vedação do art. 134, § 1º, incide sobre advocacia fora das atribuições institucionais. Disponibilidade de horário não afasta a regra. Fundamento: CF, arts. 5º, LXXIV, 134–135; EC 80/2014.",
     "concept": "Defensoria é instituição permanente essencial à função jurisdicional e instrumento do regime democrático.",
     "trap": "Confundir autonomia institucional e liberdade de exercício privado.",
     "examTip": "Assistência jurídica inclui atuação extrajudicial, não somente isenção de custas.",

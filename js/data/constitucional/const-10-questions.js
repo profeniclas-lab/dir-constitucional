@@ -36,19 +36,19 @@ export const CONST_10_QUESTIONS = [
     "difficulty": "media",
     "stem": "Qual alternativa distingue corretamente autonomia e soberania?",
     "options": [
-      "Territórios têm a mesma autonomia dos Estados.",
-      "A República Federativa do Brasil é soberana; os entes federativos têm autonomia constitucional.",
-      "Municípios dependem hierarquicamente da União em toda matéria.",
-      "Cada Estado-membro possui soberania internacional."
+      "Os Territórios possuem autonomia federativa igual à dos Estados.",
+      "O Brasil é soberano; seus entes federativos são autônomos.",
+      "Os Municípios se subordinam à União em toda matéria.",
+      "Cada Estado-membro exerce soberania própria em âmbito internacional."
     ],
     "answer": 1,
     "optionComments": [
       "Incorreta: Integram a União.",
-      "Correta: A soberania recai sobre o Estado brasileiro.",
+      "Correta: A soberania é atributo do Estado brasileiro. Os entes federativos dispõem de autonomia nos limites constitucionais; Territórios integram a União.",
       "Incorreta: A repartição constitucional impede essa conclusão.",
       "Incorreta: Estados são autônomos, não soberanos."
     ],
-    "explanation": "A soberania recai sobre o Estado brasileiro. Fundamento: CF, arts. 1º, 18 e 60, § 4º, I.",
+    "explanation": "A soberania é atributo do Estado brasileiro. Os entes federativos dispõem de autonomia nos limites constitucionais; Territórios integram a União. Fundamento: CF, arts. 1º, 18 e 60, § 4º, I.",
     "concept": "Federação é forma de Estado em que o poder político se distribui constitucionalmente entre centros autônomos.",
     "trap": "Trocar Estado soberano por Estado-membro.",
     "examTip": "União não é sinônimo de República Federativa do Brasil; autonomia não é soberania.",
@@ -394,21 +394,21 @@ export const CONST_10_QUESTIONS = [
     "topic": "Competências materiais comuns",
     "type": "classica",
     "difficulty": "media",
-    "stem": "Qual atividade a EC 142/2026 acrescentou expressamente ao art. 23?",
+    "stem": "Qual atribuição foi acrescentada expressamente ao rol de competências comuns do art. 23 pela EC 142/2026?",
     "options": [
-      "Registrar estatutos de partidos estaduais.",
-      "Legislar privativamente sobre direito penal.",
-      "Instituir os respectivos conselhos de segurança pública e defesa social, permanentes e consultivos.",
-      "Emitir moeda comum a todos os entes."
+      "Proteção do patrimônio histórico e cultural de interesse comum.",
+      "Legislação privativa sobre direito penal e processual.",
+      "Instituição de conselhos de segurança pública e defesa social, permanentes e consultivos.",
+      "Promoção de programas de construção de moradias e saneamento."
     ],
     "answer": 2,
     "optionComments": [
-      "Incorreta: O registro é no TSE.",
-      "Incorreta: Art. 22, competência da União.",
-      "Correta: Novo inciso XIV.",
-      "Incorreta: É função da União."
+      "Incorreta: É competência comum já prevista no art. 23, anterior à emenda indicada.",
+      "Incorreta: Trata-se de competência legislativa privativa da União, não de uma nova ação administrativa comum.",
+      "Correta: O novo inciso XIV contempla os conselhos permanentes e consultivos.",
+      "Incorreta: Habitação e saneamento já integravam a competência comum antes dessa emenda."
     ],
-    "explanation": "Novo inciso XIV. Fundamento: CF, art. 23, inclusive XIII–XV (EC 142/2026).",
+    "explanation": "O novo inciso XIV do art. 23 refere-se à instituição dos respectivos conselhos de segurança pública e defesa social, permanentes e consultivos. Fundamento: CF, art. 23, inclusive XIII–XV (EC 142/2026).",
     "concept": "Competência comum designa ações administrativas compartilhadas por todos os entes, sem estabelecer por si competência legislativa geral.",
     "trap": "Confundir conselho consultivo com competência privativa.",
     "examTip": "Art. 23 inclui Municípios; art. 24 não os inclui expressamente.",
@@ -578,19 +578,19 @@ export const CONST_10_QUESTIONS = [
     "difficulty": "dificil",
     "stem": "Lei estadual plena tem três dispositivos; norma geral federal posterior conflita com apenas o segundo. Qual consequência constitucional?",
     "options": [
-      "O Estado perde definitivamente toda competência suplementar.",
-      "A norma federal fica suspensa em razão de anterioridade local.",
-      "Suspende-se a eficácia do segundo na medida da incompatibilidade; os demais não são automaticamente atingidos.",
-      "Toda a lei estadual é revogada integralmente."
+      "O Estado perde toda competência suplementar sobre a matéria tratada.",
+      "A eficácia da norma geral federal se suspende em razão da lei anterior.",
+      "Suspende-se a eficácia estadual somente na parte incompatível.",
+      "A lei estadual é revogada integralmente pela norma federal posterior."
     ],
     "answer": 2,
     "optionComments": [
       "Incorreta: A suplementação continua possível.",
       "Incorreta: A CF dá prevalência à norma geral federal.",
-      "Correta: Art. 24, § 4º limita a suspensão ao conflito.",
+      "Correta: A superveniência de norma geral federal suspende a eficácia da lei estadual no que lhe for contrário, conforme o art. 24, § 4º; não implica revogação integral.",
       "Incorreta: A regra é suspensão de eficácia na parte contrária."
     ],
-    "explanation": "Art. 24, § 4º limita a suspensão ao conflito. Fundamento: CF, art. 24, §§ 1º–4º e incisos XVII–XX (EC 142/2026).",
+    "explanation": "A superveniência de norma geral federal suspende a eficácia da lei estadual no que lhe for contrário, conforme o art. 24, § 4º; não implica revogação integral. Fundamento: CF, art. 24, §§ 1º–4º e incisos XVII–XX (EC 142/2026).",
     "concept": "A competência concorrente distribui legislação entre União, Estados e DF: normas gerais federais e suplementação estadual ou distrital.",
     "trap": "Confundir revogação e suspensão parcial.",
     "examTip": "Superveniência suspende eficácia, não revoga necessariamente a norma estadual.",

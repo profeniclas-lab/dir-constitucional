@@ -1,0 +1,1529 @@
+[
+  {
+    "id": "Q-CONST-02-001-04",
+    "answer": 1,
+    "changedFields": [
+      "stem",
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Uma comissão propõe alterar a CF vigente por lei comum alegando exercer poder constituinte originário, mas declara não instaurar nova ordem. Qual análise é adequada?",
+    "newStem": "Uma comissão propõe alterar a CF vigente por lei comum, alegando exercer poder constituinte originário. Ela não pretende instaurar uma nova ordem constitucional. Qual análise é adequada?",
+    "before": [
+      "A lei comum pode substituir o rito de emenda.",
+      "A pretensão é de alteração da ordem vigente e não se torna originária por autodenominação.",
+      "A comissão é inicial porque escolheu essa denominação.",
+      "Toda comissão legislativa exerce poder ilimitado."
+    ],
+    "after": [
+      "Lei comum pode modificar a ordem vigente sem rito especial.",
+      "Trata-se de reforma, sujeita aos limites da ordem vigente.",
+      "A denominação escolhida basta para tornar o poder originário.",
+      "A comissão legislativa tem poder constituinte sem limites."
+    ],
+    "oldComments": [
+      "Incorreta: A rigidez impede essa substituição.",
+      "Correta: A reforma sujeita-se ao procedimento constitucional.",
+      "Incorreta: O nome não muda a natureza da atuação.",
+      "Incorreta: Competência legislativa é constituída."
+    ],
+    "newComments": [
+      "Incorreta: A rigidez impede essa substituição.",
+      "Correta: A proposta pretende reformar a Constituição existente, não instaurar outra ordem. O nome atribuído à comissão não muda sua natureza; aplica-se o procedimento de reforma.",
+      "Incorreta: O nome não muda a natureza da atuação.",
+      "Incorreta: Competência legislativa é constituída."
+    ],
+    "oldExplanation": "A reforma sujeita-se ao procedimento constitucional. Fundamento: Doutrina do poder constituinte originário; CF/1988 e ADCT.",
+    "newExplanation": "A proposta pretende reformar a Constituição existente, não instaurar outra ordem. O nome atribuído à comissão não muda sua natureza; aplica-se o procedimento de reforma. Fundamento: Doutrina do poder constituinte originário; CF/1988 e ADCT."
+  },
+  {
+    "id": "Q-CONST-02-002-04",
+    "answer": 0,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Parlamentares pretendem repetir hoje a revisão especial do ADCT para evitar o quórum de PEC. Qual alternativa é correta?",
+    "newStem": "Parlamentares pretendem repetir hoje a revisão especial do ADCT para evitar o quórum de PEC. Qual alternativa é correta?",
+    "before": [
+      "A reforma deve observar o art. 60; o rito revisor excepcional não é alternativa disponível.",
+      "A revisão pode ser convocada a cada legislatura.",
+      "O rito pode ser definido por resolução interna.",
+      "A revisão é livre se subscrita por maioria absoluta."
+    ],
+    "after": [
+      "Aplica-se o art. 60; o rito revisor do ADCT se exauriu.",
+      "O rito revisor pode ser reaberto a cada legislatura.",
+      "Uma resolução interna pode substituir o rito de PEC.",
+      "A maioria absoluta pode reabrir o rito excepcional."
+    ],
+    "oldComments": [
+      "Correta: A revisão prevista no ADCT se exauriu.",
+      "Incorreta: Não há autorização de revisão periódica.",
+      "Incorreta: Resolução não substitui competência constitucional.",
+      "Incorreta: A subscrição não reabre o mecanismo excepcional."
+    ],
+    "newComments": [
+      "Correta: A revisão especial do ADCT foi excepcional e se exauriu. Reformas posteriores observam o art. 60 da Constituição.",
+      "Incorreta: Não há autorização de revisão periódica.",
+      "Incorreta: Resolução não substitui competência constitucional.",
+      "Incorreta: A subscrição não reabre o mecanismo excepcional."
+    ],
+    "oldExplanation": "A revisão prevista no ADCT se exauriu. Fundamento: CF, art. 60; ADCT, art. 3º; doutrina constituinte.",
+    "newExplanation": "A revisão especial do ADCT foi excepcional e se exauriu. Reformas posteriores observam o art. 60 da Constituição. Fundamento: CF, art. 60; ADCT, art. 3º; doutrina constituinte."
+  },
+  {
+    "id": "Q-CONST-03-003-03",
+    "answer": 3,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Um tribunal compra equipamentos e realiza concurso para seu quadro. Qual interpretação é adequada?",
+    "newStem": "Um tribunal compra equipamentos e realiza concurso para seu quadro. Qual interpretação é adequada?",
+    "before": [
+      "Exerce jurisdição por adquirir bens.",
+      "Subordina-se automaticamente ao Executivo.",
+      "Exerce atividade legislativa típica.",
+      "Exerce função administrativa atípica, compatível com sua autonomia."
+    ],
+    "after": [
+      "Função jurisdicional típica, pela gestão dos equipamentos.",
+      "Função administrativa sob subordinação ao Executivo.",
+      "Função legislativa típica, pela seleção do quadro.",
+      "Função administrativa atípica, com autonomia do tribunal."
+    ],
+    "oldComments": [
+      "Incorreta: Compra administrativa não é decisão jurisdicional.",
+      "Incorreta: Autonomia administrativa não implica hierarquia entre Poderes.",
+      "Incorreta: Gerir pessoal e bens não equivale a editar leis.",
+      "Correta: A jurisdição não é sua única atividade."
+    ],
+    "newComments": [
+      "Incorreta: Compra administrativa não é decisão jurisdicional.",
+      "Incorreta: Autonomia administrativa não implica hierarquia entre Poderes.",
+      "Incorreta: Gerir pessoal e bens não equivale a editar leis.",
+      "Correta: Gerir compras e pessoal é função administrativa, ainda que exercida pelo Judiciário. A função típica jurisdicional não exclui outras atribuições."
+    ],
+    "oldExplanation": "A jurisdição não é sua única atividade. Fundamento: CF, arts. 2º, 49, 62, 70 e 92.",
+    "newExplanation": "Gerir compras e pessoal é função administrativa, ainda que exercida pelo Judiciário. A função típica jurisdicional não exclui outras atribuições. Fundamento: CF, arts. 2º, 49, 62, 70 e 92."
+  },
+  {
+    "id": "Q-CONST-03-004-04",
+    "answer": 1,
+    "changedFields": [
+      "stem",
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Um programa destina infraestrutura a regiões com acesso inadequado a serviços, com critérios objetivos. Qual objetivo constitucional é mais diretamente mobilizado?",
+    "newStem": "Um programa utiliza como critério central a diferença de acesso a serviços entre regiões, destinando infraestrutura às áreas mais desassistidas. Qual objetivo do art. 3º é mobilizado de forma mais específica?",
+    "before": [
+      "Concessão de asilo político.",
+      "Redução das desigualdades sociais e regionais.",
+      "Não intervenção internacional.",
+      "Pluralismo político."
+    ],
+    "after": [
+      "Construção de uma sociedade livre, justa e solidária.",
+      "Redução das desigualdades sociais e regionais.",
+      "Garantia do desenvolvimento nacional.",
+      "Promoção do bem de todos sem discriminação."
+    ],
+    "oldComments": [
+      "Incorreta: Não corresponde ao caso.",
+      "Correta: O propósito descrito se conecta ao art. 3º, III.",
+      "Incorreta: Trata de relações externas.",
+      "Incorreta: É fundamento, não o objetivo específico."
+    ],
+    "newComments": [
+      "Incorreta: É objetivo fundamental, mas não identifica especificamente a redução das disparidades regionais.",
+      "Correta: O critério central é reduzir diferenças regionais de acesso, finalidade prevista no art. 3º, III.",
+      "Incorreta: O programa pode contribuir para o desenvolvimento, mas seu critério específico é a redução de desigualdades regionais.",
+      "Incorreta: É objetivo fundamental, mas o caso destaca diferenças de acesso entre regiões, não discriminação pessoal."
+    ],
+    "oldExplanation": "O propósito descrito se conecta ao art. 3º, III. Fundamento: CF, art. 3º, I–IV.",
+    "newExplanation": "Todos os itens são objetivos fundamentais, mas o critério do programa é reduzir disparidades de acesso entre regiões, conexão mais específica com o art. 3º, III. Fundamento: CF, art. 3º, I–IV."
+  },
+  {
+    "id": "Q-CONST-04-003-04",
+    "answer": 1,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Em uma questão de concurso, descreve-se ingresso forçado noturno sem mandado, justificado somente por alegação vaga de flagrante. Considerando o Tema 280 do STF, qual alternativa é correta?",
+    "newStem": "Em uma questão de concurso, descreve-se ingresso forçado noturno sem mandado, justificado somente por alegação vaga de flagrante. Considerando o Tema 280 do STF, qual alternativa é correta?",
+    "before": [
+      "A mera condição de agente público elimina a proteção domiciliar.",
+      "A alegação vaga não substitui fundadas razões indicativas de flagrante, justificadas posteriormente.",
+      "Todo ingresso noturno é proibido inclusive em socorro.",
+      "Qualquer suspeita autoriza automaticamente entrada."
+    ],
+    "after": [
+      "A condição de agente público dispensa razões concretas de ingresso.",
+      "Exigem-se fundadas razões de flagrante, justificadas posteriormente.",
+      "O ingresso noturno é vedado mesmo em situação de socorro.",
+      "Uma suspeita genérica basta para ingresso sem mandado judicial."
+    ],
+    "oldComments": [
+      "Incorreta: Competência pública não afasta garantia.",
+      "Correta: O STF exige justificação concreta.",
+      "Incorreta: Há exceções constitucionais.",
+      "Incorreta: O requisito de fundadas razões não é dispensado."
+    ],
+    "newComments": [
+      "Incorreta: Competência pública não afasta garantia.",
+      "Correta: O Tema 280 exige fundadas razões indicativas de flagrante, justificadas posteriormente. Uma alegação vaga não satisfaz esse requisito.",
+      "Incorreta: Há exceções constitucionais.",
+      "Incorreta: O requisito de fundadas razões não é dispensado."
+    ],
+    "oldExplanation": "O STF exige justificação concreta. Fundamento: CF, art. 5º, X–XII e LXXIX; STF, RE 603616 (Tema 280).",
+    "newExplanation": "O Tema 280 exige fundadas razões indicativas de flagrante, justificadas posteriormente. Uma alegação vaga não satisfaz esse requisito. Fundamento: CF, art. 5º, X–XII e LXXIX; STF, RE 603616 (Tema 280)."
+  },
+  {
+    "id": "Q-CONST-04-006-03",
+    "answer": 3,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Um órgão instaura processo administrativo sancionador e nega qualquer oportunidade de contestação por não se tratar de processo judicial. Qual análise é adequada?",
+    "newStem": "Um órgão instaura processo administrativo sancionador e nega qualquer oportunidade de contestação por não se tratar de processo judicial. Qual análise é adequada?",
+    "before": [
+      "Defesa só é exigida após decisão judicial.",
+      "O órgão tem liberdade ilimitada de rito.",
+      "A duração razoável substitui o contraditório.",
+      "A justificativa contraria a garantia de contraditório e ampla defesa também no processo administrativo."
+    ],
+    "after": [
+      "O direito de defesa só se torna exigível na etapa judicial.",
+      "O órgão pode definir o rito sem se sujeitar ao devido processo.",
+      "A duração razoável do processo substitui o contraditório.",
+      "Contraditório e ampla defesa também alcançam o processo administrativo."
+    ],
+    "oldComments": [
+      "Incorreta: A garantia alcança processo administrativo.",
+      "Incorreta: O devido processo impõe limites.",
+      "Incorreta: São garantias distintas.",
+      "Correta: O inciso LV abrange ambas as esferas."
+    ],
+    "newComments": [
+      "Incorreta: A garantia alcança processo administrativo.",
+      "Incorreta: O devido processo impõe limites.",
+      "Incorreta: São garantias distintas.",
+      "Correta: O art. 5º, LV, abrange as esferas judicial e administrativa. A natureza administrativa do processo não justifica negar oportunidade de defesa."
+    ],
+    "oldExplanation": "O inciso LV abrange ambas as esferas. Fundamento: CF, art. 5º, II, XXXV–XXXVII, LIII–LV e LXXVIII.",
+    "newExplanation": "O art. 5º, LV, abrange as esferas judicial e administrativa. A natureza administrativa do processo não justifica negar oportunidade de defesa. Fundamento: CF, art. 5º, II, XXXV–XXXVII, LIII–LV e LXXVIII."
+  },
+  {
+    "id": "Q-CONST-04-007-04",
+    "answer": 1,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Após a EC 142/2026, um material de estudo sustenta que o art. 5º não prevê expressamente tutela judicial efetiva às vítimas de infração penal, apenas garantias do acusado. Qual avaliação é correta?",
+    "newStem": "Após a EC 142/2026, um material de estudo sustenta que o art. 5º não prevê expressamente tutela judicial efetiva às vítimas de infração penal, apenas garantias do acusado. Qual avaliação é correta?",
+    "before": [
+      "O novo inciso revogou toda a garantia de defesa do acusado.",
+      "O material está desatualizado: o inciso LXXX passou a assegurar tutela efetiva à vítima, inclusive proteção, informação, assistência e participação processual, na forma legal.",
+      "A afirmação é correta porque a emenda alterou somente a organização policial.",
+      "A tutela à vítima só aparece no ADCT."
+    ],
+    "after": [
+      "O novo dispositivo substituiu a garantia de defesa do acusado.",
+      "O inciso LXXX passou a assegurar tutela judicial efetiva à vítima.",
+      "A emenda modificou a organização policial, sem alterar o art. 5º.",
+      "A tutela judicial à vítima foi incluída exclusivamente no ADCT."
+    ],
+    "oldComments": [
+      "Incorreta: O texto acrescentou proteção às vítimas sem revogar as garantias de defesa.",
+      "Correta: A EC 142/2026 incluiu essa garantia sem suprimir as demais.",
+      "Incorreta: A emenda também alterou o art. 5º.",
+      "Incorreta: A previsão está na parte permanente, inciso LXXX."
+    ],
+    "newComments": [
+      "Incorreta: O texto acrescentou proteção às vítimas sem revogar as garantias de defesa.",
+      "Correta: A EC 142/2026 incluiu o inciso LXXX no art. 5º, prevendo tutela efetiva à vítima, inclusive proteção, informação, assistência e participação processual, na forma legal, sem suprimir as garantias do acusado.",
+      "Incorreta: A emenda também alterou o art. 5º.",
+      "Incorreta: A previsão está na parte permanente, inciso LXXX."
+    ],
+    "oldExplanation": "A EC 142/2026 incluiu essa garantia sem suprimir as demais. Fundamento: CF, art. 5º, XXXIX–XL, XLV–XLVII (incluído XLVI-A), LVI–LVIII, LXI–LXVI, LXXX–LXXXI; EC 142/2026, art. 1º.",
+    "newExplanation": "A EC 142/2026 incluiu o inciso LXXX no art. 5º, prevendo tutela efetiva à vítima, inclusive proteção, informação, assistência e participação processual, na forma legal, sem suprimir as garantias do acusado. Fundamento: CF, art. 5º, XXXIX–XL, XLV–XLVII (incluído XLVI-A), LVI–LVIII, LXI–LXVI, LXXX–LXXXI; EC 142/2026, art. 1º."
+  },
+  {
+    "id": "Q-CONST-04-009-04",
+    "answer": 3,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Uma lei de transparência é interpretada como se autorizasse divulgar indiscriminadamente dados íntimos de todos os cidadãos. Qual resposta constitucional é adequada?",
+    "newStem": "Uma lei de transparência é interpretada como se autorizasse divulgar indiscriminadamente dados íntimos de todos os cidadãos. Qual resposta constitucional é adequada?",
+    "before": [
+      "Transparência sempre elimina qualquer proteção individual.",
+      "Privacidade impede toda publicidade administrativa.",
+      "Aplicação imediata dos direitos torna dispensável examinar o caso.",
+      "Considerar publicidade e proteção da intimidade/dados conjuntamente, respeitando as hipóteses e limites constitucionais e legais."
+    ],
+    "after": [
+      "A publicidade administrativa prevalece em abstrato sobre a intimidade.",
+      "A proteção da intimidade impede a publicidade dos atos administrativos.",
+      "A aplicação imediata afasta a necessidade de avaliar limites no caso concreto.",
+      "Publicidade, intimidade e proteção de dados devem ser harmonizadas."
+    ],
+    "oldComments": [
+      "Incorreta: Não há prevalência abstrata irrestrita.",
+      "Incorreta: Também não é proteção absoluta.",
+      "Incorreta: A concretização exige examinar limites e fatos.",
+      "Correta: Os bens protegidos exigem harmonização."
+    ],
+    "newComments": [
+      "Incorreta: Não há prevalência abstrata irrestrita.",
+      "Incorreta: Também não é proteção absoluta.",
+      "Incorreta: A concretização exige examinar limites e fatos.",
+      "Correta: Não se presume prevalência irrestrita de um direito. Devem ser examinados os limites constitucionais e legais e as circunstâncias do caso."
+    ],
+    "oldExplanation": "Os bens protegidos exigem harmonização. Fundamento: CF, art. 5º, §§ 1º–4º; art. 60, § 4º, IV; doutrina dos limites.",
+    "newExplanation": "Não se presume prevalência irrestrita de um direito. Devem ser examinados os limites constitucionais e legais e as circunstâncias do caso. Fundamento: CF, art. 5º, §§ 1º–4º; art. 60, § 4º, IV; doutrina dos limites."
+  },
+  {
+    "id": "Q-CONST-05-002-04",
+    "answer": 1,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Em caso hipotético, candidata possui documentos suficientes para provar violação de direito por autoridade em concurso, sem questão de locomoção ou dados pessoais. Qual é a via constitucional em tese?",
+    "newStem": "Em caso hipotético, candidata possui documentos suficientes para provar violação de direito por autoridade em concurso, sem questão de locomoção ou dados pessoais. Qual é a via constitucional em tese?",
+    "before": [
+      "Mandado de injunção.",
+      "Mandado de segurança individual.",
+      "Habeas corpus.",
+      "Habeas data."
+    ],
+    "after": [
+      "Mandado de injunção individual.",
+      "Mandado de segurança individual.",
+      "Habeas corpus individual.",
+      "Habeas data para acesso a registros."
+    ],
+    "oldComments": [
+      "Incorreta: Não se descreve omissão normativa impeditiva.",
+      "Correta: O cenário descreve direito demonstrável e ato de autoridade.",
+      "Incorreta: Não há coação à locomoção.",
+      "Incorreta: O pedido não é acessar ou corrigir dados próprios."
+    ],
+    "newComments": [
+      "Incorreta: Não se descreve omissão normativa impeditiva.",
+      "Correta: Em tese, cabe mandado de segurança individual para direito líquido e certo demonstrável por documentos, diante de ato de autoridade, fora das hipóteses de habeas corpus e habeas data.",
+      "Incorreta: Não há coação à locomoção.",
+      "Incorreta: O pedido não é acessar ou corrigir dados próprios."
+    ],
+    "oldExplanation": "O cenário descreve direito demonstrável e ato de autoridade. Fundamento: CF, art. 5º, LXIX; Lei 12.016/2009, arts. 1º e 23",
+    "newExplanation": "Em tese, cabe mandado de segurança individual para direito líquido e certo demonstrável por documentos, diante de ato de autoridade, fora das hipóteses de habeas corpus e habeas data. Fundamento: CF, art. 5º, LXIX; Lei 12.016/2009, arts. 1º e 23."
+  },
+  {
+    "id": "Q-CONST-05-003-03",
+    "answer": 1,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Uma entidade de classe pretende proteger apenas parte dos integrantes atingidos por ato comum. Não há autorização individual especial. Segundo a Lei 12.016, qual avaliação?",
+    "newStem": "Uma entidade de classe pretende proteger apenas parte dos integrantes atingidos por ato comum. Não há autorização individual especial. Segundo a Lei 12.016, qual avaliação?",
+    "before": [
+      "Somente o Ministério Público pode promover tutela coletiva.",
+      "Pode impetrar em tese, se presentes pertinência e demais requisitos; autorização especial é dispensada.",
+      "É vedado porque deve abranger todos os membros.",
+      "É necessário mandato individual de todos os substituídos."
+    ],
+    "after": [
+      "A impetração coletiva é reservada ao Ministério Público.",
+      "Admite-se a impetração parcial sem autorização especial, se atendidos os requisitos.",
+      "A entidade deve necessariamente representar todos os membros no pedido.",
+      "A entidade deve obter mandato individual de todos os substituídos."
+    ],
+    "oldComments": [
+      "Incorreta: Há legitimados específicos na CF.",
+      "Correta: A lei permite tutela de parte do grupo.",
+      "Incorreta: A proteção pode abranger parte.",
+      "Incorreta: A autorização especial não é requisito."
+    ],
+    "newComments": [
+      "Incorreta: Há legitimados específicos na CF.",
+      "Correta: A entidade de classe pode defender parte dos integrantes, observados pertinência e demais requisitos. A autorização especial individual é dispensada.",
+      "Incorreta: A proteção pode abranger parte.",
+      "Incorreta: A autorização especial não é requisito."
+    ],
+    "oldExplanation": "A lei permite tutela de parte do grupo. Fundamento: CF, art. 5º, LXX; Lei 12.016/2009, art. 21",
+    "newExplanation": "A entidade de classe pode defender parte dos integrantes, observados pertinência e demais requisitos. A autorização especial individual é dispensada. Fundamento: CF, art. 5º, LXX; Lei 12.016/2009, art. 21."
+  },
+  {
+    "id": "Q-CONST-05-006-04",
+    "answer": 1,
+    "changedFields": [
+      "stem",
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Cidadão pretende anular ato lesivo à moralidade, sem demonstrar perda financeira, e age de boa-fé. Qual conclusão é adequada?",
+    "newStem": "Cidadão, agindo de boa-fé, pretende ajuizar ação popular para anular ato lesivo à moralidade administrativa, sem demonstrar perda financeira. Qual conclusão é adequada?",
+    "before": [
+      "A má-fé é presumida quando falta dano financeiro.",
+      "A moralidade é bem tutelado expressamente; ausência de perda financeira não exclui por si o cabimento.",
+      "Somente ato com dano contábil pode ser impugnado.",
+      "Ação popular é reservada a pessoa jurídica estatal."
+    ],
+    "after": [
+      "A falta de dano financeiro faz presumir má-fé do cidadão.",
+      "A lesão à moralidade pode fundamentar a ação popular sem perda financeira.",
+      "A ação popular exige necessariamente prejuízo contábil ao erário.",
+      "A ação popular por lesão à moralidade é reservada ao ente estatal."
+    ],
+    "oldComments": [
+      "Incorreta: Má-fé deve ser comprovada.",
+      "Correta: O inciso protege bens além do erário.",
+      "Incorreta: A tutela constitucional é mais ampla.",
+      "Incorreta: Legitimidade originária é cidadã."
+    ],
+    "newComments": [
+      "Incorreta: Má-fé deve ser comprovada.",
+      "Correta: A moralidade administrativa é bem expressamente protegido pelo art. 5º, LXXIII. Ausência de dano financeiro não afasta, por si só, o cabimento da ação.",
+      "Incorreta: A tutela constitucional é mais ampla.",
+      "Incorreta: Legitimidade originária é cidadã."
+    ],
+    "oldExplanation": "O inciso protege bens além do erário. Fundamento: CF, art. 5º, LXXIII; Lei 4.717/1965, arts. 1º e 9º",
+    "newExplanation": "A moralidade administrativa é bem expressamente protegido pelo art. 5º, LXXIII. Ausência de dano financeiro não afasta, por si só, o cabimento da ação. Fundamento: CF, art. 5º, LXXIII; Lei 4.717/1965, arts. 1º e 9º."
+  },
+  {
+    "id": "Q-CONST-06-002-03",
+    "answer": 1,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Considere empregado submetido à regra geral de jornada, sem situação especial. Em 5/12/2026, qual leitura da EC 141 é correta?",
+    "newStem": "Considere empregado submetido à regra geral de jornada, sem situação especial. Em 5/12/2026, qual leitura da EC 141 é correta?",
+    "before": [
+      "O repouso de dois dias vigora integralmente desde outubro.",
+      "A primeira etapa de 42 horas ainda não começou; o texto final de 40 não se aplica integralmente nessa data.",
+      "40 horas já são obrigatórias desde a promulgação sem transição.",
+      "42 horas passaram a valer no próprio dia 16/10."
+    ],
+    "after": [
+      "O repouso de dois dias já vigora integralmente desde a promulgação.",
+      "A etapa de 42 horas ainda não começou; tampouco a de 40 horas.",
+      "A jornada de 40 horas já é obrigatória, sem período de transição.",
+      "A etapa de 42 horas começou no próprio dia da promulgação."
+    ],
+    "oldComments": [
+      "Incorreta: O art. 10, I, difere sua vigência.",
+      "Correta: O art. 6º prevê início dois meses após 16/10/2026.",
+      "Incorreta: Desconsidera o art. 6º.",
+      "Incorreta: A primeira etapa é diferida."
+    ],
+    "newComments": [
+      "Incorreta: O art. 10, I, difere sua vigência.",
+      "Correta: Na data indicada (5/12/2026), a primeira etapa ainda não começou: o art. 6º da EC 141 prevê o início dois meses após 16/10/2026. O regime final tampouco se aplica nessa data.",
+      "Incorreta: Desconsidera o art. 6º.",
+      "Incorreta: A primeira etapa é diferida."
+    ],
+    "oldExplanation": "O art. 6º prevê início dois meses após 16/10/2026. Fundamento: CF, art. 7º; EC 141/2026, arts. 1º–10",
+    "newExplanation": "Na data indicada (5/12/2026), a primeira etapa ainda não começou: o art. 6º da EC 141 prevê o início dois meses após 16/10/2026. O regime final tampouco se aplica nessa data. Fundamento: CF, art. 7º; EC 141/2026, arts. 1º–10."
+  },
+  {
+    "id": "Q-CONST-07-003-02",
+    "answer": 0,
+    "changedFields": [
+      "stem",
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "O português com residência permanente e reciprocidade em favor de brasileiros recebe direitos nos termos do § 1º. Isso significa necessariamente:",
+    "newStem": "O português com residência permanente e reciprocidade em favor de brasileiros recebe direitos nos termos do art. 12, § 1º, da CF. Qual é o efeito dessa equiparação?",
+    "before": [
+      "Equiparação de direitos, ressalvadas hipóteses constitucionais, sem naturalização automática.",
+      "Nacionalidade brasileira originária automática.",
+      "Transformação automática em brasileiro nato após um ano.",
+      "Direito irrestrito a todo cargo privativo de nato."
+    ],
+    "after": [
+      "Equiparação de direitos com ressalvas, sem naturalização automática.",
+      "Aquisição automática de nacionalidade brasileira originária.",
+      "Aquisição de nacionalidade nata após um ano de residência.",
+      "Equiparação irrestrita, inclusive para todos os cargos privativos de nato."
+    ],
+    "oldComments": [
+      "Correta: O dispositivo cuida de atribuição de direitos.",
+      "Incorreta: Não corresponde ao § 1º.",
+      "Incorreta: Tempo não altera a hipótese.",
+      "Incorreta: Há ressalvas na Constituição."
+    ],
+    "newComments": [
+      "Correta: O art. 12, § 1º, trata da atribuição de direitos sob requisitos e ressalvas constitucionais; não concede naturalização automática.",
+      "Incorreta: Não corresponde ao § 1º.",
+      "Incorreta: Tempo não altera a hipótese.",
+      "Incorreta: Há ressalvas na Constituição."
+    ],
+    "oldExplanation": "O dispositivo cuida de atribuição de direitos. Fundamento: CF, arts. 5º, LI; 12, §§ 1º–3º; 89, VII; 222",
+    "newExplanation": "O art. 12, § 1º, trata da atribuição de direitos sob requisitos e ressalvas constitucionais; não concede naturalização automática. Fundamento: CF, arts. 5º, LI; 12, §§ 1º–3º; 89, VII; 222."
+  },
+  {
+    "id": "Q-CONST-07-003-04",
+    "answer": 2,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Edital de cargo administrativo comum exige nacionalidade nata, sem base em exceção expressa da Constituição. Qual parâmetro é relevante?",
+    "newStem": "Edital de cargo administrativo comum exige nacionalidade nata, sem base em exceção expressa da Constituição. Qual parâmetro é relevante?",
+    "before": [
+      "Naturalizado só pode ocupar cargo privado.",
+      "Edital tem poder constituinte reformador.",
+      "A vedação de distinção entre natos e naturalizados, salvo hipóteses constitucionais.",
+      "Toda seleção pública deve exigir nato."
+    ],
+    "after": [
+      "O naturalizado não pode exercer cargo na administração pública.",
+      "O edital pode estabelecer novas distinções constitucionais entre nacionalidades.",
+      "A distinção entre natos e naturalizados exige ressalva constitucional.",
+      "A condição de nato é requisito geral para ingresso em cargo público."
+    ],
+    "oldComments": [
+      "Incorreta: Não há essa exclusão geral.",
+      "Incorreta: Ato administrativo não altera a CF.",
+      "Correta: Art. 12, § 2º, limita diferenciação.",
+      "Incorreta: Não é regra constitucional."
+    ],
+    "newComments": [
+      "Incorreta: Não há essa exclusão geral.",
+      "Incorreta: Ato administrativo não altera a CF.",
+      "Correta: O art. 12, § 2º, impede distinções entre brasileiros natos e naturalizados, salvo nos casos previstos na Constituição. O edital não pode criar nova exceção constitucional.",
+      "Incorreta: Não é regra constitucional."
+    ],
+    "oldExplanation": "Art. 12, § 2º, limita diferenciação. Fundamento: CF, arts. 5º, LI; 12, §§ 1º–3º; 89, VII; 222",
+    "newExplanation": "O art. 12, § 2º, impede distinções entre brasileiros natos e naturalizados, salvo nos casos previstos na Constituição. O edital não pode criar nova exceção constitucional. Fundamento: CF, arts. 5º, LI; 12, §§ 1º–3º; 89, VII; 222."
+  },
+  {
+    "id": "Q-CONST-07-006-04",
+    "answer": 3,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Município adota hino próprio por norma local. Em prova, qual avaliação corresponde à CF?",
+    "newStem": "Município adota hino próprio por norma local. Em prova, qual avaliação corresponde à CF?",
+    "before": [
+      "Só a União pode adotar símbolos de qualquer espécie.",
+      "O hino municipal automaticamente vira símbolo nacional.",
+      "O município deve substituir o idioma oficial nacional.",
+      "A adoção de símbolo municipal é admitida pelo art. 13, § 2º, sem substituir símbolos nacionais."
+    ],
+    "after": [
+      "A União possui exclusividade na adoção de símbolos públicos.",
+      "O hino municipal integra automaticamente os símbolos nacionais.",
+      "O Município deve substituir o idioma oficial para adotar o hino.",
+      "O art. 13, § 2º, permite símbolos municipais próprios."
+    ],
+    "oldComments": [
+      "Incorreta: O § 2º admite outros entes.",
+      "Incorreta: O âmbito é local.",
+      "Incorreta: Símbolo local não altera art. 13, caput.",
+      "Correta: A autonomia simbólica é expressa."
+    ],
+    "newComments": [
+      "Incorreta: O § 2º admite outros entes.",
+      "Incorreta: O âmbito é local.",
+      "Incorreta: Símbolo local não altera art. 13, caput.",
+      "Correta: A Constituição admite símbolos próprios dos entes indicados no § 2º do art. 13. A adoção de hino municipal não substitui os símbolos nacionais."
+    ],
+    "oldExplanation": "A autonomia simbólica é expressa. Fundamento: CF, art. 13, caput e §§ 1º–2º",
+    "newExplanation": "A Constituição admite símbolos próprios dos entes indicados no § 2º do art. 13. A adoção de hino municipal não substitui os símbolos nacionais. Fundamento: CF, art. 13, caput e §§ 1º–2º."
+  },
+  {
+    "id": "Q-CONST-09-004-04",
+    "answer": 0,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Um partido afirma que basta destinar 5% do fundo partidário a programas femininos para cumprir integralmente as reservas constitucionais relativas a candidaturas femininas. Qual a avaliação?",
+    "newStem": "Um partido afirma que basta destinar 5% do fundo partidário a programas femininos para cumprir integralmente as reservas constitucionais relativas a candidaturas femininas. Qual a avaliação?",
+    "before": [
+      "Os dispositivos tratam de obrigações distintas; a destinação de programas não substitui a reserva eleitoral do § 8º.",
+      "As obrigações são idênticas, ambas de 5%.",
+      "A reserva eleitoral restringe-se ao tempo gratuito, sem verbas.",
+      "Só há obrigação quando a direção partidária assim decidir."
+    ],
+    "after": [
+      "A verba de programas não substitui a reserva eleitoral do § 8º.",
+      "Ambas as obrigações têm o mesmo percentual mínimo de 5%.",
+      "A reserva eleitoral alcança apenas o tempo gratuito, sem recursos.",
+      "A reserva de recursos eleitorais depende de decisão partidária."
+    ],
+    "oldComments": [
+      "Correta: Há bases e objetivos diferentes.",
+      "Incorreta: O § 8º estabelece mínimo de 30%.",
+      "Incorreta: Abrange os recursos indicados.",
+      "Incorreta: O mínimo é constitucional."
+    ],
+    "newComments": [
+      "Correta: Os §§ 7º e 8º preveem obrigações diferentes. A destinação a programas de participação política feminina não substitui a reserva relativa a campanhas.",
+      "Incorreta: O § 8º estabelece mínimo de 30%.",
+      "Incorreta: Abrange os recursos indicados.",
+      "Incorreta: O mínimo é constitucional."
+    ],
+    "oldExplanation": "Há bases e objetivos diferentes. Fundamento: CF, art. 17, III e §§ 7º–9º (EC 117/2022 e EC 133/2024).",
+    "newExplanation": "Os §§ 7º e 8º preveem obrigações diferentes. A destinação a programas de participação política feminina não substitui a reserva relativa a campanhas. Fundamento: CF, art. 17, III e §§ 7º–9º (EC 117/2022 e EC 133/2024)."
+  },
+  {
+    "id": "Q-CONST-10-001-02",
+    "answer": 1,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Qual alternativa distingue corretamente autonomia e soberania?",
+    "newStem": "Qual alternativa distingue corretamente autonomia e soberania?",
+    "before": [
+      "Territórios têm a mesma autonomia dos Estados.",
+      "A República Federativa do Brasil é soberana; os entes federativos têm autonomia constitucional.",
+      "Municípios dependem hierarquicamente da União em toda matéria.",
+      "Cada Estado-membro possui soberania internacional."
+    ],
+    "after": [
+      "Os Territórios possuem autonomia federativa igual à dos Estados.",
+      "O Brasil é soberano; seus entes federativos são autônomos.",
+      "Os Municípios se subordinam à União em toda matéria.",
+      "Cada Estado-membro exerce soberania própria em âmbito internacional."
+    ],
+    "oldComments": [
+      "Incorreta: Integram a União.",
+      "Correta: A soberania recai sobre o Estado brasileiro.",
+      "Incorreta: A repartição constitucional impede essa conclusão.",
+      "Incorreta: Estados são autônomos, não soberanos."
+    ],
+    "newComments": [
+      "Incorreta: Integram a União.",
+      "Correta: A soberania é atributo do Estado brasileiro. Os entes federativos dispõem de autonomia nos limites constitucionais; Territórios integram a União.",
+      "Incorreta: A repartição constitucional impede essa conclusão.",
+      "Incorreta: Estados são autônomos, não soberanos."
+    ],
+    "oldExplanation": "A soberania recai sobre o Estado brasileiro. Fundamento: CF, arts. 1º, 18 e 60, § 4º, I.",
+    "newExplanation": "A soberania é atributo do Estado brasileiro. Os entes federativos dispõem de autonomia nos limites constitucionais; Territórios integram a União. Fundamento: CF, arts. 1º, 18 e 60, § 4º, I."
+  },
+  {
+    "id": "Q-CONST-10-004-02",
+    "answer": 2,
+    "changedFields": [
+      "stem",
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Qual atividade a EC 142/2026 acrescentou expressamente ao art. 23?",
+    "newStem": "Qual atribuição foi acrescentada expressamente ao rol de competências comuns do art. 23 pela EC 142/2026?",
+    "before": [
+      "Registrar estatutos de partidos estaduais.",
+      "Legislar privativamente sobre direito penal.",
+      "Instituir os respectivos conselhos de segurança pública e defesa social, permanentes e consultivos.",
+      "Emitir moeda comum a todos os entes."
+    ],
+    "after": [
+      "Proteção do patrimônio histórico e cultural de interesse comum.",
+      "Legislação privativa sobre direito penal e processual.",
+      "Instituição de conselhos de segurança pública e defesa social, permanentes e consultivos.",
+      "Promoção de programas de construção de moradias e saneamento."
+    ],
+    "oldComments": [
+      "Incorreta: O registro é no TSE.",
+      "Incorreta: Art. 22, competência da União.",
+      "Correta: Novo inciso XIV.",
+      "Incorreta: É função da União."
+    ],
+    "newComments": [
+      "Incorreta: É competência comum já prevista no art. 23, anterior à emenda indicada.",
+      "Incorreta: Trata-se de competência legislativa privativa da União, não de uma nova ação administrativa comum.",
+      "Correta: O novo inciso XIV contempla os conselhos permanentes e consultivos.",
+      "Incorreta: Habitação e saneamento já integravam a competência comum antes dessa emenda."
+    ],
+    "oldExplanation": "Novo inciso XIV. Fundamento: CF, art. 23, inclusive XIII–XV (EC 142/2026).",
+    "newExplanation": "O novo inciso XIV do art. 23 refere-se à instituição dos respectivos conselhos de segurança pública e defesa social, permanentes e consultivos. Fundamento: CF, art. 23, inclusive XIII–XV (EC 142/2026)."
+  },
+  {
+    "id": "Q-CONST-10-005-04",
+    "answer": 2,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Lei estadual plena tem três dispositivos; norma geral federal posterior conflita com apenas o segundo. Qual consequência constitucional?",
+    "newStem": "Lei estadual plena tem três dispositivos; norma geral federal posterior conflita com apenas o segundo. Qual consequência constitucional?",
+    "before": [
+      "O Estado perde definitivamente toda competência suplementar.",
+      "A norma federal fica suspensa em razão de anterioridade local.",
+      "Suspende-se a eficácia do segundo na medida da incompatibilidade; os demais não são automaticamente atingidos.",
+      "Toda a lei estadual é revogada integralmente."
+    ],
+    "after": [
+      "O Estado perde toda competência suplementar sobre a matéria tratada.",
+      "A eficácia da norma geral federal se suspende em razão da lei anterior.",
+      "Suspende-se a eficácia estadual somente na parte incompatível.",
+      "A lei estadual é revogada integralmente pela norma federal posterior."
+    ],
+    "oldComments": [
+      "Incorreta: A suplementação continua possível.",
+      "Incorreta: A CF dá prevalência à norma geral federal.",
+      "Correta: Art. 24, § 4º limita a suspensão ao conflito.",
+      "Incorreta: A regra é suspensão de eficácia na parte contrária."
+    ],
+    "newComments": [
+      "Incorreta: A suplementação continua possível.",
+      "Incorreta: A CF dá prevalência à norma geral federal.",
+      "Correta: A superveniência de norma geral federal suspende a eficácia da lei estadual no que lhe for contrário, conforme o art. 24, § 4º; não implica revogação integral.",
+      "Incorreta: A regra é suspensão de eficácia na parte contrária."
+    ],
+    "oldExplanation": "Art. 24, § 4º limita a suspensão ao conflito. Fundamento: CF, art. 24, §§ 1º–4º e incisos XVII–XX (EC 142/2026).",
+    "newExplanation": "A superveniência de norma geral federal suspende a eficácia da lei estadual no que lhe for contrário, conforme o art. 24, § 4º; não implica revogação integral. Fundamento: CF, art. 24, §§ 1º–4º e incisos XVII–XX (EC 142/2026)."
+  },
+  {
+    "id": "Q-CONST-11-003-04",
+    "answer": 2,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Município prepara reorganização dos ônibus urbanos e pretende contratar operador do transporte coletivo. Qual fundamento constitucional específico sustenta a atribuição local?",
+    "newStem": "Município prepara reorganização dos ônibus urbanos e pretende contratar operador do transporte coletivo. Qual fundamento constitucional específico sustenta a atribuição local?",
+    "before": [
+      "Art. 25, § 2º, que dá aos Estados todos os serviços locais.",
+      "Art. 21, XII, e, que torna todo transporte coletivo federal.",
+      "Art. 30, V, que inclui organização e prestação de serviços de interesse local, inclusive transporte coletivo.",
+      "Art. 24, que exige lei federal de delegação para cada linha."
+    ],
+    "after": [
+      "Art. 25, § 2º, como competência estadual para serviços locais.",
+      "Art. 21, XII, e, como competência federal sobre transporte coletivo urbano.",
+      "Art. 30, V, como competência municipal para transporte coletivo local.",
+      "Art. 24, como exigência de delegação por lei federal para cada linha."
+    ],
+    "oldComments": [
+      "Incorreta: Trata de gás canalizado.",
+      "Incorreta: Trata de transporte rodoviário interestadual e internacional de passageiros.",
+      "Correta: O dispositivo atribui serviço essencial local.",
+      "Incorreta: Não é a fonte dessa competência material."
+    ],
+    "newComments": [
+      "Incorreta: Trata de gás canalizado.",
+      "Incorreta: Trata de transporte rodoviário interestadual e internacional de passageiros.",
+      "Correta: O art. 30, V, atribui ao Município organizar e prestar os serviços de interesse local, incluindo o transporte coletivo, que tem caráter essencial.",
+      "Incorreta: Não é a fonte dessa competência material."
+    ],
+    "oldExplanation": "O dispositivo atribui serviço essencial local. Fundamento: CF, arts. 29–31.",
+    "newExplanation": "O art. 30, V, atribui ao Município organizar e prestar os serviços de interesse local, incluindo o transporte coletivo, que tem caráter essencial. Fundamento: CF, arts. 29–31."
+  },
+  {
+    "id": "Q-CONST-12-005-04",
+    "answer": 2,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Prefeitura contrata por prazos sucessivos atendentes para demanda rotineira e permanente, sem circunstância excepcional, embora lei autorize genericamente trabalho temporário. À luz do Tema 612, qual conclusão?",
+    "newStem": "Prefeitura contrata por prazos sucessivos atendentes para demanda rotineira e permanente, sem circunstância excepcional, embora lei autorize genericamente trabalho temporário. À luz do Tema 612, qual conclusão?",
+    "before": [
+      "A reserva de vagas a pessoas com deficiência permite afastar a excepcionalidade.",
+      "Todo contrato determinado satisfaz o inciso IX, quaisquer que sejam as atividades.",
+      "A previsão legal isolada não basta; demanda ordinária permanente nas contingências normais não satisfaz excepcionalidade e temporariedade.",
+      "A lei genérica torna constitucional qualquer contratação sucessiva."
+    ],
+    "after": [
+      "A reserva de vagas para pessoas com deficiência afasta a excepcionalidade.",
+      "O prazo determinado basta para atender ao inciso IX, mesmo em demanda rotineira.",
+      "A autorização legal não supre a falta de necessidade temporária excepcional.",
+      "A lei genérica valida contratações sucessivas independentemente da necessidade."
+    ],
+    "oldComments": [
+      "Incorreta: São institutos distintos.",
+      "Incorreta: Prazo não basta.",
+      "Correta: São requisitos cumulativos.",
+      "Incorreta: A necessidade concreta também é requisito."
+    ],
+    "newComments": [
+      "Incorreta: São institutos distintos.",
+      "Incorreta: Prazo não basta.",
+      "Correta: O Tema 612 exige requisitos cumulativos, entre eles necessidade temporária e excepcional interesse público. A previsão legal e o prazo não justificam suprir demanda permanente ordinária.",
+      "Incorreta: A necessidade concreta também é requisito."
+    ],
+    "oldExplanation": "São requisitos cumulativos. Fundamento: CF, art. 37, VIII e IX; STF, Tema 612.",
+    "newExplanation": "O Tema 612 exige requisitos cumulativos, entre eles necessidade temporária e excepcional interesse público. A previsão legal e o prazo não justificam suprir demanda permanente ordinária. Fundamento: CF, art. 37, VIII e IX; STF, Tema 612."
+  },
+  {
+    "id": "Q-CONST-13-002-04",
+    "answer": 1,
+    "changedFields": [
+      "stem",
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Em dezembro de 2026, estudante vê a EC 141 reduzir jornada do art. 7º e conclui que todo servidor já passou a trabalhar exatamente 40 horas semanais imediatamente. Qual avaliação?",
+    "newStem": "Em 5/12/2026, após a publicação da EC 141, um estudante conclui que todo servidor público já passou a trabalhar exatamente 40 horas semanais. Qual avaliação é adequada?",
+    "before": [
+      "A EC 141 não modificou nenhum inciso referido pelo art. 39.",
+      "É necessário observar a remissão do art. 39, § 3º, as transições da EC 141 e as normas do vínculo; não há essa conclusão automática.",
+      "A jornada de todo cargo deve ser sempre de 44 horas.",
+      "Todos os servidores perdem direito ao repouso porque são estatutários."
+    ],
+    "after": [
+      "A EC 141 não modificou os dispositivos mencionados pelo art. 39, § 3º.",
+      "Devem-se considerar o art. 39, § 3º, a transição e as regras do vínculo.",
+      "A jornada de 44 horas é obrigatória para todos os cargos públicos.",
+      "O vínculo estatutário exclui a aplicação das regras constitucionais sobre repouso."
+    ],
+    "oldComments": [
+      "Incorreta: Modificou XIII e XV.",
+      "Correta: A emenda escalona a redução e não fixa jornada idêntica de cada serviço.",
+      "Incorreta: Não há fixação universal de jornada assim.",
+      "Incorreta: O inciso XV está na remissão."
+    ],
+    "newComments": [
+      "Incorreta: Modificou XIII e XV.",
+      "Correta: A remissão do art. 39, § 3º, e as transições da EC 141 precisam ser consideradas em conjunto com as normas do vínculo. Não se conclui que todo servidor passe imediatamente a jornada idêntica de 40 horas.",
+      "Incorreta: Não há fixação universal de jornada assim.",
+      "Incorreta: O inciso XV está na remissão."
+    ],
+    "oldExplanation": "A emenda escalona a redução e não fixa jornada idêntica de cada serviço. Fundamento: CF, arts. 37, X, XI, XV e 39, §§ 1º–8º; art. 7º; EC 141/2026.",
+    "newExplanation": "A remissão do art. 39, § 3º, e as transições da EC 141 precisam ser consideradas em conjunto com as normas do vínculo. Não se conclui que todo servidor passe imediatamente a jornada idêntica de 40 horas. Fundamento: CF, arts. 37, X, XI, XV e 39, §§ 1º–8º; art. 7º; EC 141/2026."
+  },
+  {
+    "id": "Q-CONST-13-005-04",
+    "answer": 0,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Servidora autárquica eleita vereadora possui horários incompatíveis. Pretende receber integralmente as duas remunerações sem afastamento. Qual interpretação do art. 38?",
+    "newStem": "Servidora autárquica eleita vereadora possui horários incompatíveis. Pretende receber integralmente as duas remunerações sem afastamento. Qual interpretação do art. 38?",
+    "before": [
+      "Deverá afastar-se e poderá optar pela remuneração, como na regra do prefeito.",
+      "Perde automaticamente o cargo efetivo.",
+      "É obrigada a abandonar o RPPS de origem.",
+      "Pode exercer ambos mesmo sem compatibilidade."
+    ],
+    "after": [
+      "Afastamento do cargo, com possibilidade de optar pela remuneração.",
+      "Perda automática do cargo efetivo em razão da incompatibilidade.",
+      "Desfiliação obrigatória do regime próprio de previdência de origem.",
+      "Exercício simultâneo dos cargos mesmo sem compatibilidade de horários."
+    ],
+    "oldComments": [
+      "Correta: Incisos II e III.",
+      "Incorreta: A Constituição prevê afastamento, não perda automática.",
+      "Incorreta: Se segurada, permanece filiada a ele.",
+      "Incorreta: A condição é indispensável."
+    ],
+    "newComments": [
+      "Correta: Na incompatibilidade de horários do mandato de vereadora, aplica-se a regra do prefeito: afastamento e faculdade de optar pela remuneração, nos termos do art. 38, II e III.",
+      "Incorreta: A Constituição prevê afastamento, não perda automática.",
+      "Incorreta: Se segurada, permanece filiada a ele.",
+      "Incorreta: A condição é indispensável."
+    ],
+    "oldExplanation": "Incisos II e III. Fundamento: CF, art. 38, I–V.",
+    "newExplanation": "Na incompatibilidade de horários do mandato de vereadora, aplica-se a regra do prefeito: afastamento e faculdade de optar pela remuneração, nos termos do art. 38, II e III. Fundamento: CF, art. 38, I–V."
+  },
+  {
+    "id": "Q-CONST-15-001-02",
+    "answer": 1,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Qual ato não integra a enumeração do art. 59?",
+    "newStem": "Qual ato não integra a enumeração do art. 59?",
+    "before": [
+      "Lei delegada.",
+      "Decreto regulamentar expedido pelo Chefe do Executivo.",
+      "Resolução.",
+      "Medida provisória."
+    ],
+    "after": [
+      "Lei delegada elaborada mediante delegação legislativa.",
+      "Decreto regulamentar expedido pelo Chefe do Executivo.",
+      "Resolução prevista no processo legislativo constitucional.",
+      "Medida provisória editada pelo Presidente da República."
+    ],
+    "oldComments": [
+      "Incorreta: Consta do inciso IV.",
+      "Correta: É distinto de decreto legislativo.",
+      "Incorreta: Consta do inciso VII.",
+      "Incorreta: Consta do inciso V."
+    ],
+    "newComments": [
+      "Incorreta: Consta do inciso IV.",
+      "Correta: O decreto regulamentar não integra a enumeração do art. 59; não se confunde com decreto legislativo. Lei delegada, resolução e medida provisória estão enumeradas.",
+      "Incorreta: Consta do inciso VII.",
+      "Incorreta: Consta do inciso V."
+    ],
+    "oldExplanation": "É distinto de decreto legislativo. Fundamento: CF, arts. 59, 60 e 69.",
+    "newExplanation": "O decreto regulamentar não integra a enumeração do art. 59; não se confunde com decreto legislativo. Lei delegada, resolução e medida provisória estão enumeradas. Fundamento: CF, arts. 59, 60 e 69."
+  },
+  {
+    "id": "Q-CONST-15-001-04",
+    "answer": 2,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Proposição pretende alterar artigo da CF por lei complementar aprovada por maioria absoluta. Qual avaliação?",
+    "newStem": "Proposição pretende alterar artigo da CF por lei complementar aprovada por maioria absoluta. Qual avaliação?",
+    "before": [
+      "É válida se sancionada pelo Presidente.",
+      "É válida porque LC sempre possui força constitucional.",
+      "A forma é inadequada; emenda constitucional exige procedimento e quórum do art. 60.",
+      "Pode alterar a CF se editada como medida provisória."
+    ],
+    "after": [
+      "A sanção presidencial torna válida a alteração constitucional por LC.",
+      "A aprovação por maioria absoluta confere força constitucional à LC.",
+      "Emenda constitucional exige o procedimento e quórum do art. 60.",
+      "A edição de medida provisória permite alterar o texto constitucional."
+    ],
+    "oldComments": [
+      "Incorreta: Sanção não substitui procedimento de emenda.",
+      "Incorreta: LC é infraconstitucional.",
+      "Correta: Lei complementar não modifica a Constituição.",
+      "Incorreta: MP não é instrumento de emenda."
+    ],
+    "newComments": [
+      "Incorreta: Sanção não substitui procedimento de emenda.",
+      "Incorreta: LC é infraconstitucional.",
+      "Correta: Lei complementar continua sendo infraconstitucional. A alteração do texto constitucional exige o procedimento específico do art. 60.",
+      "Incorreta: MP não é instrumento de emenda."
+    ],
+    "oldExplanation": "Lei complementar não modifica a Constituição. Fundamento: CF, arts. 59, 60 e 69.",
+    "newExplanation": "Lei complementar continua sendo infraconstitucional. A alteração do texto constitucional exige o procedimento específico do art. 60. Fundamento: CF, arts. 59, 60 e 69."
+  },
+  {
+    "id": "Q-CONST-16-003-04",
+    "answer": 1,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Proposta estadual prevê extinguir Tribunal de Contas existente, alegando ser instituição temporária que pode ser suprimida pelo Legislativo local. Considerando EC 139/2026, qual análise?",
+    "newStem": "Proposta estadual prevê extinguir Tribunal de Contas existente, alegando ser instituição temporária que pode ser suprimida pelo Legislativo local. Considerando EC 139/2026, qual análise?",
+    "before": [
+      "É permitida porque apenas TCU é permanente.",
+      "A proposta contraria o caráter permanente e a vedação constitucional de extinção prevista no art. 75.",
+      "É livre por autonomia estadual, sem limite constitucional.",
+      "É necessária somente aprovação por decreto do Governador."
+    ],
+    "after": [
+      "A permanência institucional se aplica exclusivamente ao TCU.",
+      "A extinção proposta contraria a vedação expressa do art. 75.",
+      "A autonomia estadual permite a extinção sem limite constitucional.",
+      "A extinção depende apenas de decreto expedido pelo Governador."
+    ],
+    "oldComments": [
+      "Incorreta: A regra trata dos Tribunais de Contas nos termos do art. 75.",
+      "Correta: A emenda protege a permanência institucional.",
+      "Incorreta: Autonomia não afasta art. 75.",
+      "Incorreta: A forma não sana a proibição."
+    ],
+    "newComments": [
+      "Incorreta: A regra trata dos Tribunais de Contas nos termos do art. 75.",
+      "Correta: A redação examinada do art. 75 protege a permanência dos Tribunais de Contas e veda sua extinção. A autonomia local não afasta essa proteção.",
+      "Incorreta: Autonomia não afasta art. 75.",
+      "Incorreta: A forma não sana a proibição."
+    ],
+    "oldExplanation": "A emenda protege a permanência institucional. Fundamento: CF, arts. 73, 75 e 31, § 1º; EC 122/2022 e EC 139/2026.",
+    "newExplanation": "A redação examinada do art. 75 protege a permanência dos Tribunais de Contas e veda sua extinção. A autonomia local não afasta essa proteção. Fundamento: CF, arts. 73, 75 e 31, § 1º; EC 122/2022 e EC 139/2026."
+  },
+  {
+    "id": "Q-CONST-16-007-04",
+    "answer": 1,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Administração direta pretende criar cargos com aumento permanente de despesa, dispondo de dotação suficiente, mas sem autorização específica na LDO. Segundo art. 169, § 1º, qual análise?",
+    "newStem": "Administração direta pretende criar cargos com aumento permanente de despesa, dispondo de dotação suficiente, mas sem autorização específica na LDO. Segundo art. 169, § 1º, qual análise?",
+    "before": [
+      "Criação de cargos jamais exige dotação orçamentária prévia.",
+      "A dotação por si não basta; exige-se autorização específica na LDO para a hipótese descrita.",
+      "A dotação suficiente dispensa sempre a autorização na LDO.",
+      "Basta autorização na LOA, sem nenhuma condição na LDO."
+    ],
+    "after": [
+      "A criação de cargos dispensa dotação orçamentária prévia.",
+      "Além de dotação, exige-se autorização específica na LDO.",
+      "A dotação suficiente torna dispensável a autorização na LDO.",
+      "Autorização na LOA substitui a exigência prevista para a LDO."
+    ],
+    "oldComments": [
+      "Incorreta: Inciso I exige dotação suficiente.",
+      "Correta: Os incisos I e II estabelecem condições cumulativas.",
+      "Incorreta: Não para administração direta.",
+      "Incorreta: O inciso II exige autorização específica na LDO."
+    ],
+    "newComments": [
+      "Incorreta: Inciso I exige dotação suficiente.",
+      "Correta: No caso da administração direta, a dotação suficiente e a autorização específica na LDO são condições cumulativas previstas no art. 169, § 1º, I e II.",
+      "Incorreta: Não para administração direta.",
+      "Incorreta: O inciso II exige autorização específica na LDO."
+    ],
+    "oldExplanation": "Os incisos I e II estabelecem condições cumulativas. Fundamento: CF, arts. 167 e 169.",
+    "newExplanation": "No caso da administração direta, a dotação suficiente e a autorização específica na LDO são condições cumulativas previstas no art. 169, § 1º, I e II. Fundamento: CF, arts. 167 e 169."
+  },
+  {
+    "id": "Q-CONST-18-001-04",
+    "answer": 0,
+    "changedFields": [
+      "stem",
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Um projeto sobre organização de tribunal estadual ignora a iniciativa privativa conferida pela Constituição aos tribunais. Que aspecto deve ser examinado?",
+    "newStem": "Um projeto de lei sobre organização de tribunal estadual ignora a iniciativa privativa conferida pela Constituição aos tribunais. Qual parâmetro constitucional deve ser examinado?",
+    "before": [
+      "A competência de iniciativa e organização judiciária do art. 96, conforme matéria.",
+      "A possibilidade de CNJ promulgar a lei diretamente.",
+      "O art. 70, que atribui iniciativa geral ao TCU.",
+      "Apenas a vontade política do chefe do Executivo."
+    ],
+    "after": [
+      "A iniciativa e a organização judiciária conforme o art. 96.",
+      "A competência do CNJ para promulgar diretamente a lei.",
+      "A iniciativa geral atribuída ao TCU pelo art. 70.",
+      "A vontade do Executivo, independentemente da iniciativa reservada."
+    ],
+    "oldComments": [
+      "Correta: Autonomia tem proteção constitucional.",
+      "Incorreta: Não possui poder legislativo geral.",
+      "Incorreta: Trata de fiscalização.",
+      "Incorreta: Competência constitucional não é dispensável."
+    ],
+    "newComments": [
+      "Correta: A Constituição protege a autonomia dos tribunais e reserva iniciativa conforme a matéria. É necessário examinar a competência prevista no art. 96.",
+      "Incorreta: Não possui poder legislativo geral.",
+      "Incorreta: Trata de fiscalização.",
+      "Incorreta: Competência constitucional não é dispensável."
+    ],
+    "oldExplanation": "Autonomia tem proteção constitucional. Fundamento: CF, arts. 92–94, 96 e 99.",
+    "newExplanation": "A Constituição protege a autonomia dos tribunais e reserva iniciativa conforme a matéria. É necessário examinar a competência prevista no art. 96. Fundamento: CF, arts. 92–94, 96 e 99."
+  },
+  {
+    "id": "Q-CONST-18-002-02",
+    "answer": 3,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "No primeiro grau, a vitaliciedade judicial é adquirida após ______ anos de exercício; a estabilidade do art. 41 exige ______.",
+    "newStem": "No primeiro grau, a vitaliciedade judicial é adquirida após ______ anos de exercício; a estabilidade do art. 41 exige ______.",
+    "before": [
+      "três; dois anos.",
+      "cinco; três anos sem avaliação.",
+      "dois; dois anos com avaliação.",
+      "dois; três anos de efetivo exercício e avaliação especial."
+    ],
+    "after": [
+      "três; dois anos de efetivo exercício e avaliação especial.",
+      "cinco; três anos de efetivo exercício sem avaliação especial.",
+      "dois; dois anos de efetivo exercício e avaliação especial.",
+      "dois; três anos de efetivo exercício e avaliação especial."
+    ],
+    "oldComments": [
+      "Incorreta: Inverte garantias.",
+      "Incorreta: Prazo e condição errados.",
+      "Incorreta: Estabilidade tem prazo de três.",
+      "Correta: Arts. 95 e 41."
+    ],
+    "newComments": [
+      "Incorreta: Inverte garantias.",
+      "Incorreta: Prazo e condição errados.",
+      "Incorreta: Estabilidade tem prazo de três.",
+      "Correta: No primeiro grau, são dois anos para vitaliciedade (art. 95). A estabilidade do art. 41 exige três anos de efetivo exercício e avaliação especial."
+    ],
+    "oldExplanation": "Arts. 95 e 41. Fundamento: CF, arts. 93 e 95.",
+    "newExplanation": "No primeiro grau, são dois anos para vitaliciedade (art. 95). A estabilidade do art. 41 exige três anos de efetivo exercício e avaliação especial. Fundamento: CF, arts. 93 e 95."
+  },
+  {
+    "id": "Q-CONST-19-005-04",
+    "answer": 0,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Em prova, afirma-se que a indispensabilidade da advocacia impede toda exceção legal de postulação direta. Como responder?",
+    "newStem": "Em prova, afirma-se que a indispensabilidade da advocacia impede toda exceção legal de postulação direta. Como responder?",
+    "before": [
+      "A afirmação generaliza indevidamente o art. 133; há hipóteses legais específicas de postulação sem advogado.",
+      "A afirmação é correta apenas contra entidades privadas.",
+      "A afirmação é correta, pois artigo revogou toda exceção.",
+      "A advocacia deixou de ser função essencial por haver exceções."
+    ],
+    "after": [
+      "A indispensabilidade admite hipóteses legais de postulação sem advogado.",
+      "A indispensabilidade admite exceção apenas perante entidades privadas.",
+      "O art. 133 afastou todas as hipóteses de postulação direta.",
+      "As exceções retiram da advocacia a condição de função essencial."
+    ],
+    "oldComments": [
+      "Correta: Exemplo: habeas corpus.",
+      "Incorreta: A distinção não depende disso.",
+      "Incorreta: Não foi essa interpretação.",
+      "Incorreta: A regra constitucional permanece."
+    ],
+    "newComments": [
+      "Correta: A indispensabilidade constitucional não elimina as hipóteses legais específicas de postulação direta, como o habeas corpus.",
+      "Incorreta: A distinção não depende disso.",
+      "Incorreta: Não foi essa interpretação.",
+      "Incorreta: A regra constitucional permanece."
+    ],
+    "oldExplanation": "Exemplo: habeas corpus. Fundamento: CF, art. 133; Lei 8.906/1994.",
+    "newExplanation": "A indispensabilidade constitucional não elimina as hipóteses legais específicas de postulação direta, como o habeas corpus. Fundamento: CF, art. 133; Lei 8.906/1994."
+  },
+  {
+    "id": "Q-CONST-19-006-04",
+    "answer": 3,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Governo estadual determina que defensores atuem como advogados particulares fora de suas atribuições, em horário disponível. Qual análise constitucional?",
+    "newStem": "Governo estadual determina que defensores atuem como advogados particulares fora de suas atribuições, em horário disponível. Qual análise constitucional?",
+    "before": [
+      "Defensoria perde missão constitucional caso recuse.",
+      "A atividade é autorizada automaticamente pela autonomia administrativa.",
+      "A atividade é obrigatória porque o art. 133 rege toda advocacia.",
+      "A advocacia fora das atribuições institucionais é vedada aos defensores, mesmo que haja disponibilidade de horário."
+    ],
+    "after": [
+      "A recusa em atuar como advogado particular descumpre a missão institucional.",
+      "A autonomia administrativa autoriza automaticamente a advocacia particular.",
+      "O art. 133 impõe aos defensores o exercício de advocacia particular.",
+      "A advocacia fora das atribuições institucionais é vedada aos defensores."
+    ],
+    "oldComments": [
+      "Incorreta: Não há tal dever.",
+      "Incorreta: Autonomia não elimina vedação.",
+      "Incorreta: A regra da carreira é específica.",
+      "Correta: Art. 134, § 1º."
+    ],
+    "newComments": [
+      "Incorreta: Não há tal dever.",
+      "Incorreta: Autonomia não elimina vedação.",
+      "Incorreta: A regra da carreira é específica.",
+      "Correta: A vedação do art. 134, § 1º, incide sobre advocacia fora das atribuições institucionais. Disponibilidade de horário não afasta a regra."
+    ],
+    "oldExplanation": "Art. 134, § 1º. Fundamento: CF, arts. 5º, LXXIV, 134–135; EC 80/2014.",
+    "newExplanation": "A vedação do art. 134, § 1º, incide sobre advocacia fora das atribuições institucionais. Disponibilidade de horário não afasta a regra. Fundamento: CF, arts. 5º, LXXIV, 134–135; EC 80/2014."
+  },
+  {
+    "id": "Q-CONST-20-006-04",
+    "answer": 3,
+    "changedFields": [
+      "stem",
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Em ADI, seis ministros votam por inconstitucionalidade e sete votam por efeitos futuros por segurança jurídica, estando os onze presentes. Considerando as duas deliberações e art. 27, qual resultado quanto aos quóruns?",
+    "newStem": "Em ADI, com os onze ministros presentes, seis votam pela declaração de inconstitucionalidade e sete votam pela modulação dos efeitos por segurança jurídica. Quais quóruns foram atingidos?",
+    "before": [
+      "Somente a modulação tem quórum, pois sete superam seis.",
+      "Nenhuma alcançou quórum porque ambas exigem oito.",
+      "As duas alcançaram quórum de maioria absoluta.",
+      "A declaração alcançou quórum de seis, mas modulação não alcançou os oito votos necessários."
+    ],
+    "after": [
+      "Só a modulação alcançou o quórum, pois obteve sete votos.",
+      "Nenhuma deliberação atingiu o quórum exigido de oito votos.",
+      "Ambas as deliberações atingiram o quórum de maioria absoluta.",
+      "Declaração atingida; modulação sem os oito votos necessários."
+    ],
+    "oldComments": [
+      "Incorreta: Não atinge dois terços.",
+      "Incorreta: Declaração exige seis.",
+      "Incorreta: Modulação exige 2/3.",
+      "Correta: Maiorias diferentes."
+    ],
+    "newComments": [
+      "Incorreta: Não atinge dois terços.",
+      "Incorreta: Declaração exige seis.",
+      "Incorreta: Modulação exige 2/3.",
+      "Correta: A declaração alcançou a maioria absoluta de seis ministros. A modulação exige dois terços (oito votos), de modo que sete não bastam."
+    ],
+    "oldExplanation": "Maiorias diferentes. Fundamento: CF, arts. 102, § 2º e 103; Lei 9.868/1999, arts. 27–28; Lei 9.882/1999, art. 11.",
+    "newExplanation": "A declaração alcançou a maioria absoluta de seis ministros. A modulação exige dois terços (oito votos), de modo que sete não bastam. Fundamento: CF, arts. 102, § 2º e 103; Lei 9.868/1999, arts. 27–28; Lei 9.882/1999, art. 11."
+  },
+  {
+    "id": "Q-CONST-20-007-04",
+    "answer": 0,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Lei municipal viola norma federal de reprodução obrigatória pelos Estados. Em ação abstrata estadual, a defesa alega incompetência do TJ apenas porque a norma parâmetro é constitucional federal. Qual resposta reflete Tema 484?",
+    "newStem": "Lei municipal viola norma federal de reprodução obrigatória pelos Estados. Em ação abstrata estadual, a defesa alega incompetência do TJ apenas porque a norma parâmetro é constitucional federal. Qual resposta reflete Tema 484?",
+    "before": [
+      "A competência do TJ é possível para norma federal de reprodução obrigatória, observadas condições do controle estadual.",
+      "STF deve conhecer ADI federal de toda lei municipal.",
+      "TJ jamais pode usar norma da CF em controle abstrato municipal.",
+      "Somente Câmara Municipal pode examinar validade constitucional."
+    ],
+    "after": [
+      "O TJ pode usar norma federal de reprodução obrigatória no controle estadual.",
+      "O STF deve admitir ADI federal contra qualquer lei municipal.",
+      "O TJ não pode utilizar norma da CF como parâmetro de controle municipal.",
+      "A Câmara Municipal detém exclusividade no exame de validade da lei."
+    ],
+    "oldComments": [
+      "Correta: STF RE 650898.",
+      "Incorreta: Não é objeto ordinário da ADI federal.",
+      "Incorreta: Contraria Tema 484.",
+      "Incorreta: Não exclui controle judicial."
+    ],
+    "newComments": [
+      "Correta: O Tema 484 admite o controle abstrato pelo TJ de lei municipal em face de norma federal de reprodução obrigatória, observadas as condições do controle estadual.",
+      "Incorreta: Não é objeto ordinário da ADI federal.",
+      "Incorreta: Contraria Tema 484.",
+      "Incorreta: Não exclui controle judicial."
+    ],
+    "oldExplanation": "STF RE 650898. Fundamento: CF, arts. 125, § 2º, 102, III; STF, Tema 484 (RE 650898).",
+    "newExplanation": "O Tema 484 admite o controle abstrato pelo TJ de lei municipal em face de norma federal de reprodução obrigatória, observadas as condições do controle estadual. Fundamento: CF, arts. 125, § 2º, 102, III; STF, Tema 484 (RE 650898)."
+  },
+  {
+    "id": "Q-CONST-22-004-04",
+    "answer": 0,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Gestor propõe suspender atendimento curativo do SUS sob argumento de prioridade constitucional das atividades preventivas. Qual interpretação?",
+    "newStem": "Gestor propõe suspender atendimento curativo do SUS sob argumento de prioridade constitucional das atividades preventivas. Qual interpretação?",
+    "before": [
+      "A prioridade preventiva não exclui serviços assistenciais, conforme art. 198, II.",
+      "Assistência curativa exige RGPS.",
+      "Atendimento curativo só pode ser privado.",
+      "A proposta é exigida pela Constituição."
+    ],
+    "after": [
+      "A prioridade das ações preventivas não exclui serviços assistenciais.",
+      "O acesso a serviços curativos exige contribuição prévia ao RGPS.",
+      "Os serviços curativos devem ser prestados exclusivamente pelo setor privado.",
+      "A prioridade constitucional exige suspender os atendimentos curativos."
+    ],
+    "oldComments": [
+      "Correta: Integralidade abrange ambos.",
+      "Incorreta: Saúde tem acesso universal.",
+      "Incorreta: Não há essa restrição.",
+      "Incorreta: O dispositivo rejeita exclusão."
+    ],
+    "newComments": [
+      "Correta: A integralidade do SUS abrange atividades preventivas e serviços assistenciais. O art. 198, II, dá prioridade às primeiras sem excluir os segundos.",
+      "Incorreta: Saúde tem acesso universal.",
+      "Incorreta: Não há essa restrição.",
+      "Incorreta: O dispositivo rejeita exclusão."
+    ],
+    "oldExplanation": "Integralidade abrange ambos. Fundamento: CF, arts. 196–200; EC 140/2026.",
+    "newExplanation": "A integralidade do SUS abrange atividades preventivas e serviços assistenciais. O art. 198, II, dá prioridade às primeiras sem excluir os segundos. Fundamento: CF, arts. 196–200; EC 140/2026."
+  },
+  {
+    "id": "Q-CONST-22-005-02",
+    "answer": 3,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Qual benefício está expressamente previsto no art. 203, V?",
+    "newStem": "Qual benefício está expressamente previsto no art. 203, V?",
+    "before": [
+      "Pensão por morte de todos os dependentes sem condições.",
+      "Aposentadoria integral automática a qualquer idoso.",
+      "Salário mínimo mensal a todo contribuinte sem requisitos.",
+      "Um salário mínimo mensal à pessoa idosa ou com deficiência que comprove falta de meios, conforme lei."
+    ],
+    "after": [
+      "Pensão por morte a todos os dependentes, sem condições legais.",
+      "Aposentadoria integral automática a qualquer pessoa idosa, ainda que sem contribuição.",
+      "Salário mínimo mensal a todo contribuinte, independentemente de requisitos.",
+      "Um salário mínimo mensal à pessoa idosa ou com deficiência sem meios, conforme lei."
+    ],
+    "oldComments": [
+      "Incorreta: Benefício previdenciário distinto.",
+      "Incorreta: Não é o BPC.",
+      "Incorreta: Não abrange todo contribuinte.",
+      "Correta: Benefício assistencial."
+    ],
+    "newComments": [
+      "Incorreta: Benefício previdenciário distinto.",
+      "Incorreta: Não é o BPC.",
+      "Incorreta: Não abrange todo contribuinte.",
+      "Correta: O art. 203, V, prevê benefício assistencial de um salário mínimo mensal nas hipóteses indicadas, para quem comprove não possuir meios de manutenção própria ou familiar, conforme a lei."
+    ],
+    "oldExplanation": "Benefício assistencial. Fundamento: CF, arts. 201–204; EC 103/2019 e EC 140/2026.",
+    "newExplanation": "O art. 203, V, prevê benefício assistencial de um salário mínimo mensal nas hipóteses indicadas, para quem comprove não possuir meios de manutenção própria ou familiar, conforme a lei. Fundamento: CF, arts. 201–204; EC 103/2019 e EC 140/2026."
+  },
+  {
+    "id": "Q-CONST-22-005-04",
+    "answer": 0,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Órgão recusa análise de benefício assistencial a pessoa com deficiência apenas porque nunca contribuiu ao RGPS. Qual conclusão sobre o critério?",
+    "newStem": "Órgão recusa análise de benefício assistencial a pessoa com deficiência apenas porque nunca contribuiu ao RGPS. Qual conclusão sobre o critério?",
+    "before": [
+      "Contribuição prévia não é requisito constitucional da assistência; devem ser verificados os requisitos legais de necessidade.",
+      "A recusa decorre de filiação obrigatória da assistência.",
+      "Todo interessado deve ser automaticamente aprovado.",
+      "Assistência é prestada somente por empresas privadas."
+    ],
+    "after": [
+      "A assistência dispensa contribuição prévia, mas exige requisitos legais.",
+      "A assistência exige filiação contributiva obrigatória, como no RGPS.",
+      "A falta de contribuição dispensa a verificação dos demais requisitos.",
+      "A assistência social é prestada exclusivamente por empresas privadas."
+    ],
+    "oldComments": [
+      "Correta: Art. 203.",
+      "Incorreta: Filiação contributiva caracteriza RGPS.",
+      "Incorreta: Há requisitos de elegibilidade.",
+      "Incorreta: É política pública."
+    ],
+    "newComments": [
+      "Correta: A assistência social independe de contribuição prévia. Isso não elimina a verificação dos requisitos legais do benefício pretendido.",
+      "Incorreta: Filiação contributiva caracteriza RGPS.",
+      "Incorreta: Há requisitos de elegibilidade.",
+      "Incorreta: É política pública."
+    ],
+    "oldExplanation": "Art. 203. Fundamento: CF, arts. 201–204; EC 103/2019 e EC 140/2026.",
+    "newExplanation": "A assistência social independe de contribuição prévia. Isso não elimina a verificação dos requisitos legais do benefício pretendido. Fundamento: CF, arts. 201–204; EC 103/2019 e EC 140/2026."
+  },
+  {
+    "id": "Q-CONST-22-007-04",
+    "answer": 1,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Empresa alega que pagar a multa administrativa extingue automaticamente qualquer dever de reparar poluição causada. Qual análise constitucional?",
+    "newStem": "Empresa alega que pagar a multa administrativa extingue automaticamente qualquer dever de reparar poluição causada. Qual análise constitucional?",
+    "before": [
+      "Reparação só é devida por pessoa física.",
+      "Sanções são independentes da obrigação de reparar danos, nos termos do art. 225, § 3º.",
+      "A proteção ambiental cabe apenas ao Município.",
+      "A multa sempre exclui dever civil."
+    ],
+    "after": [
+      "A obrigação de reparação ambiental alcança apenas pessoas físicas.",
+      "A sanção administrativa não afasta a obrigação de reparar o dano.",
+      "A responsabilidade pela proteção ambiental é exclusiva do Município.",
+      "O pagamento da multa administrativa extingue a obrigação de reparação."
+    ],
+    "oldComments": [
+      "Incorreta: Pessoas jurídicas também são abrangidas.",
+      "Correta: A multa não substitui reparação.",
+      "Incorreta: Dever compartilhado.",
+      "Incorreta: Contraria o dispositivo."
+    ],
+    "newComments": [
+      "Incorreta: Pessoas jurídicas também são abrangidas.",
+      "Correta: Nos termos do art. 225, § 3º, as sanções são independentes da obrigação de reparar os danos. Pagar a multa não extingue automaticamente a obrigação.",
+      "Incorreta: Dever compartilhado.",
+      "Incorreta: Contraria o dispositivo."
+    ],
+    "oldExplanation": "A multa não substitui reparação. Fundamento: CF, art. 225.",
+    "newExplanation": "Nos termos do art. 225, § 3º, as sanções são independentes da obrigação de reparar os danos. Pagar a multa não extingue automaticamente a obrigação. Fundamento: CF, art. 225."
+  },
+  {
+    "id": "Q-CONST-23-004-02",
+    "answer": 1,
+    "changedFields": [
+      "stem",
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Qual regra ordinária de deliberação consta do art. 34 da CE?",
+    "newStem": "Qual regra ordinária de deliberação consta do art. 34 da Constituição do Rio Grande do Norte?",
+    "before": [
+      "Três quintos em qualquer deliberação.",
+      "Maioria dos votos, presente a maioria absoluta dos membros.",
+      "Maioria simples sem presença mínima.",
+      "Unanimidade dos membros."
+    ],
+    "after": [
+      "Três quintos dos votos, em qualquer deliberação ordinária.",
+      "Maioria dos votos, presente a maioria absoluta dos membros.",
+      "Maioria simples dos votos, independentemente da presença mínima.",
+      "Unanimidade dos membros, como regra geral de deliberação."
+    ],
+    "oldComments": [
+      "Incorreta: Quórum especial de emenda.",
+      "Correta: Regra geral.",
+      "Incorreta: Há requisito de presença.",
+      "Incorreta: Não é o quórum ordinário."
+    ],
+    "newComments": [
+      "Incorreta: Quórum especial de emenda.",
+      "Correta: A regra ordinária exige maioria dos votos, presente a maioria absoluta dos membros. Não se confunde com quóruns constitucionalmente especiais.",
+      "Incorreta: Há requisito de presença.",
+      "Incorreta: Não é o quórum ordinário."
+    ],
+    "oldExplanation": "Regra geral. Fundamento: Constituição do RN, arts. 32–37 e 45; CF, art. 27.",
+    "newExplanation": "A regra ordinária exige maioria dos votos, presente a maioria absoluta dos membros. Não se confunde com quóruns constitucionalmente especiais. Fundamento: Constituição do RN, arts. 32–37 e 45; CF, art. 27."
+  },
+  {
+    "id": "Q-CONST-23-004-04",
+    "answer": 3,
+    "changedFields": [
+      "stem",
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Emenda à Constituição potiguar é aprovada em apenas um turno por maioria absoluta, e encaminhada ao Governador para sanção. Qual vício?",
+    "newStem": "Uma proposta de emenda à Constituição potiguar é aprovada em apenas um turno por maioria absoluta e encaminhada ao Governador para sanção. Quais requisitos constitucionais foram desrespeitados?",
+    "before": [
+      "A sanção supre todas as etapas.",
+      "A maioria absoluta basta para qualquer emenda.",
+      "Somente falta aprovação do Senado estadual.",
+      "Desrespeito aos dois turnos, quórum de três quintos e promulgação pela Mesa."
+    ],
+    "after": [
+      "A sanção do Governador supre o segundo turno e o quórum especial.",
+      "A maioria absoluta é suficiente para qualquer emenda estadual.",
+      "Falta apenas a aprovação por uma segunda Casa estadual.",
+      "Inobservância dos dois turnos, três quintos e promulgação pela Mesa."
+    ],
+    "oldComments": [
+      "Incorreta: Não cabe sanção em emenda.",
+      "Incorreta: Quórum especial de 3/5.",
+      "Incorreta: Não existe essa Casa.",
+      "Correta: Art. 45."
+    ],
+    "newComments": [
+      "Incorreta: Não cabe sanção em emenda.",
+      "Incorreta: Quórum especial de 3/5.",
+      "Incorreta: Não existe essa Casa.",
+      "Correta: O art. 45 exige dois turnos, quórum de três quintos e promulgação pela Mesa. Sanção do Governador não supre tais requisitos."
+    ],
+    "oldExplanation": "Art. 45. Fundamento: Constituição do RN, arts. 32–37 e 45; CF, art. 27.",
+    "newExplanation": "O art. 45 exige dois turnos, quórum de três quintos e promulgação pela Mesa. Sanção do Governador não supre tais requisitos. Fundamento: Constituição do RN, arts. 32–37 e 45; CF, art. 27."
+  },
+  {
+    "id": "Q-CONST-23-005-04",
+    "answer": 3,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "No último ano do mandato estadual, os cargos de Governador e Vice vagam por causas não eleitorais. À luz da ADI 7085 e Resolução 212/2026, qual procedimento?",
+    "newStem": "No último ano do mandato estadual, os cargos de Governador e Vice vagam por causas não eleitorais. À luz da ADI 7085 e Resolução 212/2026, qual procedimento?",
+    "before": [
+      "Nova eleição para mandato integral de quatro anos.",
+      "Presidente da ALRN assume definitivamente sem eleição.",
+      "TJ escolhe definitivamente governador sem Assembleia.",
+      "Exercício interino segundo art. 60 e eleição indireta pela ALRN em até 30 dias da última vaga."
+    ],
+    "after": [
+      "Eleição para iniciar um novo mandato integral de quatro anos.",
+      "Sucessão definitiva pelo Presidente da ALRN, sem nova eleição.",
+      "Escolha definitiva pelo TJ, sem participação da Assembleia.",
+      "Exercício interino e eleição indireta pela ALRN em até 30 dias."
+    ],
+    "oldComments": [
+      "Incorreta: Eleitos completam período restante.",
+      "Incorreta: Regra invalidada.",
+      "Incorreta: Não corresponde à resolução.",
+      "Correta: Regra pós-julgamento e resolução."
+    ],
+    "newComments": [
+      "Incorreta: Eleitos completam período restante.",
+      "Incorreta: Regra invalidada.",
+      "Incorreta: Não corresponde à resolução.",
+      "Correta: Para a hipótese não eleitoral indicada, a regra considerada após a ADI 7085 e a Resolução 212/2026 prevê exercício interino segundo o art. 60 e eleição indireta em até 30 dias da última vaga."
+    ],
+    "oldExplanation": "Regra pós-julgamento e resolução. Fundamento: Constituição do RN, arts. 57–61 e 64; CF, art. 28; EC 111/2021; STF, ADI 7085; Resolução ALRN 212/2026.",
+    "newExplanation": "Para a hipótese não eleitoral indicada, a regra considerada após a ADI 7085 e a Resolução 212/2026 prevê exercício interino segundo o art. 60 e eleição indireta em até 30 dias da última vaga. Fundamento: Constituição do RN, arts. 57–61 e 64; CF, art. 28; EC 111/2021; STF, ADI 7085; Resolução ALRN 212/2026."
+  },
+  {
+    "id": "Q-CONST-23-007-04",
+    "answer": 2,
+    "changedFields": [
+      "options",
+      "optionComments",
+      "explanation"
+    ],
+    "oldStem": "Em exercício sobre avaliação de políticas públicas da CE do RN, pergunta-se qual é o órgão central do sistema permanente criado no art. 55-A. Qual alternativa?",
+    "newStem": "Em exercício sobre avaliação de políticas públicas da CE do RN, pergunta-se qual é o órgão central do sistema permanente criado no art. 55-A. Qual alternativa?",
+    "before": [
+      "Governador exclusivamente, sem integração dos Poderes.",
+      "Tribunal de Justiça, como gestor central de todos os programas.",
+      "Assembleia Legislativa, auxiliada pelo TCE e controles internos, entre outros órgãos pertinentes.",
+      "TCE sozinho, sem participação legislativa."
+    ],
+    "after": [
+      "Governador, na condição de gestor exclusivo do sistema.",
+      "Tribunal de Justiça, como gestor central de todos os programas.",
+      "Assembleia Legislativa, com auxílio do TCE e controles internos.",
+      "Tribunal de Contas, sem participação da Assembleia Legislativa."
+    ],
+    "oldComments": [
+      "Incorreta: O sistema é integrado.",
+      "Incorreta: Não é atribuição do art. 55-A.",
+      "Correta: EC estadual 24/2024.",
+      "Incorreta: O órgão central é ALRN."
+    ],
+    "newComments": [
+      "Incorreta: O sistema é integrado.",
+      "Incorreta: Não é atribuição do art. 55-A.",
+      "Correta: O art. 55-A define a Assembleia Legislativa como órgão central do sistema, auxiliada pelo TCE, controles internos e demais órgãos pertinentes.",
+      "Incorreta: O órgão central é ALRN."
+    ],
+    "oldExplanation": "EC estadual 24/2024. Fundamento: Constituição do RN, arts. 52–56 e 55-A; EC estadual 24/2024; CF, arts. 70, 71 e 75; EC federal 139/2026.",
+    "newExplanation": "O art. 55-A define a Assembleia Legislativa como órgão central do sistema, auxiliada pelo TCE, controles internos e demais órgãos pertinentes. Fundamento: Constituição do RN, arts. 52–56 e 55-A; EC estadual 24/2024; CF, arts. 70, 71 e 75; EC federal 139/2026."
+  }
+]

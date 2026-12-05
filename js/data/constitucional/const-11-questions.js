@@ -338,19 +338,19 @@ export const CONST_11_QUESTIONS = [
     "difficulty": "dificil",
     "stem": "Município prepara reorganização dos ônibus urbanos e pretende contratar operador do transporte coletivo. Qual fundamento constitucional específico sustenta a atribuição local?",
     "options": [
-      "Art. 25, § 2º, que dá aos Estados todos os serviços locais.",
-      "Art. 21, XII, e, que torna todo transporte coletivo federal.",
-      "Art. 30, V, que inclui organização e prestação de serviços de interesse local, inclusive transporte coletivo.",
-      "Art. 24, que exige lei federal de delegação para cada linha."
+      "Art. 25, § 2º, como competência estadual para serviços locais.",
+      "Art. 21, XII, e, como competência federal sobre transporte coletivo urbano.",
+      "Art. 30, V, como competência municipal para transporte coletivo local.",
+      "Art. 24, como exigência de delegação por lei federal para cada linha."
     ],
     "answer": 2,
     "optionComments": [
       "Incorreta: Trata de gás canalizado.",
       "Incorreta: Trata de transporte rodoviário interestadual e internacional de passageiros.",
-      "Correta: O dispositivo atribui serviço essencial local.",
+      "Correta: O art. 30, V, atribui ao Município organizar e prestar os serviços de interesse local, incluindo o transporte coletivo, que tem caráter essencial.",
       "Incorreta: Não é a fonte dessa competência material."
     ],
-    "explanation": "O dispositivo atribui serviço essencial local. Fundamento: CF, arts. 29–31.",
+    "explanation": "O art. 30, V, atribui ao Município organizar e prestar os serviços de interesse local, incluindo o transporte coletivo, que tem caráter essencial. Fundamento: CF, arts. 29–31.",
     "concept": "Municípios têm lei orgânica, Executivo e Legislativo locais. Não possuem Constituição estadual própria nem Poder Judiciário municipal.",
     "trap": "Confundir serviço urbano e transporte interestadual.",
     "examTip": "Não confunda quórum de aprovação da lei orgânica com maioria simples ou sanção do Prefeito.",

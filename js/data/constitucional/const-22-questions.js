@@ -458,19 +458,19 @@ export const CONST_22_QUESTIONS = [
     "difficulty": "dificil",
     "stem": "Gestor propõe suspender atendimento curativo do SUS sob argumento de prioridade constitucional das atividades preventivas. Qual interpretação?",
     "options": [
-      "A prioridade preventiva não exclui serviços assistenciais, conforme art. 198, II.",
-      "Assistência curativa exige RGPS.",
-      "Atendimento curativo só pode ser privado.",
-      "A proposta é exigida pela Constituição."
+      "A prioridade das ações preventivas não exclui serviços assistenciais.",
+      "O acesso a serviços curativos exige contribuição prévia ao RGPS.",
+      "Os serviços curativos devem ser prestados exclusivamente pelo setor privado.",
+      "A prioridade constitucional exige suspender os atendimentos curativos."
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: Integralidade abrange ambos.",
+      "Correta: A integralidade do SUS abrange atividades preventivas e serviços assistenciais. O art. 198, II, dá prioridade às primeiras sem excluir os segundos.",
       "Incorreta: Saúde tem acesso universal.",
       "Incorreta: Não há essa restrição.",
       "Incorreta: O dispositivo rejeita exclusão."
     ],
-    "explanation": "Integralidade abrange ambos. Fundamento: CF, arts. 196–200; EC 140/2026.",
+    "explanation": "A integralidade do SUS abrange atividades preventivas e serviços assistenciais. O art. 198, II, dá prioridade às primeiras sem excluir os segundos. Fundamento: CF, arts. 196–200; EC 140/2026.",
     "concept": "SUS é sistema público de saúde, distinto de previdência contributiva.",
     "trap": "Confundir prioridade e exclusividade.",
     "examTip": "Prioridade preventiva não significa eliminar assistência curativa.",
@@ -516,19 +516,19 @@ export const CONST_22_QUESTIONS = [
     "difficulty": "media",
     "stem": "Qual benefício está expressamente previsto no art. 203, V?",
     "options": [
-      "Pensão por morte de todos os dependentes sem condições.",
-      "Aposentadoria integral automática a qualquer idoso.",
-      "Salário mínimo mensal a todo contribuinte sem requisitos.",
-      "Um salário mínimo mensal à pessoa idosa ou com deficiência que comprove falta de meios, conforme lei."
+      "Pensão por morte a todos os dependentes, sem condições legais.",
+      "Aposentadoria integral automática a qualquer pessoa idosa, ainda que sem contribuição.",
+      "Salário mínimo mensal a todo contribuinte, independentemente de requisitos.",
+      "Um salário mínimo mensal à pessoa idosa ou com deficiência sem meios, conforme lei."
     ],
     "answer": 3,
     "optionComments": [
       "Incorreta: Benefício previdenciário distinto.",
       "Incorreta: Não é o BPC.",
       "Incorreta: Não abrange todo contribuinte.",
-      "Correta: Benefício assistencial."
+      "Correta: O art. 203, V, prevê benefício assistencial de um salário mínimo mensal nas hipóteses indicadas, para quem comprove não possuir meios de manutenção própria ou familiar, conforme a lei."
     ],
-    "explanation": "Benefício assistencial. Fundamento: CF, arts. 201–204; EC 103/2019 e EC 140/2026.",
+    "explanation": "O art. 203, V, prevê benefício assistencial de um salário mínimo mensal nas hipóteses indicadas, para quem comprove não possuir meios de manutenção própria ou familiar, conforme a lei. Fundamento: CF, arts. 201–204; EC 103/2019 e EC 140/2026.",
     "concept": "Previdência protege riscos sociais nos termos contributivos; assistência atende necessidades sociais sob critérios legais.",
     "trap": "Confundir velhice e direito automático.",
     "examTip": "Não confundir BPC com aposentadoria nem presumir concessão automática.",
@@ -578,19 +578,19 @@ export const CONST_22_QUESTIONS = [
     "difficulty": "dificil",
     "stem": "Órgão recusa análise de benefício assistencial a pessoa com deficiência apenas porque nunca contribuiu ao RGPS. Qual conclusão sobre o critério?",
     "options": [
-      "Contribuição prévia não é requisito constitucional da assistência; devem ser verificados os requisitos legais de necessidade.",
-      "A recusa decorre de filiação obrigatória da assistência.",
-      "Todo interessado deve ser automaticamente aprovado.",
-      "Assistência é prestada somente por empresas privadas."
+      "A assistência dispensa contribuição prévia, mas exige requisitos legais.",
+      "A assistência exige filiação contributiva obrigatória, como no RGPS.",
+      "A falta de contribuição dispensa a verificação dos demais requisitos.",
+      "A assistência social é prestada exclusivamente por empresas privadas."
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: Art. 203.",
+      "Correta: A assistência social independe de contribuição prévia. Isso não elimina a verificação dos requisitos legais do benefício pretendido.",
       "Incorreta: Filiação contributiva caracteriza RGPS.",
       "Incorreta: Há requisitos de elegibilidade.",
       "Incorreta: É política pública."
     ],
-    "explanation": "Art. 203. Fundamento: CF, arts. 201–204; EC 103/2019 e EC 140/2026.",
+    "explanation": "A assistência social independe de contribuição prévia. Isso não elimina a verificação dos requisitos legais do benefício pretendido. Fundamento: CF, arts. 201–204; EC 103/2019 e EC 140/2026.",
     "concept": "Previdência protege riscos sociais nos termos contributivos; assistência atende necessidades sociais sob critérios legais.",
     "trap": "Confundir ausência de contribuição com ausência de critérios.",
     "examTip": "Não confundir BPC com aposentadoria nem presumir concessão automática.",
@@ -818,19 +818,19 @@ export const CONST_22_QUESTIONS = [
     "difficulty": "dificil",
     "stem": "Empresa alega que pagar a multa administrativa extingue automaticamente qualquer dever de reparar poluição causada. Qual análise constitucional?",
     "options": [
-      "Reparação só é devida por pessoa física.",
-      "Sanções são independentes da obrigação de reparar danos, nos termos do art. 225, § 3º.",
-      "A proteção ambiental cabe apenas ao Município.",
-      "A multa sempre exclui dever civil."
+      "A obrigação de reparação ambiental alcança apenas pessoas físicas.",
+      "A sanção administrativa não afasta a obrigação de reparar o dano.",
+      "A responsabilidade pela proteção ambiental é exclusiva do Município.",
+      "O pagamento da multa administrativa extingue a obrigação de reparação."
     ],
     "answer": 1,
     "optionComments": [
       "Incorreta: Pessoas jurídicas também são abrangidas.",
-      "Correta: A multa não substitui reparação.",
+      "Correta: Nos termos do art. 225, § 3º, as sanções são independentes da obrigação de reparar os danos. Pagar a multa não extingue automaticamente a obrigação.",
       "Incorreta: Dever compartilhado.",
       "Incorreta: Contraria o dispositivo."
     ],
-    "explanation": "A multa não substitui reparação. Fundamento: CF, art. 225.",
+    "explanation": "Nos termos do art. 225, § 3º, as sanções são independentes da obrigação de reparar os danos. Pagar a multa não extingue automaticamente a obrigação. Fundamento: CF, art. 225.",
     "concept": "Meio ambiente equilibrado é bem de uso comum e essencial à qualidade de vida.",
     "trap": "Tratar penalidade como pagamento substitutivo universal.",
     "examTip": "A obrigação de reparar pode coexistir com outras sanções.",

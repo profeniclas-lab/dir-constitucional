@@ -187,19 +187,19 @@ export const CONST_06_QUESTIONS = [
     "difficulty": "dificil",
     "stem": "Considere empregado submetido à regra geral de jornada, sem situação especial. Em 5/12/2026, qual leitura da EC 141 é correta?",
     "options": [
-      "O repouso de dois dias vigora integralmente desde outubro.",
-      "A primeira etapa de 42 horas ainda não começou; o texto final de 40 não se aplica integralmente nessa data.",
-      "40 horas já são obrigatórias desde a promulgação sem transição.",
-      "42 horas passaram a valer no próprio dia 16/10."
+      "O repouso de dois dias já vigora integralmente desde a promulgação.",
+      "A etapa de 42 horas ainda não começou; tampouco a de 40 horas.",
+      "A jornada de 40 horas já é obrigatória, sem período de transição.",
+      "A etapa de 42 horas começou no próprio dia da promulgação."
     ],
     "answer": 1,
     "optionComments": [
       "Incorreta: O art. 10, I, difere sua vigência.",
-      "Correta: O art. 6º prevê início dois meses após 16/10/2026.",
+      "Correta: Na data indicada (5/12/2026), a primeira etapa ainda não começou: o art. 6º da EC 141 prevê o início dois meses após 16/10/2026. O regime final tampouco se aplica nessa data.",
       "Incorreta: Desconsidera o art. 6º.",
       "Incorreta: A primeira etapa é diferida."
     ],
-    "explanation": "O art. 6º prevê início dois meses após 16/10/2026. Fundamento: CF, art. 7º; EC 141/2026, arts. 1º–10",
+    "explanation": "Na data indicada (5/12/2026), a primeira etapa ainda não começou: o art. 6º da EC 141 prevê o início dois meses após 16/10/2026. O regime final tampouco se aplica nessa data. Fundamento: CF, art. 7º; EC 141/2026, arts. 1º–10.",
     "concept": "O art. 7º protege trabalhadores urbanos e rurais por direitos remuneratórios, de jornada, descanso, proteção contra discriminação e segurança no trabalho.",
     "trap": "Ignorar marcos temporais da emenda.",
     "examTip": "Leia a data da questão e os arts. 6º e 10 da EC; o texto compilado pode mostrar a redação nova antes da integral aplicação.",

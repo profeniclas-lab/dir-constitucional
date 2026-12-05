@@ -696,21 +696,21 @@ export const CONST_20_QUESTIONS = [
     "topic": "Legitimidade e efeitos gerais das decisões",
     "type": "classica",
     "difficulty": "dificil",
-    "stem": "Em ADI, seis ministros votam por inconstitucionalidade e sete votam por efeitos futuros por segurança jurídica, estando os onze presentes. Considerando as duas deliberações e art. 27, qual resultado quanto aos quóruns?",
+    "stem": "Em ADI, com os onze ministros presentes, seis votam pela declaração de inconstitucionalidade e sete votam pela modulação dos efeitos por segurança jurídica. Quais quóruns foram atingidos?",
     "options": [
-      "Somente a modulação tem quórum, pois sete superam seis.",
-      "Nenhuma alcançou quórum porque ambas exigem oito.",
-      "As duas alcançaram quórum de maioria absoluta.",
-      "A declaração alcançou quórum de seis, mas modulação não alcançou os oito votos necessários."
+      "Só a modulação alcançou o quórum, pois obteve sete votos.",
+      "Nenhuma deliberação atingiu o quórum exigido de oito votos.",
+      "Ambas as deliberações atingiram o quórum de maioria absoluta.",
+      "Declaração atingida; modulação sem os oito votos necessários."
     ],
     "answer": 3,
     "optionComments": [
       "Incorreta: Não atinge dois terços.",
       "Incorreta: Declaração exige seis.",
       "Incorreta: Modulação exige 2/3.",
-      "Correta: Maiorias diferentes."
+      "Correta: A declaração alcançou a maioria absoluta de seis ministros. A modulação exige dois terços (oito votos), de modo que sete não bastam."
     ],
-    "explanation": "Maiorias diferentes. Fundamento: CF, arts. 102, § 2º e 103; Lei 9.868/1999, arts. 27–28; Lei 9.882/1999, art. 11.",
+    "explanation": "A declaração alcançou a maioria absoluta de seis ministros. A modulação exige dois terços (oito votos), de modo que sete não bastam. Fundamento: CF, arts. 102, § 2º e 103; Lei 9.868/1999, arts. 27–28; Lei 9.882/1999, art. 11.",
     "concept": "Controle abstrato é objetivo; legitimados universais dispensam pertinência temática, enquanto especiais devem demonstrar relação com suas finalidades segundo jurisprudência.",
     "trap": "Confundir número mínimo para decidir mérito e restringir efeitos.",
     "examTip": "Efeito erga omnes refere-se a alcance subjetivo, ex tunc a alcance temporal.",
@@ -818,19 +818,19 @@ export const CONST_20_QUESTIONS = [
     "difficulty": "dificil",
     "stem": "Lei municipal viola norma federal de reprodução obrigatória pelos Estados. Em ação abstrata estadual, a defesa alega incompetência do TJ apenas porque a norma parâmetro é constitucional federal. Qual resposta reflete Tema 484?",
     "options": [
-      "A competência do TJ é possível para norma federal de reprodução obrigatória, observadas condições do controle estadual.",
-      "STF deve conhecer ADI federal de toda lei municipal.",
-      "TJ jamais pode usar norma da CF em controle abstrato municipal.",
-      "Somente Câmara Municipal pode examinar validade constitucional."
+      "O TJ pode usar norma federal de reprodução obrigatória no controle estadual.",
+      "O STF deve admitir ADI federal contra qualquer lei municipal.",
+      "O TJ não pode utilizar norma da CF como parâmetro de controle municipal.",
+      "A Câmara Municipal detém exclusividade no exame de validade da lei."
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: STF RE 650898.",
+      "Correta: O Tema 484 admite o controle abstrato pelo TJ de lei municipal em face de norma federal de reprodução obrigatória, observadas as condições do controle estadual.",
       "Incorreta: Não é objeto ordinário da ADI federal.",
       "Incorreta: Contraria Tema 484.",
       "Incorreta: Não exclui controle judicial."
     ],
-    "explanation": "STF RE 650898. Fundamento: CF, arts. 125, § 2º, 102, III; STF, Tema 484 (RE 650898).",
+    "explanation": "O Tema 484 admite o controle abstrato pelo TJ de lei municipal em face de norma federal de reprodução obrigatória, observadas as condições do controle estadual. Fundamento: CF, arts. 125, § 2º, 102, III; STF, Tema 484 (RE 650898).",
     "concept": "Art. 125, § 2º autoriza controle abstrato estadual de normas estaduais ou municipais em face da Constituição estadual.",
     "trap": "Ignorar categoria das normas de reprodução obrigatória.",
     "examTip": "Não afirmar que qualquer norma federal serve como parâmetro do TJ: destaque as de reprodução obrigatória.",

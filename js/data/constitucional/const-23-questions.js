@@ -394,21 +394,21 @@ export const CONST_23_QUESTIONS = [
     "topic": "Assembleia Legislativa",
     "type": "classica",
     "difficulty": "media",
-    "stem": "Qual regra ordinária de deliberação consta do art. 34 da CE?",
+    "stem": "Qual regra ordinária de deliberação consta do art. 34 da Constituição do Rio Grande do Norte?",
     "options": [
-      "Três quintos em qualquer deliberação.",
+      "Três quintos dos votos, em qualquer deliberação ordinária.",
       "Maioria dos votos, presente a maioria absoluta dos membros.",
-      "Maioria simples sem presença mínima.",
-      "Unanimidade dos membros."
+      "Maioria simples dos votos, independentemente da presença mínima.",
+      "Unanimidade dos membros, como regra geral de deliberação."
     ],
     "answer": 1,
     "optionComments": [
       "Incorreta: Quórum especial de emenda.",
-      "Correta: Regra geral.",
+      "Correta: A regra ordinária exige maioria dos votos, presente a maioria absoluta dos membros. Não se confunde com quóruns constitucionalmente especiais.",
       "Incorreta: Há requisito de presença.",
       "Incorreta: Não é o quórum ordinário."
     ],
-    "explanation": "Regra geral. Fundamento: Constituição do RN, arts. 32–37 e 45; CF, art. 27.",
+    "explanation": "A regra ordinária exige maioria dos votos, presente a maioria absoluta dos membros. Não se confunde com quóruns constitucionalmente especiais. Fundamento: Constituição do RN, arts. 32–37 e 45; CF, art. 27.",
     "concept": "ALRN exerce Legislativo com sede na capital e autonomia financeira.",
     "trap": "Confundir quórum de votação e presença.",
     "examTip": "Não confundir lei estadual sujeita à sanção e competência privativa da ALRN.",
@@ -456,21 +456,21 @@ export const CONST_23_QUESTIONS = [
     "topic": "Assembleia Legislativa",
     "type": "classica",
     "difficulty": "dificil",
-    "stem": "Emenda à Constituição potiguar é aprovada em apenas um turno por maioria absoluta, e encaminhada ao Governador para sanção. Qual vício?",
+    "stem": "Uma proposta de emenda à Constituição potiguar é aprovada em apenas um turno por maioria absoluta e encaminhada ao Governador para sanção. Quais requisitos constitucionais foram desrespeitados?",
     "options": [
-      "A sanção supre todas as etapas.",
-      "A maioria absoluta basta para qualquer emenda.",
-      "Somente falta aprovação do Senado estadual.",
-      "Desrespeito aos dois turnos, quórum de três quintos e promulgação pela Mesa."
+      "A sanção do Governador supre o segundo turno e o quórum especial.",
+      "A maioria absoluta é suficiente para qualquer emenda estadual.",
+      "Falta apenas a aprovação por uma segunda Casa estadual.",
+      "Inobservância dos dois turnos, três quintos e promulgação pela Mesa."
     ],
     "answer": 3,
     "optionComments": [
       "Incorreta: Não cabe sanção em emenda.",
       "Incorreta: Quórum especial de 3/5.",
       "Incorreta: Não existe essa Casa.",
-      "Correta: Art. 45."
+      "Correta: O art. 45 exige dois turnos, quórum de três quintos e promulgação pela Mesa. Sanção do Governador não supre tais requisitos."
     ],
-    "explanation": "Art. 45. Fundamento: Constituição do RN, arts. 32–37 e 45; CF, art. 27.",
+    "explanation": "O art. 45 exige dois turnos, quórum de três quintos e promulgação pela Mesa. Sanção do Governador não supre tais requisitos. Fundamento: Constituição do RN, arts. 32–37 e 45; CF, art. 27.",
     "concept": "ALRN exerce Legislativo com sede na capital e autonomia financeira.",
     "trap": "Confundir lei ordinária e emenda estadual.",
     "examTip": "Não confundir lei estadual sujeita à sanção e competência privativa da ALRN.",
@@ -578,19 +578,19 @@ export const CONST_23_QUESTIONS = [
     "difficulty": "dificil",
     "stem": "No último ano do mandato estadual, os cargos de Governador e Vice vagam por causas não eleitorais. À luz da ADI 7085 e Resolução 212/2026, qual procedimento?",
     "options": [
-      "Nova eleição para mandato integral de quatro anos.",
-      "Presidente da ALRN assume definitivamente sem eleição.",
-      "TJ escolhe definitivamente governador sem Assembleia.",
-      "Exercício interino segundo art. 60 e eleição indireta pela ALRN em até 30 dias da última vaga."
+      "Eleição para iniciar um novo mandato integral de quatro anos.",
+      "Sucessão definitiva pelo Presidente da ALRN, sem nova eleição.",
+      "Escolha definitiva pelo TJ, sem participação da Assembleia.",
+      "Exercício interino e eleição indireta pela ALRN em até 30 dias."
     ],
     "answer": 3,
     "optionComments": [
       "Incorreta: Eleitos completam período restante.",
       "Incorreta: Regra invalidada.",
       "Incorreta: Não corresponde à resolução.",
-      "Correta: Regra pós-julgamento e resolução."
+      "Correta: Para a hipótese não eleitoral indicada, a regra considerada após a ADI 7085 e a Resolução 212/2026 prevê exercício interino segundo o art. 60 e eleição indireta em até 30 dias da última vaga."
     ],
-    "explanation": "Regra pós-julgamento e resolução. Fundamento: Constituição do RN, arts. 57–61 e 64; CF, art. 28; EC 111/2021; STF, ADI 7085; Resolução ALRN 212/2026.",
+    "explanation": "Para a hipótese não eleitoral indicada, a regra considerada após a ADI 7085 e a Resolução 212/2026 prevê exercício interino segundo o art. 60 e eleição indireta em até 30 dias da última vaga. Fundamento: Constituição do RN, arts. 57–61 e 64; CF, art. 28; EC 111/2021; STF, ADI 7085; Resolução ALRN 212/2026.",
     "concept": "Executivo estadual é exercido pelo Governador auxiliado por secretários; mandato de quatro anos.",
     "trap": "Aplicar texto antigo sem controle de constitucionalidade.",
     "examTip": "A versão consolidada de 2024 ainda contém § 2º superado pelo STF; cuidado com questão literal antiga.",
@@ -818,19 +818,19 @@ export const CONST_23_QUESTIONS = [
     "difficulty": "dificil",
     "stem": "Em exercício sobre avaliação de políticas públicas da CE do RN, pergunta-se qual é o órgão central do sistema permanente criado no art. 55-A. Qual alternativa?",
     "options": [
-      "Governador exclusivamente, sem integração dos Poderes.",
+      "Governador, na condição de gestor exclusivo do sistema.",
       "Tribunal de Justiça, como gestor central de todos os programas.",
-      "Assembleia Legislativa, auxiliada pelo TCE e controles internos, entre outros órgãos pertinentes.",
-      "TCE sozinho, sem participação legislativa."
+      "Assembleia Legislativa, com auxílio do TCE e controles internos.",
+      "Tribunal de Contas, sem participação da Assembleia Legislativa."
     ],
     "answer": 2,
     "optionComments": [
       "Incorreta: O sistema é integrado.",
       "Incorreta: Não é atribuição do art. 55-A.",
-      "Correta: EC estadual 24/2024.",
+      "Correta: O art. 55-A define a Assembleia Legislativa como órgão central do sistema, auxiliada pelo TCE, controles internos e demais órgãos pertinentes.",
       "Incorreta: O órgão central é ALRN."
     ],
-    "explanation": "EC estadual 24/2024. Fundamento: Constituição do RN, arts. 52–56 e 55-A; EC estadual 24/2024; CF, arts. 70, 71 e 75; EC federal 139/2026.",
+    "explanation": "O art. 55-A define a Assembleia Legislativa como órgão central do sistema, auxiliada pelo TCE, controles internos e demais órgãos pertinentes. Fundamento: Constituição do RN, arts. 52–56 e 55-A; EC estadual 24/2024; CF, arts. 70, 71 e 75; EC federal 139/2026.",
     "concept": "Controle externo da ALRN com auxílio do Tribunal de Contas e controle interno integrado dos Poderes.",
     "trap": "Ignorar atualização específica de 2024.",
     "examTip": "Não confundir sete conselheiros estaduais com nove ministros federais.",

@@ -338,19 +338,19 @@ export const CONST_16_QUESTIONS = [
     "difficulty": "dificil",
     "stem": "Proposta estadual prevê extinguir Tribunal de Contas existente, alegando ser instituição temporária que pode ser suprimida pelo Legislativo local. Considerando EC 139/2026, qual análise?",
     "options": [
-      "É permitida porque apenas TCU é permanente.",
-      "A proposta contraria o caráter permanente e a vedação constitucional de extinção prevista no art. 75.",
-      "É livre por autonomia estadual, sem limite constitucional.",
-      "É necessária somente aprovação por decreto do Governador."
+      "A permanência institucional se aplica exclusivamente ao TCU.",
+      "A extinção proposta contraria a vedação expressa do art. 75.",
+      "A autonomia estadual permite a extinção sem limite constitucional.",
+      "A extinção depende apenas de decreto expedido pelo Governador."
     ],
     "answer": 1,
     "optionComments": [
       "Incorreta: A regra trata dos Tribunais de Contas nos termos do art. 75.",
-      "Correta: A emenda protege a permanência institucional.",
+      "Correta: A redação examinada do art. 75 protege a permanência dos Tribunais de Contas e veda sua extinção. A autonomia local não afasta essa proteção.",
       "Incorreta: Autonomia não afasta art. 75.",
       "Incorreta: A forma não sana a proibição."
     ],
-    "explanation": "A emenda protege a permanência institucional. Fundamento: CF, arts. 73, 75 e 31, § 1º; EC 122/2022 e EC 139/2026.",
+    "explanation": "A redação examinada do art. 75 protege a permanência dos Tribunais de Contas e veda sua extinção. A autonomia local não afasta essa proteção. Fundamento: CF, arts. 73, 75 e 31, § 1º; EC 122/2022 e EC 139/2026.",
     "concept": "TCU tem nove ministros, sede no DF, quadro próprio e jurisdição nacional. Não integra o Poder Judiciário.",
     "trap": "Omitir alteração recente do art. 75.",
     "examTip": "Não memorizar idade antiga de menos de 65; não confundir permanência institucional com mandato de ministro.",
@@ -818,19 +818,19 @@ export const CONST_16_QUESTIONS = [
     "difficulty": "dificil",
     "stem": "Administração direta pretende criar cargos com aumento permanente de despesa, dispondo de dotação suficiente, mas sem autorização específica na LDO. Segundo art. 169, § 1º, qual análise?",
     "options": [
-      "Criação de cargos jamais exige dotação orçamentária prévia.",
-      "A dotação por si não basta; exige-se autorização específica na LDO para a hipótese descrita.",
-      "A dotação suficiente dispensa sempre a autorização na LDO.",
-      "Basta autorização na LOA, sem nenhuma condição na LDO."
+      "A criação de cargos dispensa dotação orçamentária prévia.",
+      "Além de dotação, exige-se autorização específica na LDO.",
+      "A dotação suficiente torna dispensável a autorização na LDO.",
+      "Autorização na LOA substitui a exigência prevista para a LDO."
     ],
     "answer": 1,
     "optionComments": [
       "Incorreta: Inciso I exige dotação suficiente.",
-      "Correta: Os incisos I e II estabelecem condições cumulativas.",
+      "Correta: No caso da administração direta, a dotação suficiente e a autorização específica na LDO são condições cumulativas previstas no art. 169, § 1º, I e II.",
       "Incorreta: Não para administração direta.",
       "Incorreta: O inciso II exige autorização específica na LDO."
     ],
-    "explanation": "Os incisos I e II estabelecem condições cumulativas. Fundamento: CF, arts. 167 e 169.",
+    "explanation": "No caso da administração direta, a dotação suficiente e a autorização específica na LDO são condições cumulativas previstas no art. 169, § 1º, I e II. Fundamento: CF, arts. 167 e 169.",
     "concept": "Art. 167 delimita ações orçamentárias vedadas, e art. 169 disciplina despesa com pessoal segundo lei complementar.",
     "trap": "Verificar só uma das duas condições.",
     "examTip": "Não confundir crédito extraordinário com suplementar/especial; CF não fixa os percentuais gerais da LRF no caput do art. 169.",

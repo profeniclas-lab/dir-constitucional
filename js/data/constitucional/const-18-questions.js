@@ -96,21 +96,21 @@ export const CONST_18_QUESTIONS = [
     "topic": "Estrutura do Poder Judiciário",
     "type": "classica",
     "difficulty": "dificil",
-    "stem": "Um projeto sobre organização de tribunal estadual ignora a iniciativa privativa conferida pela Constituição aos tribunais. Que aspecto deve ser examinado?",
+    "stem": "Um projeto de lei sobre organização de tribunal estadual ignora a iniciativa privativa conferida pela Constituição aos tribunais. Qual parâmetro constitucional deve ser examinado?",
     "options": [
-      "A competência de iniciativa e organização judiciária do art. 96, conforme matéria.",
-      "A possibilidade de CNJ promulgar a lei diretamente.",
-      "O art. 70, que atribui iniciativa geral ao TCU.",
-      "Apenas a vontade política do chefe do Executivo."
+      "A iniciativa e a organização judiciária conforme o art. 96.",
+      "A competência do CNJ para promulgar diretamente a lei.",
+      "A iniciativa geral atribuída ao TCU pelo art. 70.",
+      "A vontade do Executivo, independentemente da iniciativa reservada."
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: Autonomia tem proteção constitucional.",
+      "Correta: A Constituição protege a autonomia dos tribunais e reserva iniciativa conforme a matéria. É necessário examinar a competência prevista no art. 96.",
       "Incorreta: Não possui poder legislativo geral.",
       "Incorreta: Trata de fiscalização.",
       "Incorreta: Competência constitucional não é dispensável."
     ],
-    "explanation": "Autonomia tem proteção constitucional. Fundamento: CF, arts. 92–94, 96 e 99.",
+    "explanation": "A Constituição protege a autonomia dos tribunais e reserva iniciativa conforme a matéria. É necessário examinar a competência prevista no art. 96. Fundamento: CF, arts. 92–94, 96 e 99.",
     "concept": "O Judiciário é organizado em órgãos nacionais, federais especializados e justiça comum estadual; CNJ é órgão de controle, não instância recursal jurisdicional.",
     "trap": "Confundir autonomia com soberania ou iniciativa irrestrita.",
     "examTip": "TCU e Ministério Público não são órgãos do art. 92.",
@@ -156,9 +156,9 @@ export const CONST_18_QUESTIONS = [
     "difficulty": "media",
     "stem": "No primeiro grau, a vitaliciedade judicial é adquirida após ______ anos de exercício; a estabilidade do art. 41 exige ______.",
     "options": [
-      "três; dois anos.",
-      "cinco; três anos sem avaliação.",
-      "dois; dois anos com avaliação.",
+      "três; dois anos de efetivo exercício e avaliação especial.",
+      "cinco; três anos de efetivo exercício sem avaliação especial.",
+      "dois; dois anos de efetivo exercício e avaliação especial.",
       "dois; três anos de efetivo exercício e avaliação especial."
     ],
     "answer": 3,
@@ -166,9 +166,9 @@ export const CONST_18_QUESTIONS = [
       "Incorreta: Inverte garantias.",
       "Incorreta: Prazo e condição errados.",
       "Incorreta: Estabilidade tem prazo de três.",
-      "Correta: Arts. 95 e 41."
+      "Correta: No primeiro grau, são dois anos para vitaliciedade (art. 95). A estabilidade do art. 41 exige três anos de efetivo exercício e avaliação especial."
     ],
-    "explanation": "Arts. 95 e 41. Fundamento: CF, arts. 93 e 95.",
+    "explanation": "No primeiro grau, são dois anos para vitaliciedade (art. 95). A estabilidade do art. 41 exige três anos de efetivo exercício e avaliação especial. Fundamento: CF, arts. 93 e 95.",
     "concept": "Garantias protegem independência do julgamento e não significam impunidade.",
     "trap": "Confundir garantias de carreiras distintas.",
     "examTip": "Vitaliciedade de juiz não se confunde com estabilidade de servidor efetivo em três anos.",

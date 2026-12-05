@@ -307,19 +307,19 @@ export const CONST_03_QUESTIONS = [
     "difficulty": "dificil",
     "stem": "Um tribunal compra equipamentos e realiza concurso para seu quadro. Qual interpretação é adequada?",
     "options": [
-      "Exerce jurisdição por adquirir bens.",
-      "Subordina-se automaticamente ao Executivo.",
-      "Exerce atividade legislativa típica.",
-      "Exerce função administrativa atípica, compatível com sua autonomia."
+      "Função jurisdicional típica, pela gestão dos equipamentos.",
+      "Função administrativa sob subordinação ao Executivo.",
+      "Função legislativa típica, pela seleção do quadro.",
+      "Função administrativa atípica, com autonomia do tribunal."
     ],
     "answer": 3,
     "optionComments": [
       "Incorreta: Compra administrativa não é decisão jurisdicional.",
       "Incorreta: Autonomia administrativa não implica hierarquia entre Poderes.",
       "Incorreta: Gerir pessoal e bens não equivale a editar leis.",
-      "Correta: A jurisdição não é sua única atividade."
+      "Correta: Gerir compras e pessoal é função administrativa, ainda que exercida pelo Judiciário. A função típica jurisdicional não exclui outras atribuições."
     ],
-    "explanation": "A jurisdição não é sua única atividade. Fundamento: CF, arts. 2º, 49, 62, 70 e 92.",
+    "explanation": "Gerir compras e pessoal é função administrativa, ainda que exercida pelo Judiciário. A função típica jurisdicional não exclui outras atribuições. Fundamento: CF, arts. 2º, 49, 62, 70 e 92.",
     "concept": "O art. 2º identifica Legislativo, Executivo e Judiciário como Poderes independentes e harmônicos. Cada um possui funções predominantes e competências constitucionalmente atribuídas.",
     "trap": "Confundir órgão com natureza de cada ato.",
     "examTip": "Na prova, desconfie de exclusividade absoluta das funções e de afirmações de hierarquia geral entre os Poderes.",
@@ -456,21 +456,21 @@ export const CONST_03_QUESTIONS = [
     "topic": "Objetivos fundamentais",
     "type": "classica",
     "difficulty": "dificil",
-    "stem": "Um programa destina infraestrutura a regiões com acesso inadequado a serviços, com critérios objetivos. Qual objetivo constitucional é mais diretamente mobilizado?",
+    "stem": "Um programa utiliza como critério central a diferença de acesso a serviços entre regiões, destinando infraestrutura às áreas mais desassistidas. Qual objetivo do art. 3º é mobilizado de forma mais específica?",
     "options": [
-      "Concessão de asilo político.",
+      "Construção de uma sociedade livre, justa e solidária.",
       "Redução das desigualdades sociais e regionais.",
-      "Não intervenção internacional.",
-      "Pluralismo político."
+      "Garantia do desenvolvimento nacional.",
+      "Promoção do bem de todos sem discriminação."
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: Não corresponde ao caso.",
-      "Correta: O propósito descrito se conecta ao art. 3º, III.",
-      "Incorreta: Trata de relações externas.",
-      "Incorreta: É fundamento, não o objetivo específico."
+      "Incorreta: É objetivo fundamental, mas não identifica especificamente a redução das disparidades regionais.",
+      "Correta: O critério central é reduzir diferenças regionais de acesso, finalidade prevista no art. 3º, III.",
+      "Incorreta: O programa pode contribuir para o desenvolvimento, mas seu critério específico é a redução de desigualdades regionais.",
+      "Incorreta: É objetivo fundamental, mas o caso destaca diferenças de acesso entre regiões, não discriminação pessoal."
     ],
-    "explanation": "O propósito descrito se conecta ao art. 3º, III. Fundamento: CF, art. 3º, I–IV.",
+    "explanation": "Todos os itens são objetivos fundamentais, mas o critério do programa é reduzir disparidades de acesso entre regiões, conexão mais específica com o art. 3º, III. Fundamento: CF, art. 3º, I–IV.",
     "concept": "O art. 3º indica finalidades constitucionais voltadas à transformação social, ao desenvolvimento e à igualdade.",
     "trap": "Escolher categoria apenas por valor genérico.",
     "examTip": "Atenção aos verbos: garantir desenvolvimento, erradicar pobreza e marginalização, reduzir desigualdades.",
