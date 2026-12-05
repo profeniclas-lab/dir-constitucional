@@ -1,9 +1,17 @@
-/** DIR-CONSTITUCIONAL — Fase D01: somente módulos publicados. */
+/** DIR-CONSTITUCIONAL — Fase D03: somente módulos publicados. */
 import { CONST_01_DIAGNOSTICS } from './constitucional/const-01-diagnostics.js';
 import { CONST_02_DIAGNOSTICS } from './constitucional/const-02-diagnostics.js';
 import { CONST_03_DIAGNOSTICS } from './constitucional/const-03-diagnostics.js';
 import { CONST_04_DIAGNOSTICS } from './constitucional/const-04-diagnostics.js';
-export const DIAGNOSTICS = Object.freeze({...CONST_01_DIAGNOSTICS, ...CONST_02_DIAGNOSTICS, ...CONST_03_DIAGNOSTICS, ...CONST_04_DIAGNOSTICS});
+import { CONST_05_DIAGNOSTICS } from './constitucional/const-05-diagnostics.js';
+import { CONST_06_DIAGNOSTICS } from './constitucional/const-06-diagnostics.js';
+import { CONST_07_DIAGNOSTICS } from './constitucional/const-07-diagnostics.js';
+import { CONST_08_DIAGNOSTICS } from './constitucional/const-08-diagnostics.js';
+import { CONST_09_DIAGNOSTICS } from './constitucional/const-09-diagnostics.js';
+import { CONST_10_DIAGNOSTICS } from './constitucional/const-10-diagnostics.js';
+import { CONST_11_DIAGNOSTICS } from './constitucional/const-11-diagnostics.js';
+import { CONST_12_DIAGNOSTICS } from './constitucional/const-12-diagnostics.js';
+export const DIAGNOSTICS = Object.freeze({...CONST_01_DIAGNOSTICS, ...CONST_02_DIAGNOSTICS, ...CONST_03_DIAGNOSTICS, ...CONST_04_DIAGNOSTICS, ...CONST_05_DIAGNOSTICS, ...CONST_06_DIAGNOSTICS, ...CONST_07_DIAGNOSTICS, ...CONST_08_DIAGNOSTICS, ...CONST_09_DIAGNOSTICS, ...CONST_10_DIAGNOSTICS, ...CONST_11_DIAGNOSTICS, ...CONST_12_DIAGNOSTICS});
 export function getDiagnosticCards(module) {
   const entries = DIAGNOSTICS[module?.id];
   if (!entries || entries.length !== module.subtopics.length) return null;

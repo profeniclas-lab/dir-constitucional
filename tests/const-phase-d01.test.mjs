@@ -18,15 +18,15 @@ import {readFileSync} from 'node:fs';
 
 const node=()=>({innerHTML:'',querySelector:()=>null,querySelectorAll:()=>[]});
 const filled=s=>typeof s==='string'&&s.trim().length>0;
-test('catálogo publicado e conteúdo não contaminam os 19 módulos pendentes',()=>{
+test('catálogo publicado e conteúdo não contaminam os 11 módulos pendentes',()=>{
  assert.deepEqual(validateCatalog(),[]);
- assert.deepEqual(MODULES.map(m=>m.id),['CONST-01','CONST-02','CONST-03','CONST-04']);
- assert.equal(ALL_PLANNED_MODULES.length,23);assert.equal(PENDING_MODULES.length,19);
- assert.equal(Object.keys(LESSONS).length,27);assert.equal(Object.keys(DIAGNOSTICS).length,4);
- assert.equal(QUESTIONS.length,108);assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,108);
- assert.equal(new Set(QUESTIONS.map(q=>q.stem)).size,108);
- assert.equal(new Set(QUESTIONS.map(q=>q.newExample)).size,108);
- assert.equal(new Set(Object.values(LESSONS).map(l=>l.id)).size,27);
+ assert.deepEqual(MODULES.map(m=>m.id),['CONST-01','CONST-02','CONST-03','CONST-04','CONST-05','CONST-06','CONST-07','CONST-08','CONST-09','CONST-10','CONST-11','CONST-12']);
+ assert.equal(ALL_PLANNED_MODULES.length,23);assert.equal(PENDING_MODULES.length,11);
+ assert.equal(Object.keys(LESSONS).length,80);assert.equal(Object.keys(DIAGNOSTICS).length,12);
+ assert.equal(QUESTIONS.length,320);assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,320);
+ assert.equal(new Set(QUESTIONS.map(q=>q.stem)).size,320);
+ assert.equal(new Set(QUESTIONS.map(q=>q.newExample)).size,320);
+ assert.equal(new Set(Object.values(LESSONS).map(l=>l.id)).size,80);
  for(const m of PENDING_MODULES){assert.equal(questionsForModule(m.id).length,0);assert.equal(getDiagnosticCards(m),null);for(const t of m.subtopics)assert.equal(getLesson(t.id),null);}
 });
 test('Opção A: quatro questões por subtópico, duas médias e duas difíceis, uma média C/E, gabaritos e comentários íntegros',()=>{
@@ -60,8 +60,8 @@ test('Opção A: quatro questões por subtópico, duas médias e duas difíceis,
    assert.ok(filled(card.question)&&filled(card.answer));
   }
  }
- assert.equal(QUESTIONS.filter(q=>q.type==='ce'&&q.answer===0).length,14);
- assert.equal(QUESTIONS.filter(q=>q.type==='ce'&&q.answer===1).length,13);
+ assert.equal(QUESTIONS.filter(q=>q.type==='ce'&&q.answer===0).length,39);
+ assert.equal(QUESTIONS.filter(q=>q.type==='ce'&&q.answer===1).length,41);
 });
 for(const m of MODULES){
  test(m.id+' diagnóstico, aulas e nota parcial',()=>{
@@ -87,7 +87,7 @@ for(const m of MODULES){
   assert.equal(new Set(a.ids).size,a.ids.length);
   assert.deepEqual(picked.filter(q=>q.difficulty==='media').map(q=>q.id),pool.filter(q=>q.difficulty==='media').map(q=>q.id));
   assert.equal(picked.filter(q=>q.difficulty==='dificil').length,6);
-  assert.equal(new Set(picked.filter(q=>q.difficulty==='dificil').map(q=>q.subtopicId)).size,6);
+  assert.equal(new Set(picked.filter(q=>q.difficulty==='dificil').map(q=>q.subtopicId)).size,Math.min(6,m.subtopics.length));
   for(let i=0;i<a.ids.length;i++){
    const q=picked[i],order=a.optionOrders[q.id];assert.equal(new Set(order).size,q.options.length);
    assert.ok(order.every(x=>x>=0&&x<q.options.length));if(q.type==='ce')assert.deepEqual(order,[0,1]);
@@ -123,9 +123,9 @@ test('banco autoral filtra por subtópico e origem; avaliação alimenta revisã
  const q=QUESTIONS.find(q=>q.id===a.ids[0]);assert.ok(answerBankQuestion(s,q.id,q.answer));
  assert.ok(assessBankQuestion(s,q.id,'seguro'));renderQuestionBank(n,s);assert.match(n.innerHTML,/segurança/);assert.ok(validateStateForSaving(s));
 });
-test('flashcards reutilizam 27 diagnósticos e não alteram suas notas',()=>{
- const s=createInitialState(),n=node();renderFlashcards(n,s);assert.match(n.innerHTML,/27 subtópicos/);
- assert.ok(startFlashStudy(s));assert.equal(s.progress.flashcardStudy.session.ids.length,27);
+test('flashcards reutilizam 80 diagnósticos e não alteram suas notas',()=>{
+ const s=createInitialState(),n=node();renderFlashcards(n,s);assert.match(n.innerHTML,/80 subtópicos/);
+ assert.ok(startFlashStudy(s));assert.equal(s.progress.flashcardStudy.session.ids.length,80);
  assert.ok(flipFlashStudy(s));assert.ok(rateFlashStudy(s,'sei'));assert.deepEqual(s.progress.diagnostics,{});assert.ok(validateStateForSaving(s));
 });
 test('atualização EC 142/2026 consta da aula e de questão autoral de garantias penais',()=>{

@@ -1,0 +1,160 @@
+{
+  "base": "f66879cfee826331d0c7fe07ac014c7c45a10909",
+  "branch": "nova-arquitetura",
+  "lote": "D02",
+  "aplicacao": "incremental acumulado sobre C ou D01",
+  "modulos_ativos": 8,
+  "modulos_pendentes": 15,
+  "subtopicos": 52,
+  "aulas": 52,
+  "diagnosticos": 52,
+  "questoes_autorais": 208,
+  "novas_questoes": 100,
+  "testes_aprovados": 76,
+  "arquivos": [
+    {
+      "caminho": "docs/FASE_D01_DIR_CONSTITUCIONAL.md",
+      "sha256": "7857113c6acd58e9a2c745e40e1ae320316cd816786617ba419d79e4bff2c6f2"
+    },
+    {
+      "caminho": "docs/FASE_D01_MANIFESTO.json",
+      "sha256": "d8fb7fa4b7949220e6d60d3603973ce7d76de5286d69df1e326e6ce4209ab735"
+    },
+    {
+      "caminho": "docs/FASE_D02_DIR_CONSTITUCIONAL.md",
+      "sha256": "14e76b352b0c6681228113854fd0ba339a7eda6be7d89f2032359f7843c13109"
+    },
+    {
+      "caminho": "js/data/constitucional/const-01-diagnostics.js",
+      "sha256": "b2e1118afee9de778404d48653ce42284fbae0cb902fd983717bcfd7703bb678"
+    },
+    {
+      "caminho": "js/data/constitucional/const-01-lessons.js",
+      "sha256": "629c804dc92433ea9166c9244e0be95c63ed78f47c22a1d8c533709530d41b44"
+    },
+    {
+      "caminho": "js/data/constitucional/const-01-questions.js",
+      "sha256": "4228a75fc44d0707288ee2336939c86f8e68fd1138552a304bd8640a6b7609c4"
+    },
+    {
+      "caminho": "js/data/constitucional/const-02-diagnostics.js",
+      "sha256": "a61ac813c5db2ac180ef8c33e850838774404e8e92cc3f3cbae898a2a034b7e7"
+    },
+    {
+      "caminho": "js/data/constitucional/const-02-lessons.js",
+      "sha256": "a88e16a1ebe048f53dcedc292d04a0e16b300b71853e2e0a2144d1ee4cf2a118"
+    },
+    {
+      "caminho": "js/data/constitucional/const-02-questions.js",
+      "sha256": "ad3acd910e2c0b7898b3648a38787c558476536c23b84d8d4000f4c53e56090b"
+    },
+    {
+      "caminho": "js/data/constitucional/const-03-diagnostics.js",
+      "sha256": "967c05ffcc0cd439d7a313662ca00650f1afd94035115c918f16a651ad769e62"
+    },
+    {
+      "caminho": "js/data/constitucional/const-03-lessons.js",
+      "sha256": "fbfcc7286c63b31c5c4a5af331188794c1a7545bd58c995382e12f80267b788b"
+    },
+    {
+      "caminho": "js/data/constitucional/const-03-questions.js",
+      "sha256": "0f70b9292f048d31576a0088752cf0a00c67895c49943d2af6a8ff2e4cf13646"
+    },
+    {
+      "caminho": "js/data/constitucional/const-04-diagnostics.js",
+      "sha256": "3460dbee48e881e050ae0686958e5b8dfb45388a835c922c9c1a003ec4dcb0af"
+    },
+    {
+      "caminho": "js/data/constitucional/const-04-lessons.js",
+      "sha256": "0c516fc160a55bb44a05736c51ed461ce037d83bb2e2f666c0f49f2cd6e96c74"
+    },
+    {
+      "caminho": "js/data/constitucional/const-04-questions.js",
+      "sha256": "85c6ab7d17620c128b18a3a1e7ef8968a54e2dae65c144af46c2f1eaafc2f0a9"
+    },
+    {
+      "caminho": "js/data/constitucional/const-05-diagnostics.js",
+      "sha256": "975366dc3ea924afbc5d62eb8f2fd14568329b7c6f23503a8ceb6d9555aa16ff"
+    },
+    {
+      "caminho": "js/data/constitucional/const-05-lessons.js",
+      "sha256": "219a38799536b9117a050bcb5cf7f51d04f137f21c89eaad7143d96a20ea74ed"
+    },
+    {
+      "caminho": "js/data/constitucional/const-05-questions.js",
+      "sha256": "5c5c3ce6dc8cd4d292ef679f038e5414d3fca694c7ed88a0b611185a4d25fe8e"
+    },
+    {
+      "caminho": "js/data/constitucional/const-06-diagnostics.js",
+      "sha256": "d641b86812f62e8b0a3e5a837e4159bf7b0bcc705536e782c4cd838cd3064dea"
+    },
+    {
+      "caminho": "js/data/constitucional/const-06-lessons.js",
+      "sha256": "5992f40a0bae56060a9cd81891a8f42b354e44e941315bad024dfc977b4d7427"
+    },
+    {
+      "caminho": "js/data/constitucional/const-06-questions.js",
+      "sha256": "23ccc2a810f148cbecb862978840c42cf981e2e26ebab4b61d87462fc89fb971"
+    },
+    {
+      "caminho": "js/data/constitucional/const-07-diagnostics.js",
+      "sha256": "5caae8d494dff863fcaec1f28c17bb71b6f3520da80fb271d9ec26ba95d7bd52"
+    },
+    {
+      "caminho": "js/data/constitucional/const-07-lessons.js",
+      "sha256": "8cf5fb4056dd9e65bfc29fb0e32a7689c363701ddad68346f040cdacff42cdf1"
+    },
+    {
+      "caminho": "js/data/constitucional/const-07-questions.js",
+      "sha256": "0e34c120f985009154ce2e5346564201b8f593f77ad6e383df2c77b3af2e2baf"
+    },
+    {
+      "caminho": "js/data/constitucional/const-08-diagnostics.js",
+      "sha256": "4361d2801d92c06718a0b768daf4f1f9c3f64490eecb8149d311629d2b4ecd66"
+    },
+    {
+      "caminho": "js/data/constitucional/const-08-lessons.js",
+      "sha256": "50d384426f51b9d2ca4d8675d82a770fcf1260c0434b57a7c3c7d12eb6401cdb"
+    },
+    {
+      "caminho": "js/data/constitucional/const-08-questions.js",
+      "sha256": "593c41e5961cd359bf92caa02021006e0f087d467ab54162750cf907505b48ba"
+    },
+    {
+      "caminho": "js/data/diagnostics.js",
+      "sha256": "a7b9d93c254f8587f8418cbcaec417649b133f20cfd40b6cc5b30f668c9cd986"
+    },
+    {
+      "caminho": "js/data/lessons.js",
+      "sha256": "4c361c772ebe5130703556c7ff6a9269bada20cab872b6c2145a53b8e38f8555"
+    },
+    {
+      "caminho": "js/data/modules.js",
+      "sha256": "843ddfd18ef17575f8bed88e6981f6b352f09101ee94c9b96f555bc18d46f990"
+    },
+    {
+      "caminho": "js/data/questions.js",
+      "sha256": "76b9e5d65f1f0757cdb8a4886387247e93284fc9a043ad2215a98a172866f661"
+    },
+    {
+      "caminho": "tests/LEIA-ME-CONST.md",
+      "sha256": "e349c190a9530116b5119ea1cec05c03b97d093ca3c3e61a8ccd6949e2e8e01b"
+    },
+    {
+      "caminho": "tests/const-phase-b.test.mjs",
+      "sha256": "7805c35e9aaf04b5b4004a8b3089d93a4448c0a94dbc32dd6c60edad4683e879"
+    },
+    {
+      "caminho": "tests/const-phase-c.test.mjs",
+      "sha256": "0a46dee827bd5aab51ac075c3f541c83ee49350891a37eeaa19ec8653f82ea66"
+    },
+    {
+      "caminho": "tests/const-phase-d01.test.mjs",
+      "sha256": "e182b0327948eb1acf0656e2f10c37ef0423f46eff54be419bfba0711a23462d"
+    },
+    {
+      "caminho": "tests/const-phase-d02.test.mjs",
+      "sha256": "0d80a2a59cd5b519f9b96ff78c6b261b0abc9f31528b498520d1cff6621523ec"
+    }
+  ]
+}

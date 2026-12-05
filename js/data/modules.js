@@ -204,7 +204,7 @@ const catalog = [
     "prerequisites": [
       "CONST-04"
     ],
-    "status": "planejado",
+    "status": "disponivel",
     "legalBasis": "CF, art. 5º, LXVIII–LXXIII",
     "conditional": false,
     "subtopics": [
@@ -254,7 +254,7 @@ const catalog = [
     "prerequisites": [
       "CONST-04"
     ],
-    "status": "planejado",
+    "status": "disponivel",
     "legalBasis": "CF, arts. 6º–11",
     "conditional": false,
     "subtopics": [
@@ -299,7 +299,7 @@ const catalog = [
     "prerequisites": [
       "CONST-04"
     ],
-    "status": "planejado",
+    "status": "disponivel",
     "legalBasis": "CF, arts. 12–13",
     "conditional": false,
     "subtopics": [
@@ -345,7 +345,7 @@ const catalog = [
       "CONST-03",
       "CONST-07"
     ],
-    "status": "planejado",
+    "status": "disponivel",
     "legalBasis": "CF, arts. 14–16",
     "conditional": false,
     "subtopics": [
@@ -390,7 +390,7 @@ const catalog = [
     "prerequisites": [
       "CONST-08"
     ],
-    "status": "planejado",
+    "status": "disponivel",
     "legalBasis": "CF, art. 17",
     "conditional": false,
     "subtopics": [
@@ -430,7 +430,7 @@ const catalog = [
     "prerequisites": [
       "CONST-03"
     ],
-    "status": "planejado",
+    "status": "disponivel",
     "legalBasis": "CF, arts. 18–24 e 25, § 1º, e 30",
     "conditional": false,
     "subtopics": [
@@ -480,7 +480,7 @@ const catalog = [
     "prerequisites": [
       "CONST-10"
     ],
-    "status": "planejado",
+    "status": "disponivel",
     "legalBasis": "CF, arts. 18–20 e 25–36",
     "conditional": false,
     "subtopics": [
@@ -531,7 +531,7 @@ const catalog = [
       "CONST-03",
       "CONST-10"
     ],
-    "status": "planejado",
+    "status": "disponivel",
     "legalBasis": "CF, art. 37 e art. 38",
     "conditional": false,
     "subtopics": [

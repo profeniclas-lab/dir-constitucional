@@ -1,9 +1,6 @@
 # Testes ativos do DIR-CONSTITUCIONAL
-Na Fase D — Lote 1 execute a partir da raiz:
+Na Fase D — Lote 3 execute a partir da raiz:
 ```sh
-node --test tests/const-phase-b.test.mjs tests/const-phase-c.test.mjs tests/const-phase-d01.test.mjs
+node --test tests/const-phase-*.test.mjs
 ```
-As suítes B e C mantêm os testes de isolamento e matriz, com expectativas
-atualizadas para 4 módulos publicados. A D01 verifica contratos de dados e
-fluxos dos quatro módulos em estado temporário. A suíte histórica PT-* e
-C03-* continua preservada como referência, não como CI constitucional.
+As suítes B/C/D01 preservam as verificações de isolamento, matriz e fluxos, com expectativas acumuladas de 12 módulos ativos. D02 continua verificando o lote anterior; D03 acrescenta cobertura do lote 03, atualizações normativas e sorteio para módulos com menos de seis subtópicos. As suítes históricas PT-* e C03-* permanecem como referência, não como CI constitucional.

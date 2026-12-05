@@ -46,19 +46,19 @@ test('validador rejeita dados inválidos',()=>{
  assert.ok(validateCatalog(null).length);
 });
 test('planejados não entram no motor pedagógico',()=>{
- assert.equal(MODULES.length,4);assert.equal(PENDING_MODULES.length,19);
+ assert.equal(MODULES.length,12);assert.equal(PENDING_MODULES.length,11);
  for(const m of PENDING_MODULES){assert.equal(m.status,'planejado');assert.equal(getModuleById(m.id),null);assert.deepEqual(questionsForModule(m.id),[]);for(const t of m.subtopics)assert.equal(getSubtopicById(t.id),null);}
- assert.equal(QUESTIONS.length,108);assert.equal(Object.keys(LESSONS).length,27);assert.equal(Object.keys(DIAGNOSTICS).length,4);
+ assert.equal(QUESTIONS.length,320);assert.equal(Object.keys(LESSONS).length,80);assert.equal(Object.keys(DIAGNOSTICS).length,12);
  const s=createInitialState();
- assert.equal(startBankSession(s),true);assert.equal(startSimulado(s,'modulo:CONST-05',20).ok,false);
+ assert.equal(startBankSession(s),true);assert.equal(startSimulado(s,'modulo:CONST-13',20).ok,false);
 });
 test('catálogo visível e não clicável, prioridade e aviso regional',()=>{
  const node={innerHTML:''};
  renderModules(node,createInitialState());
- assert.match(node.innerHTML,/23 módulos planejados · 4 disponíveis · 19 em preparação/);
+ assert.match(node.innerHTML,/23 módulos planejados · 12 disponíveis · 11 em preparação/);
  assert.match(node.innerHTML,/Somente se previsto no edital/);
- assert.equal((node.innerHTML.match(/<article class="module-card"/g)||[]).length,19);
- assert.equal((node.innerHTML.match(/data-module-id=/g)||[]).length,4);
+ assert.equal((node.innerHTML.match(/<article class="module-card"/g)||[]).length,11);
+ assert.equal((node.innerHTML.match(/data-module-id=/g)||[]).length,12);
  assert.match(node.innerHTML,/priority-alta/);
  assert.match(node.innerHTML,/não contam no aproveitamento/);
 });
