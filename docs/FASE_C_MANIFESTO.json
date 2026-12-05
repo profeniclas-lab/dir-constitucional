@@ -1,0 +1,50 @@
+{
+  "phase": "C",
+  "appId": "dir-constitucional",
+  "branch": "nova-arquitetura",
+  "baseCommit": "67ddea1edfc08ce7adb2fdbd5c5bafb483b3ff92",
+  "plannedModules": 23,
+  "subtopics": 155,
+  "activeModules": 0,
+  "tests": {
+    "passed": 42,
+    "failed": 0
+  },
+  "files": [
+    {
+      "path": "js/data/modules.js",
+      "operation": "replace",
+      "sha256": "b89d9324c9d4e7702e71cfa96ad49ed91b7083627178b73692d729ef55f609bc"
+    },
+    {
+      "path": "js/features/modules.js",
+      "operation": "replace",
+      "sha256": "9e1a3321fd77c75bb3ab6fb2b11b233363a8e988ee85d773cff0b11c0a7771d3"
+    },
+    {
+      "path": "tests/const-phase-b.test.mjs",
+      "operation": "replace",
+      "sha256": "ab184d7f64527855dfcc22e9dfcb152b52f1a7d0a72daee4b081966b00583ec4"
+    },
+    {
+      "path": "tests/const-phase-c.test.mjs",
+      "operation": "add",
+      "sha256": "7841fdfe9dd79506cc54736d56e1203d432c15f26dcab7bb47287e9c763ef76a"
+    },
+    {
+      "path": "tests/LEIA-ME-CONST.md",
+      "operation": "replace",
+      "sha256": "dff8222d4621d3a8c135eddeb9527dbfe501692b6a9ef680e40836f75297fca3"
+    },
+    {
+      "path": "docs/FASE_C_MATRIZ_CURRICULAR.csv",
+      "operation": "add",
+      "sha256": "b266dad6cc31c1c62d52de060c76e16eabafd97f56f61c6b3a6cac2ac3503833"
+    },
+    {
+      "path": "docs/FASE_C_DIR_CONSTITUCIONAL.md",
+      "operation": "add",
+      "sha256": "549322dfb4efed52d4a3d619eb145f55f888b3dd086e8376974c2e12e92f33e9"
+    }
+  ]
+}

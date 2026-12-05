@@ -1,6 +1,12 @@
 # Testes ativos do DIR-CONSTITUCIONAL
-Na Fase B execute:
+Na Fase C execute, a partir da raiz:
 ```sh
-node --test tests/const-phase-b.test.mjs
+node --test tests/const-phase-b.test.mjs tests/const-phase-c.test.mjs
 ```
-Os arquivos de teste pt-*.test.mjs e c03-*.test.mjs herdados são referências históricas do PT-ESTUDO, preservadas sem alteração. Não execute a suíte antiga por glob para homologar o catálogo constitucional vazio; ela contém contratos e contagens específicas de Português. As fases seguintes acrescentarão suítes de catálogo, motor e conteúdo constitucional. Não há workflow de CI adicionado nessa fase.
+A suíte B mantém as verificações de identidade, storage, backups, tema e Drive;
+somente a expectativa de catálogo vazio foi atualizada para 23 módulos planejados
+e nenhum publicado. A suíte C valida a matriz curricular e sua separação do
+motor pedagógico. Os arquivos pt-*.test.mjs e c03-*.test.mjs são referências
+históricas do PT-ESTUDO, preservadas sem alteração. Não execute a suíte antiga
+por glob para homologar o catálogo constitucional. As fases seguintes
+acrescentarão suítes de conteúdo e CI. Nenhum workflow foi adicionado nesta fase.
