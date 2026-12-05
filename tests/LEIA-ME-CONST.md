@@ -1,4 +1,5 @@
 # Testes ativos do DIR-CONSTITUCIONAL
+Na Fase E03, a suíte adicional verifica seis pontos de mérito e detecta alteração dos contratos históricos dos itens autorais. Uma futura revisão de gabarito exige registro explícito e revisão deliberada da assinatura correspondente.
 Na Fase E02 execute a partir da raiz (Node.js 22 ou superior):
 ```sh
 node --test tests/const-phase-*.test.mjs

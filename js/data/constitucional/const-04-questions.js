@@ -799,7 +799,7 @@ export const CONST_04_QUESTIONS = [
       "Correta: I confunde pena pessoal e consequências patrimoniais.",
       "Incorreta: I falsa."
     ],
-    "explanation": "I confunde pena pessoal e consequências patrimoniais. Fundamento: CF, art. 5º, XXXIX–XL, XLV–XLVII (incluído XLVI-A), LVI–LVIII, LXI–LXVI, LXXX–LXXXI; EC 142/2026, art. 1º.",
+    "explanation": "I confunde pena pessoal e consequências patrimoniais. A assertiva II reproduz a garantia constitucional; isso não exclui a interpretação específica do STF sobre execução da pena após condenação pelo júri. Fundamento: CF, art. 5º, XXXIX–XL, XLV–XLVII (incluído XLVI-A), LVI–LVIII, LXI–LXVI, LXXX–LXXXI; EC 142/2026, art. 1º; STF, Tema 1068 (RE 1.235.340).",
     "concept": "Legalidade penal exige lei anterior definindo crime e pena; irretroatividade impede lei penal posterior prejudicial, com exceção da retroatividade favorável.",
     "trap": "Confundir responsabilidade patrimonial e pena.",
     "examTip": "Identifique se a questão é sobre criação de crime, aplicação temporal, prova ou pena.",
@@ -807,7 +807,7 @@ export const CONST_04_QUESTIONS = [
     "challenge": "Qual inciso assegura a pessoalidade?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA",
-    "legalBasis": "CF, art. 5º, XXXIX–XL, XLV–XLVII (incluído XLVI-A), LVI–LVIII, LXI–LXVI, LXXX–LXXXI; EC 142/2026, art. 1º."
+    "legalBasis": "CF, art. 5º, XXXIX–XL, XLV–XLVII (incluído XLVI-A), LVI–LVIII, LXI–LXVI, LXXX–LXXXI; EC 142/2026, art. 1º; STF, Tema 1068 (RE 1.235.340)"
   },
   {
     "id": "Q-CONST-04-007-04",
@@ -1039,7 +1039,7 @@ export const CONST_04_QUESTIONS = [
       "Incorreta: II falsa e I verdadeira.",
       "Incorreta: A equivalência depende dos requisitos expressos."
     ],
-    "explanation": "II ignora o requisito de direitos humanos e rito especial. Fundamento: CF, art. 5º, §§ 1º–4º; art. 60, § 4º, IV; doutrina dos limites.",
+    "explanation": "II ignora o requisito de direitos humanos e rito especial. Tratados de direitos humanos incorporados sem o rito qualificado têm posição supralegal, conforme o STF. Fundamento: CF, art. 5º, §§ 1º–4º; art. 60, § 4º, IV; doutrina dos limites; STF, RE 466.343 (Tema 60).",
     "concept": "O § 1º do art. 5º prevê aplicação imediata das normas definidoras dos direitos e garantias fundamentais. O § 2º explicita que o catálogo não é fechado.",
     "trap": "Generalizar o § 3º.",
     "examTip": "Não confunda o rito qualificado do § 3º com aprovação ordinária de qualquer tratado nem aplicação imediata com ausência de regulamentação.",
@@ -1047,7 +1047,7 @@ export const CONST_04_QUESTIONS = [
     "challenge": "Quais requisitos distinguem essa equivalência?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA",
-    "legalBasis": "CF, art. 5º, §§ 1º–4º; art. 60, § 4º, IV; doutrina dos limites."
+    "legalBasis": "CF, art. 5º, §§ 1º–4º; art. 60, § 4º, IV; doutrina dos limites; STF, RE 466.343 (Tema 60)"
   },
   {
     "id": "Q-CONST-04-009-04",

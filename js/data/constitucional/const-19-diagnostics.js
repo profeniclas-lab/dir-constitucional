@@ -9,7 +9,7 @@ export const CONST_19_DIAGNOSTICS = {
     {
       "subtopicId": "CONST-19-002",
       "front": "Como o MP se organiza e quais garantias dos seus membros?",
-      "back": "MP da União (MPF, MPT, MPM, MPDFT) e MPs estaduais. Vitaliciedade após dois anos, inamovibilidade com ressalva e irredutibilidade de subsídio. (Referência: CF, arts. 128–129)"
+      "back": "MP da União (MPF, MPT, MPM, MPDFT) e MPs estaduais. Vitaliciedade após dois anos, inamovibilidade com ressalva e irredutibilidade de subsídio. O MPDFT integra o MPU; seu procurador-geral de Justiça é nomeado pelo Presidente da República a partir da lista tríplice. (Referência: LC 75/1993, art. 156; CF, arts. 128–129)"
     },
     {
       "subtopicId": "CONST-19-003",

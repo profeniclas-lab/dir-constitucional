@@ -1,0 +1,120 @@
+[
+  {
+    "arquivo": "js/data/constitucional/const-04-lessons.js",
+    "id": "CONST-04-007",
+    "campos": [
+      "explanation"
+    ],
+    "motivo": "Completar a distinção entre presunção de inocência e execução da condenação pelo júri."
+  },
+  {
+    "arquivo": "js/data/constitucional/const-04-questions.js",
+    "id": "Q-CONST-04-007-03",
+    "campos": [
+      "explanation",
+      "legalBasis"
+    ],
+    "motivo": "Evitar dedução absoluta a partir da literalidade do inciso LVII."
+  },
+  {
+    "arquivo": "js/data/constitucional/const-04-lessons.js",
+    "id": "CONST-04-009",
+    "campos": [
+      "explanation"
+    ],
+    "motivo": "Distinguir equivalência a emenda de supralegalidade."
+  },
+  {
+    "arquivo": "js/data/constitucional/const-04-diagnostics.js",
+    "id": "CONST-04-009",
+    "campos": [
+      "back"
+    ],
+    "motivo": "Aprofundar a resposta sem alterar a pergunta diagnóstica."
+  },
+  {
+    "arquivo": "js/data/constitucional/const-04-questions.js",
+    "id": "Q-CONST-04-009-03",
+    "campos": [
+      "explanation",
+      "legalBasis"
+    ],
+    "motivo": "Precisar o fundamento da assertiva II."
+  },
+  {
+    "arquivo": "js/data/constitucional/const-05-lessons.js",
+    "id": "CONST-05-003",
+    "campos": [
+      "explanation"
+    ],
+    "motivo": "Identificar súmulas já abordadas na aula."
+  },
+  {
+    "arquivo": "js/data/constitucional/const-05-questions.js",
+    "id": "Q-CONST-05-003-03",
+    "campos": [
+      "explanation",
+      "legalBasis"
+    ],
+    "motivo": "Referenciar jurisprudência diretamente pertinente, sem trocar a resposta."
+  },
+  {
+    "arquivo": "js/data/constitucional/const-05-lessons.js",
+    "id": "CONST-05-005",
+    "campos": [
+      "explanation"
+    ],
+    "motivo": "Precisar a base normativa dos prazos para caracterizar interesse de agir."
+  },
+  {
+    "arquivo": "js/data/constitucional/const-05-questions.js",
+    "id": "Q-CONST-05-005-04",
+    "campos": [
+      "explanation",
+      "legalBasis"
+    ],
+    "motivo": "Precisão da referência legal do prazo."
+  },
+  {
+    "arquivo": "js/data/constitucional/const-11-lessons.js",
+    "id": "CONST-11-003",
+    "campos": [
+      "explanation"
+    ],
+    "motivo": "Atualizar módulo de municípios e evitar divergência com CONST-16."
+  },
+  {
+    "arquivo": "js/data/constitucional/const-11-questions.js",
+    "id": "Q-CONST-11-003-03",
+    "campos": [
+      "explanation",
+      "legalBasis"
+    ],
+    "motivo": "Atualizar comentário da questão de controle externo."
+  },
+  {
+    "arquivo": "js/data/constitucional/const-19-lessons.js",
+    "id": "CONST-19-002",
+    "campos": [
+      "explanation"
+    ],
+    "motivo": "Explicitar autoridade competente no MPDFT."
+  },
+  {
+    "arquivo": "js/data/constitucional/const-19-diagnostics.js",
+    "id": "CONST-19-002",
+    "campos": [
+      "back"
+    ],
+    "motivo": "Distinguir MPDFT e MPs estaduais."
+  },
+  {
+    "arquivo": "js/data/constitucional/const-19-questions.js",
+    "id": "Q-CONST-19-002-01",
+    "campos": [
+      "explanation",
+      "legalBasis"
+    ],
+    "motivo": "Reforçar distinção federativa."
+  }
+]

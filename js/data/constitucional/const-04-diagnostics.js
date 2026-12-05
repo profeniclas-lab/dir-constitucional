@@ -44,7 +44,7 @@ export const CONST_04_DIAGNOSTICS = {
     {
       "subtopicId": "CONST-04-009",
       "front": "O catálogo de direitos fundamentais termina no art. 5º?",
-      "back": "Não. O § 2º admite direitos decorrentes do regime, princípios e tratados internacionais de que o Brasil seja parte. O § 3º prevê equivalência a emendas para tratados de direitos humanos aprovados pelo rito qualificado indicado. (Referência: CF, art. 5º, §§ 1º–4º; art. 60, § 4º, IV; doutrina dos limites.)"
+      "back": "Não. O § 2º admite direitos decorrentes do regime, princípios e tratados internacionais de que o Brasil seja parte. O § 3º prevê equivalência a emendas para tratados de direitos humanos aprovados pelo rito qualificado indicado. Conforme o STF, os tratados de direitos humanos incorporados sem rito qualificado têm posição supralegal. (Referência: STF, RE 466.343 (Tema 60); CF, art. 5º, §§ 1º–4º; art. 60, § 4º, IV; doutrina dos limites.)"
     }
   ]
 };

@@ -319,7 +319,7 @@ export const CONST_11_QUESTIONS = [
       "Incorreta: I foi incluída indevidamente. Exigem-se dois terços dos membros. III foi incluída indevidamente. O art. 31 inclui sistemas de controle interno.",
       "Incorreta: I foi incluída indevidamente. Exigem-se dois terços dos membros."
     ],
-    "explanation": "I: falsa — Exigem-se dois terços dos membros. II: verdadeira — Art. 31. III: falsa — O art. 31 inclui sistemas de controle interno. Fundamento: CF, arts. 29–31.",
+    "explanation": "I: falsa — Exigem-se dois terços dos membros. II: verdadeira — Art. 31. III: falsa — O art. 31 inclui sistemas de controle interno. A EC 139/2026 manteve o auxílio técnico ao Legislativo municipal e reforçou a proteção institucional das Cortes de Contas. Fundamento: CF, arts. 29–31; EC 139/2026; CF, arts. 31, § 1º, e 75.",
     "concept": "Municípios têm lei orgânica, Executivo e Legislativo locais. Não possuem Constituição estadual própria nem Poder Judiciário municipal.",
     "trap": "Confundir auxílio técnico com julgamento político e quórum.",
     "examTip": "Não confunda quórum de aprovação da lei orgânica com maioria simples ou sanção do Prefeito.",
@@ -327,7 +327,7 @@ export const CONST_11_QUESTIONS = [
     "challenge": "A Câmara possui competência de controle externo?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA",
-    "legalBasis": "CF, arts. 29–31"
+    "legalBasis": "CF, arts. 29–31; EC 139/2026; CF, arts. 31, § 1º, e 75"
   },
   {
     "id": "Q-CONST-11-003-04",

@@ -319,7 +319,7 @@ export const CONST_05_QUESTIONS = [
       "Incorreta: A proteção pode abranger parte.",
       "Incorreta: A autorização especial não é requisito."
     ],
-    "explanation": "A entidade de classe pode defender parte dos integrantes, observados pertinência e demais requisitos. A autorização especial individual é dispensada. Fundamento: CF, art. 5º, LXX; Lei 12.016/2009, art. 21.",
+    "explanation": "A entidade de classe pode defender parte dos integrantes, observados pertinência e demais requisitos. A autorização especial individual é dispensada. As Súmulas 629 e 630 explicitam essas duas possibilidades. Fundamento: CF, art. 5º, LXX; Lei 12.016/2009, art. 21; STF, Súmulas 629 e 630.",
     "concept": "O MS coletivo protege direitos líquidos e certos de grupo por legitimados específicos, sem exigir autorização individual especial dos substituídos.",
     "trap": "Confundir representação ordinária com substituição.",
     "examTip": "Não confundir um ano de funcionamento da associação com prazo geral de impetração.",
@@ -327,7 +327,7 @@ export const CONST_05_QUESTIONS = [
     "challenge": "Qual requisito de prova permanece?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA",
-    "legalBasis": "CF, art. 5º, LXX; Lei 12.016/2009, art. 21"
+    "legalBasis": "CF, art. 5º, LXX; Lei 12.016/2009, art. 21; STF, Súmulas 629 e 630"
   },
   {
     "id": "Q-CONST-05-003-04",
@@ -590,7 +590,7 @@ export const CONST_05_QUESTIONS = [
       "Correta: A Lei 9.507 admite prova desse silêncio.",
       "Incorreta: O objeto não é locomoção."
     ],
-    "explanation": "A Lei 9.507 admite prova desse silêncio. Fundamento: CF, art. 5º, LXXII e LXXVII; Lei 9.507/1997, arts. 7º e 8º",
+    "explanation": "A Lei 9.507 admite prova desse silêncio. O dispositivo específico é o art. 8º, parágrafo único, I (pedido de acesso). Fundamento: CF, art. 5º, LXXII e LXXVII; Lei 9.507/1997, arts. 7º e 8º; Lei 9.507/1997, art. 8º, parágrafo único, I–III.",
     "concept": "HD protege informação pessoal em banco governamental ou de caráter público. É gratuito.",
     "trap": "Trocar prazos de acesso e correção.",
     "examTip": "Memorize a titularidade do dado e a gratuidade; não confunda com direito de certidão.",
@@ -598,7 +598,7 @@ export const CONST_05_QUESTIONS = [
     "challenge": "Que prazo é previsto para retificação?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA",
-    "legalBasis": "CF, art. 5º, LXXII e LXXVII; Lei 9.507/1997, arts. 7º e 8º"
+    "legalBasis": "CF, art. 5º, LXXII e LXXVII; Lei 9.507/1997, arts. 7º e 8º; Lei 9.507/1997, art. 8º, parágrafo único, I–III"
   },
   {
     "id": "Q-CONST-05-006-01",

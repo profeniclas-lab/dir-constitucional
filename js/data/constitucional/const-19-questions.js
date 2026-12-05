@@ -137,7 +137,7 @@ export const CONST_19_QUESTIONS = [
       "Correta: Art. 128, I, d.",
       "Incorreta: A assertiva é verdadeira: Art. 128, I, d."
     ],
-    "explanation": "Art. 128, I, d. Fundamento: CF, arts. 128–129.",
+    "explanation": "Art. 128, I, d. A nomeação do procurador-geral de Justiça do MPDFT compete ao Presidente da República, a partir da lista tríplice. Fundamento: CF, arts. 128–129; LC 75/1993, art. 156.",
     "concept": "MPU reúne quatro ramos distintos; MPs estaduais têm organização própria nos limites constitucionais.",
     "trap": "Tomar DF como MP estadual.",
     "examTip": "PGR permite recondução sem limite numérico expresso na CF; chefias estaduais têm uma recondução.",
@@ -145,7 +145,7 @@ export const CONST_19_QUESTIONS = [
     "challenge": "Quais outros ramos compõem MPU?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA",
-    "legalBasis": "CF, arts. 128–129"
+    "legalBasis": "CF, arts. 128–129; LC 75/1993, art. 156"
   },
   {
     "id": "Q-CONST-19-002-02",
