@@ -9,7 +9,7 @@ const catalog = [
     "priority": "alta",
     "objective": "Distinguir conceitos, classificações e efeitos das normas constitucionais.",
     "prerequisites": [],
-    "status": "planejado",
+    "status": "disponivel",
     "legalBasis": "CF/1988 (estrutura e disposições gerais)",
     "conditional": false,
     "subtopics": [
@@ -54,7 +54,7 @@ const catalog = [
     "prerequisites": [
       "CONST-01"
     ],
-    "status": "planejado",
+    "status": "disponivel",
     "legalBasis": "CF, art. 60 e ADCT",
     "conditional": false,
     "subtopics": [
@@ -99,7 +99,7 @@ const catalog = [
     "prerequisites": [
       "CONST-01"
     ],
-    "status": "planejado",
+    "status": "disponivel",
     "legalBasis": "CF, arts. 1º–4º",
     "conditional": false,
     "subtopics": [
@@ -144,7 +144,7 @@ const catalog = [
     "prerequisites": [
       "CONST-03"
     ],
-    "status": "planejado",
+    "status": "disponivel",
     "legalBasis": "CF, art. 5º",
     "conditional": false,
     "subtopics": [

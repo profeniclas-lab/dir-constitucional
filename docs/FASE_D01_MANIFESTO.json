@@ -1,0 +1,129 @@
+{
+  "appId": "dir-constitucional",
+  "phase": "D01",
+  "branch": "nova-arquitetura",
+  "baseCommit": "f66879cfee826331d0c7fe07ac014c7c45a10909",
+  "publishedModules": [
+    "CONST-01",
+    "CONST-02",
+    "CONST-03",
+    "CONST-04"
+  ],
+  "subtopics": 27,
+  "diagnostics": 27,
+  "lessons": 27,
+  "questions": 108,
+  "medium": 54,
+  "hard": 54,
+  "tests": {
+    "passed": 59,
+    "failed": 0
+  },
+  "files": [
+    {
+      "path": "js/data/modules.js",
+      "operation": "replace",
+      "sha256": "f7486b681abe3db1e645c3a004ea8dcb467efdf26ae9d262cc7e1d71c16e26ae"
+    },
+    {
+      "path": "js/data/diagnostics.js",
+      "operation": "replace",
+      "sha256": "63dc37b786eae3955404d6291898f6a89955735df872af26fd290a47ce680ab5"
+    },
+    {
+      "path": "js/data/lessons.js",
+      "operation": "replace",
+      "sha256": "103f906b8b72f293eabb34eee2334c7908fdeb8a4efd71bc3824c7674851a45f"
+    },
+    {
+      "path": "js/data/questions.js",
+      "operation": "replace",
+      "sha256": "25a962fd2b25364020b27169fbfe6dd9304783885956efa1513406a67d69747a"
+    },
+    {
+      "path": "js/data/constitucional/const-01-diagnostics.js",
+      "operation": "add",
+      "sha256": "b2e1118afee9de778404d48653ce42284fbae0cb902fd983717bcfd7703bb678"
+    },
+    {
+      "path": "js/data/constitucional/const-01-lessons.js",
+      "operation": "add",
+      "sha256": "629c804dc92433ea9166c9244e0be95c63ed78f47c22a1d8c533709530d41b44"
+    },
+    {
+      "path": "js/data/constitucional/const-01-questions.js",
+      "operation": "add",
+      "sha256": "4228a75fc44d0707288ee2336939c86f8e68fd1138552a304bd8640a6b7609c4"
+    },
+    {
+      "path": "js/data/constitucional/const-02-diagnostics.js",
+      "operation": "add",
+      "sha256": "a61ac813c5db2ac180ef8c33e850838774404e8e92cc3f3cbae898a2a034b7e7"
+    },
+    {
+      "path": "js/data/constitucional/const-02-lessons.js",
+      "operation": "add",
+      "sha256": "a88e16a1ebe048f53dcedc292d04a0e16b300b71853e2e0a2144d1ee4cf2a118"
+    },
+    {
+      "path": "js/data/constitucional/const-02-questions.js",
+      "operation": "add",
+      "sha256": "ad3acd910e2c0b7898b3648a38787c558476536c23b84d8d4000f4c53e56090b"
+    },
+    {
+      "path": "js/data/constitucional/const-03-diagnostics.js",
+      "operation": "add",
+      "sha256": "967c05ffcc0cd439d7a313662ca00650f1afd94035115c918f16a651ad769e62"
+    },
+    {
+      "path": "js/data/constitucional/const-03-lessons.js",
+      "operation": "add",
+      "sha256": "fbfcc7286c63b31c5c4a5af331188794c1a7545bd58c995382e12f80267b788b"
+    },
+    {
+      "path": "js/data/constitucional/const-03-questions.js",
+      "operation": "add",
+      "sha256": "0f70b9292f048d31576a0088752cf0a00c67895c49943d2af6a8ff2e4cf13646"
+    },
+    {
+      "path": "js/data/constitucional/const-04-diagnostics.js",
+      "operation": "add",
+      "sha256": "3460dbee48e881e050ae0686958e5b8dfb45388a835c922c9c1a003ec4dcb0af"
+    },
+    {
+      "path": "js/data/constitucional/const-04-lessons.js",
+      "operation": "add",
+      "sha256": "0c516fc160a55bb44a05736c51ed461ce037d83bb2e2f666c0f49f2cd6e96c74"
+    },
+    {
+      "path": "js/data/constitucional/const-04-questions.js",
+      "operation": "add",
+      "sha256": "85c6ab7d17620c128b18a3a1e7ef8968a54e2dae65c144af46c2f1eaafc2f0a9"
+    },
+    {
+      "path": "tests/const-phase-b.test.mjs",
+      "operation": "replace",
+      "sha256": "2d3e28ca30de577dae520079ad355cd099948d3f80f56c0886e4c710f893fad1"
+    },
+    {
+      "path": "tests/const-phase-c.test.mjs",
+      "operation": "replace",
+      "sha256": "b10ca5009b13aa2c98455d6f109a3ab7067fd9807deadc0980a9b4121743f847"
+    },
+    {
+      "path": "tests/const-phase-d01.test.mjs",
+      "operation": "add",
+      "sha256": "fed1d4191025742fa5ffe603807f0ab478138988af20c6c01f4e9aa5681eac7f"
+    },
+    {
+      "path": "tests/LEIA-ME-CONST.md",
+      "operation": "replace",
+      "sha256": "e3ce5aa329915dcb672fe84e8afb545c2da55834c580b6c524759fb233a2e813"
+    },
+    {
+      "path": "docs/FASE_D01_DIR_CONSTITUCIONAL.md",
+      "operation": "add",
+      "sha256": "7857113c6acd58e9a2c745e40e1ae320316cd816786617ba419d79e4bff2c6f2"
+    }
+  ]
+}
