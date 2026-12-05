@@ -1,4 +1,4 @@
-/** PT-ESTUDO — consolidação não destrutiva dos testes de persistência e dos fluxos pedagógicos. */
+/** DIR-CONSTITUCIONAL — consolidação não destrutiva dos testes de persistência e dos fluxos pedagógicos. */
 import { runPersistenceDiagnostics } from './persistence-diagnostics.js';
 import { runStorageRoundtripTests } from './storage-roundtrip-tests.js';
 import { runRestoreConflictTests } from './restore-conflict-tests.js';
@@ -24,17 +24,17 @@ export function runIntegrationReport() {
     } catch(error){return {name,status:'FALHA',checks:[],note:String(error?.message||error)};}
   });
   const summary={ok:results.filter(s=>s.status==='OK').length,failed:results.filter(s=>s.status==='FALHA').length,pending:results.filter(s=>s.status==='PENDENTE').length};
-  return {version:'PT-CORR-01',generatedAt:new Date().toISOString(),scope:'Diagnóstico automatizado; armazenamento real somente leitura',summary,suites:results,
+  return {version:'CONST-B',generatedAt:new Date().toISOString(),scope:'Diagnóstico automatizado; armazenamento real somente leitura',summary,suites:results,
     manualPending:['Recarga real em perfil de testes','Conflito entre duas abas reais','Restauração real em perfil separado','Confirmação de salvamento após cada fluxo pedagógico'],homologated:false};
 }
 export function formatIntegrationReport(r) {
-  return ['PT-ESTUDO | RELATÓRIO INTEGRADO','Relatório gerado em '+r.generatedAt,'NÃO HOMOLOGADO: testes manuais pendentes.',`Suítes: ${r.summary.ok} OK, ${r.summary.failed} FALHA, ${r.summary.pending} PENDENTE.`,'',...r.suites.flatMap(s=>[`${s.status} — ${s.name}`,...s.checks.map(c=>`  ${c.status} — ${c.name}${c.detail?': '+c.detail:''}`),...(s.note?[s.note]:[])]),'','TESTES MANUAIS PENDENTES:',...r.manualPending.map(x=>'- '+x),'','Nenhuma restauração real é executada por este relatório.'].join('\n');
+  return ['DIR-CONSTITUCIONAL | RELATÓRIO INTEGRADO','Relatório gerado em '+r.generatedAt,'NÃO HOMOLOGADO: testes manuais pendentes.',`Suítes: ${r.summary.ok} OK, ${r.summary.failed} FALHA, ${r.summary.pending} PENDENTE.`,'',...r.suites.flatMap(s=>[`${s.status} — ${s.name}`,...s.checks.map(c=>`  ${c.status} — ${c.name}${c.detail?': '+c.detail:''}`),...(s.note?[s.note]:[])]),'','TESTES MANUAIS PENDENTES:',...r.manualPending.map(x=>'- '+x),'','Nenhuma restauração real é executada por este relatório.'].join('\n');
 }
 export function downloadIntegrationReport(report) {
   const content=formatIntegrationReport(report);
   const blob=new Blob([content],{type:'text/plain;charset=utf-8'});
   const url=URL.createObjectURL(blob);
-  const link=document.createElement('a');link.href=url;link.download='pt-estudo-relatorio-integrado.txt';
+  const link=document.createElement('a');link.href=url;link.download='dir-constitucional-relatorio-integrado.txt';
   document.body.appendChild(link);
   try{link.click();}finally{link.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);}
 }

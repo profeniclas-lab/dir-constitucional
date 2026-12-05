@@ -3,18 +3,19 @@ import { inspectStoredProgress, validateStateForSaving } from "./storage-safety.
 import { establishProgressBaseline, verifyProgressBaseline, acknowledgeProgressWrite } from "./progress-conflict-guard.js";
 
 // O localStorage é compartilhado por todos os caminhos do mesmo domínio GitHub Pages.
-// Nunca ler, alterar ou limpar a chave admEstudo.v2.state a partir deste aplicativo.
-export const STORAGE_KEY = "ptEstudo.v1.state";
+// Nunca ler, alterar ou limpar chaves de outros aplicativos.
+import { STORAGE_KEY } from "../config/identity.js";
+export { STORAGE_KEY };
 
 export function loadState() {
   try {
     const status = inspectStoredProgress();
-    if (!status.ok) { console.error("[PT-ESTUDO] Progresso protegido:", status.message); return createInitialState(); }
+    if (!status.ok) { console.error("[DIR-CONSTITUCIONAL] Progresso protegido:", status.message); return createInitialState(); }
     const raw = window.localStorage.getItem(STORAGE_KEY);
     establishProgressBaseline(raw);
     return status.code === "empty" ? createInitialState() : normalizeState(status.state);
   } catch (error) {
-    console.error("[PT-ESTUDO] Falha ao carregar progresso:", error);
+    console.error("[DIR-CONSTITUCIONAL] Falha ao carregar progresso:", error);
     return createInitialState();
   }
 }
@@ -38,7 +39,7 @@ export function saveState(state) {
     acknowledgeProgressWrite(serialized);
     return { ok: true };
   } catch (error) {
-    console.error("[PT-ESTUDO] Falha ao salvar progresso:", error);
+    console.error("[DIR-CONSTITUCIONAL] Falha ao salvar progresso:", error);
     return { ok: false, error };
   }
 }

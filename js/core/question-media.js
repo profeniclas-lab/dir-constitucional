@@ -1,4 +1,4 @@
-/** PT-ESTUDO | Renderização opcional de imagens e observações técnicas.
+/** DIR-CONSTITUCIONAL | Renderização opcional de imagens e observações técnicas.
  * Não modifica estado, progresso, ordem de alternativas ou gabarito.
  */
 const safe = text => String(text ?? '').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

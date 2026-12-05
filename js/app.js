@@ -1,4 +1,3 @@
-import "./data/questions-f23-lote02.js"; // PT-ESTUDO: entrada legada inativa para questões administrativas.
 import { loadState, saveState } from "./core/storage.js";
 import { isSaveBlocked, reportSaveFailure } from "./core/save-failure-ui.js";
 import { inspectStoredProgress, showStorageSafetyWarning } from "./core/storage-safety.js";
@@ -32,7 +31,7 @@ if (storageSafety.ok) refreshUnifiedReviewQueue(state);
 else showStorageSafetyWarning(storageSafety);
 const mainElement = document.getElementById("main");
 const catalogErrors = validateCatalog();
-if (catalogErrors.length) console.error("[PT-ESTUDO] Catálogo inválido:", catalogErrors);
+if (catalogErrors.length) console.error("[DIR-CONSTITUCIONAL] Catálogo inválido:", catalogErrors);
 let activeView = 'module';
 let lessonSubtopicId = null;
 let lessonAnswerShown = false;
@@ -55,7 +54,7 @@ function renderCurrentPage() {
   if (!mainElement) return;
   // Converte antigas rotas sem página e recupera rotas desconhecidas sem afetar o progresso.
   state.navigation.currentRoute = normalizeRoute(state.navigation.currentRoute);
-  document.title = `PT-ESTUDO — ${getRouteTitle(state.navigation.currentRoute)}`;
+  document.title = `DIR-CONSTITUCIONAL — ${getRouteTitle(state.navigation.currentRoute)}`;
   setActiveNavigation(state.navigation.currentRoute);
   if (catalogErrors.length) {
     mainElement.textContent = "Erro de validação no catálogo. Consulte o console do navegador.";
@@ -278,4 +277,4 @@ document.addEventListener('click', event => {
 setupNavigation({ onNavigate: navigateTo });
 initBackupControls();
 renderCurrentPage();
-console.info('[PT-ESTUDO] Navegação, flashcards, Jornada e backup em Configurações disponíveis.');
+console.info('[DIR-CONSTITUCIONAL] Navegação, flashcards, Jornada e backup em Configurações disponíveis.');

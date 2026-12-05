@@ -100,7 +100,7 @@ export function runPedagogicalFlowTests() {
     const restored = JSON.parse(snapshot(state));
     return snapshot(restored) === snapshot(state) && validateStateForSaving(restored);
   });
-  record(checks, 'Isolamento: estado inicial não foi reutilizado', () => initial !== snapshot(state));
+  record(checks, 'Isolamento: estado inicial não foi reutilizado', () => MODULES.length ? initial !== snapshot(state) : null);
   return {
     ok: checks.every(c => c.status !== 'FALHA'),
     complete: checks.every(c => c.status === 'OK'),

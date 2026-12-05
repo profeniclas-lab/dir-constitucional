@@ -1,9 +1,10 @@
-/** PT-ESTUDO — recuperação isolada, sem importar dados administrativos. */
+/** DIR-CONSTITUCIONAL — recuperação isolada, sem importar dados administrativos. */
 import { STORAGE_KEY } from './storage.js';
 import { APP_ID, STATE_SCHEMA_VERSION } from './state.js';
 import { BACKUP_FORMAT, validateProgressBackup } from './progress-backup-validator.js';
 
-export const RECOVERY_KEY = `${STORAGE_KEY}.preRestoreRecovery`;
+import { RECOVERY_KEY } from "../config/identity.js";
+export { RECOVERY_KEY };
 const object = x => x!==null&&typeof x==='object'&&!Array.isArray(x);
 
 export function normalizeRecoveryInput(input) {
@@ -39,6 +40,10 @@ export function recoveryStatus(storage=window.localStorage){
 }
 export function clearRecoveryCopy(confirmed=false,storage=window.localStorage){
   if(!confirmed)return {ok:false,message:'Confirmação necessária.'};
-  try{storage.removeItem(RECOVERY_KEY);return {ok:true};}
+  try{
+    const raw=storage.getItem(RECOVERY_KEY);
+    if(raw!==null&&!normalizeRecoveryInput(JSON.parse(raw)).ok)return {ok:false,message:'Cópia incompatível preservada; liberação bloqueada.'};
+    storage.removeItem(RECOVERY_KEY);return {ok:true};
+  }
   catch(_){return {ok:false,message:'Não foi possível remover a cópia.'};}
 }

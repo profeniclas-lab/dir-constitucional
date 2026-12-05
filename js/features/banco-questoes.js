@@ -1,5 +1,5 @@
 /**
- * PT-ESTUDO — Banco de Questões.
+ * DIR-CONSTITUCIONAL — Banco de Questões.
  * Filtros, alternativas, gabaritos e histórico preservados; nomes de formatos corrigidos.
  */
 import { MODULES, AREAS } from '../data/modules.js';

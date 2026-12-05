@@ -1,0 +1,216 @@
+{
+  "phase": "B",
+  "repository": "profeniclas-lab/dir-constitucional",
+  "branch": "nova-arquitetura",
+  "base_commit": "c3acacc921668d7dbeb887da457aa85ab5327721",
+  "replacements": 35,
+  "additions": 6,
+  "deletions": 0,
+  "files": [
+    {
+      "path": "docs/FASE_B_DIR_CONSTITUCIONAL.md",
+      "operation": "adicionar",
+      "sha256": "f05468466701fe0f0c7c09d4ad9a4d7b12f4a8385df7c326d0bc2c91b0aaf6e1"
+    },
+    {
+      "path": "index.html",
+      "operation": "substituir",
+      "sha256": "52ac0e0fc49a6a8bf7a917a299347c52eaa0c54f2f6a730939b7bfccb726736f"
+    },
+    {
+      "path": "js/app.js",
+      "operation": "substituir",
+      "sha256": "8cb612c5a7a3c41aa06dc8a776c2a753834bf1bff6d3ee571dbfef7156c77188"
+    },
+    {
+      "path": "js/config/google-drive-oauth.js",
+      "operation": "substituir",
+      "sha256": "febcfbf4cdca20319822f3609839fa796dea11fe9bc421526190ab76fb66e8d0"
+    },
+    {
+      "path": "js/config/identity.js",
+      "operation": "adicionar",
+      "sha256": "76f1c14a12de2ade07c0284f45a2922626bd887f4ff16bab9f50ccd7c4fe79fb"
+    },
+    {
+      "path": "js/core/backup-integrity-tests.js",
+      "operation": "substituir",
+      "sha256": "506bdf105e602ee61a3f2466f114c82e059558b877095a7949a33540cb32c850"
+    },
+    {
+      "path": "js/core/drive-backup-guide.js",
+      "operation": "substituir",
+      "sha256": "74c4949ea248689c87e7b5f8598aa9dfc28b3ff00da1646ac248e1f4b45a63c0"
+    },
+    {
+      "path": "js/core/google-drive-backup.js",
+      "operation": "substituir",
+      "sha256": "76b38a74131190c2ef782bf00df15cd5d29bfe33135f2ad5af31b9de77b02693"
+    },
+    {
+      "path": "js/core/integration-report.js",
+      "operation": "substituir",
+      "sha256": "61e628eebe317222d932286d48f906c2e5d4e3dd8896360a8b9fd979678e7717"
+    },
+    {
+      "path": "js/core/pedagogical-flow-tests.js",
+      "operation": "substituir",
+      "sha256": "731276b15d47f1169bd1a17a81a320b18b9af8839739d9112f4d6c6fffe22616"
+    },
+    {
+      "path": "js/core/persistence-diagnostics.js",
+      "operation": "substituir",
+      "sha256": "4cdf1ab3bd613b19c5e99c1fee9dbd9288ca10bd5022118f32ea5b0f7c7890cb"
+    },
+    {
+      "path": "js/core/progress-backup-validator.js",
+      "operation": "substituir",
+      "sha256": "2569ea537d449918b95f6bcb14e9747fa035ff35e48efaa6601792587d5c79be"
+    },
+    {
+      "path": "js/core/progress-backup.js",
+      "operation": "substituir",
+      "sha256": "45239f2677bce58b0ea0b83d245dd4226d3cd04ab9ecfb58a1c4581912deead0"
+    },
+    {
+      "path": "js/core/progress-identity.js",
+      "operation": "substituir",
+      "sha256": "ef7fd77e1022465e629d1c9568b6697308215d31e7e7e8c68d9479439e1be66f"
+    },
+    {
+      "path": "js/core/progress-recovery-guard.js",
+      "operation": "substituir",
+      "sha256": "e0dfd619c22820ae74c36fa285c7536f769419e4d60baac62d3d07d7cd020b4e"
+    },
+    {
+      "path": "js/core/progress-restore.js",
+      "operation": "substituir",
+      "sha256": "f52b9fcb5670f44387915e6cd5e89bc10f315894667dcec8d0529518f7720b62"
+    },
+    {
+      "path": "js/core/question-context.js",
+      "operation": "substituir",
+      "sha256": "49d2c977104a216bcff3049601c4815160b2d268d8d3f0dd3861b4bf7e642d05"
+    },
+    {
+      "path": "js/core/question-media.js",
+      "operation": "substituir",
+      "sha256": "5323d487ff2e78a67d3ff7cce6440c29a3a90bae7141a45e3f42ad73bbfec08c"
+    },
+    {
+      "path": "js/core/recovery-manager.js",
+      "operation": "substituir",
+      "sha256": "87a36818743c03e15b156060ad19dcf96aaaa9c953347606f1fb6d1f27b01cd3"
+    },
+    {
+      "path": "js/core/reset-progress.js",
+      "operation": "substituir",
+      "sha256": "b4c042ae4298df7d805aa3eb306a7e2bf64d363702d010eb1031bf1f2e2c1f0d"
+    },
+    {
+      "path": "js/core/state.js",
+      "operation": "substituir",
+      "sha256": "a29bcc2fe328ad94792197e565bf18cdd85623249b25064c0663a86eda8f622c"
+    },
+    {
+      "path": "js/core/storage-roundtrip-tests.js",
+      "operation": "substituir",
+      "sha256": "a1aafebdda9fbbefe6fa94a1e9f851b61512bec871fb79665917c7895355929f"
+    },
+    {
+      "path": "js/core/storage-safety.js",
+      "operation": "substituir",
+      "sha256": "a723f767590f380b62c8a7e7005dd5ca4ff57829e28a9ed0f81e27f0075d72e6"
+    },
+    {
+      "path": "js/core/storage.js",
+      "operation": "substituir",
+      "sha256": "e489baedd67cfbd26e0e6561cce370fd1c8d36e696092725bf44e80f68abba45"
+    },
+    {
+      "path": "js/core/theme-toggle.js",
+      "operation": "substituir",
+      "sha256": "0bc57cc2a365e868341cbfe825a4ac85131495ba0b197b0a5c9fdadca481f0f1"
+    },
+    {
+      "path": "js/data/constitutional-texts.js",
+      "operation": "adicionar",
+      "sha256": "9846fba14344be19aaa343f9d2daec9465ef3eb06ba44af4f4c2dcca4158764d"
+    },
+    {
+      "path": "js/data/diagnostics.js",
+      "operation": "substituir",
+      "sha256": "fca58426d362894feb1da4cd752bd89aeecf48b522e4687c939abbbc4a185d89"
+    },
+    {
+      "path": "js/data/lessons.js",
+      "operation": "substituir",
+      "sha256": "d56ac236a1fab9d4e3a1e22c860cda74e0082b49b420c17a0378f898a5269ff2"
+    },
+    {
+      "path": "js/data/modules.js",
+      "operation": "substituir",
+      "sha256": "025daec71e351f272ddcd23e902bc8d5f6ff5c7a6ad536d0bf4138b7489400ed"
+    },
+    {
+      "path": "js/data/questions.js",
+      "operation": "substituir",
+      "sha256": "c991161b9e6460384cbf414fba98e5c0eca411c6e803df539025c863b8da27e0"
+    },
+    {
+      "path": "js/features/about.js",
+      "operation": "substituir",
+      "sha256": "c131bd8e7a1845f3bceedae21080ab1da7d1493c8a3a4fa5fbc164441e2e6fa8"
+    },
+    {
+      "path": "js/features/banco-questoes.js",
+      "operation": "substituir",
+      "sha256": "7266dc8689c1e55c3a444c523b0d229d48741cc4b81e6de89291750c956e26b4"
+    },
+    {
+      "path": "js/features/dashboard.js",
+      "operation": "substituir",
+      "sha256": "1289fe203df38277e777567837d4aaaef5fb7f62ffa1925a566409ea937f5fd7"
+    },
+    {
+      "path": "js/features/maintenance.js",
+      "operation": "substituir",
+      "sha256": "6f2d8335b31388de903a122507a5f9cb75f504af776c7866f5be6e58394cd20a"
+    },
+    {
+      "path": "js/features/modules.js",
+      "operation": "substituir",
+      "sha256": "240f0b465c669908211b6defa89ab69cc5e284b7464ecdbfec5b882d7b3637fc"
+    },
+    {
+      "path": "js/features/phase22-audit.js",
+      "operation": "substituir",
+      "sha256": "209c9f736900595dc6b9e723d1cd5f51ff1d4c7bd3e4c60aabb196d9897ff254"
+    },
+    {
+      "path": "js/features/settings.js",
+      "operation": "substituir",
+      "sha256": "fa6aaa8f6159d3a4249f188230f28645e2222a2af01f2a569fc54263f696eaae"
+    },
+    {
+      "path": "js/start-f25-lote04.js",
+      "operation": "substituir",
+      "sha256": "55229d0c1d713f99cb1a429ea7d11264b3ec7d9931242ed94dacab8a4da7707c"
+    },
+    {
+      "path": "tests/LEIA-ME-CONST.md",
+      "operation": "adicionar",
+      "sha256": "c9da2d345d5c617ff354c5f650dc24bf5322a5399c7470ad3d9b4e6ca5debb6c"
+    },
+    {
+      "path": "tests/const-phase-b.test.mjs",
+      "operation": "adicionar",
+      "sha256": "bb646714f083be7b2db50e7f8ea2f78e0760f2c0ae6f9541759b1eb947430717"
+    },
+    {
+      "path": "docs/FASE_B_MANIFESTO.json",
+      "operation": "adicionar",
+      "sha256": null
+    }
+  ]
+}

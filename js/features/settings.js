@@ -1,4 +1,4 @@
-/** PT-ESTUDO — Configurações. Preserva controles originais de backup, reinício e manutenção. */
+/** DIR-CONSTITUCIONAL — Configurações. Preserva controles originais de backup, reinício e manutenção. */
 import { installResetUI } from '../core/reset-progress.js';
 import { installMaintenanceUI } from './maintenance.js';
 import { installPhase22AuditUI } from './phase22-audit.js';
@@ -22,18 +22,18 @@ export function settingsPageChecks(root) {
     ['Relatório de manutenção disponível',!!root?.querySelector('#maintenance-run')],
     ['Backup manual no Drive presente',!!root?.querySelector('[data-drive-connect]')&&!!root?.querySelector('[data-drive-save]')&&!!root?.querySelector('[data-drive-restore]')]
   ];
-  return {version:'PT-ESTUDO-L1',generatedAt:new Date().toISOString(),checks:checks.map(([name,passed])=>({name,passed})),ok:checks.every(x=>x[1]),readOnly:true};
+  return {version:'DIR-CONSTITUCIONAL-L1',generatedAt:new Date().toISOString(),checks:checks.map(([name,passed])=>({name,passed})),ok:checks.every(x=>x[1]),readOnly:true};
 }
 export function formatSettingsReport(r) {
-  return ['PT-ESTUDO | VERIFICAÇÃO DE CONFIGURAÇÕES','Gerado em '+r.generatedAt,r.ok?'ESTRUTURA: APROVADA':'ESTRUTURA: FALHAS ENCONTRADAS','Somente leitura: sim',...r.checks.map(x=>(x.passed?'OK':'FALHA')+' — '+x.name),'','TESTES MANUAIS AINDA NECESSÁRIOS:','- Exportação JSON e conferência do download','- Restauração em perfil de testes separado','- Cópia de recuperação após restauração','- Reinício isolado do Português','- Autorização Google Drive e leitura noutro dispositivo','','Este relatório não realiza nenhuma destas operações.'].join('\n');
+  return ['DIR-CONSTITUCIONAL | VERIFICAÇÃO DE CONFIGURAÇÕES','Gerado em '+r.generatedAt,r.ok?'ESTRUTURA: APROVADA':'ESTRUTURA: FALHAS ENCONTRADAS','Somente leitura: sim',...r.checks.map(x=>(x.passed?'OK':'FALHA')+' — '+x.name),'','TESTES MANUAIS AINDA NECESSÁRIOS:','- Exportação JSON e conferência do download','- Restauração em perfil de testes separado','- Cópia de recuperação após restauração','- Reinício isolado de Direito Constitucional','- Autorização Google Drive e leitura noutro dispositivo','','Este relatório não realiza nenhuma destas operações.'].join('\n');
 }
 export function renderSettings(main) {
   main.innerHTML=`<section class="settings-page" aria-labelledby="settings-heading">
     <h1 class="page-title" id="settings-heading">Configurações</h1>
-    <p class="page-subtitle">Gerencie backups exclusivos do PT-ESTUDO. Antes de restaurar ou reiniciar, preserve uma cópia externa do seu progresso.</p>
+    <p class="page-subtitle">Gerencie backups exclusivos do DIR-CONSTITUCIONAL. Antes de restaurar ou reiniciar, preserve uma cópia externa do seu progresso.</p>
     <section id="settings-backup" class="settings-card" style="background:var(--surface,#fff);border:1px solid var(--border,#e2e8f0);border-radius:10px;padding:18px;margin:12px 0">
       <h2 style="font-size:17px;margin:0 0 8px">☁️ Backup e restauração</h2>
-      <p>O progresso de Português é salvo neste navegador em armazenamento separado do aplicativo administrativo. Exporte um arquivo JSON regularmente.</p>
+      <p>O progresso de Direito Constitucional é salvo neste navegador em armazenamento separado dos demais aplicativos. Exporte um arquivo JSON regularmente.</p>
       <div style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0">
         <button class="btn btn-primary" type="button" data-backup-export="1">Exportar backup do progresso (.json)</button>
         <button class="btn" type="button" data-backup-inspect="1">Verificar arquivo de backup (.json)</button>
@@ -72,5 +72,5 @@ export function renderSettings(main) {
   const run=main.querySelector('[data-settings-audit]');
   const download=main.querySelector('[data-settings-download]');
   run?.addEventListener('click',()=>{const r=settingsPageChecks(main);report=formatSettingsReport(r);main.querySelector('#settings-audit-result').textContent=report;download.disabled=false;});
-  download?.addEventListener('click',()=>{if(!report)return;const blob=new Blob([report],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='pt-estudo-verificacao-configuracoes.txt';document.body.appendChild(a);try{a.click();}finally{a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);}});
+  download?.addEventListener('click',()=>{if(!report)return;const blob=new Blob([report],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='dir-constitucional-verificacao-configuracoes.txt';document.body.appendChild(a);try{a.click();}finally{a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);}});
 }

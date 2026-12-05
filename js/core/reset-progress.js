@@ -1,4 +1,4 @@
-/** PT-ESTUDO — reinício simples por decisão explícita, sem upload obrigatório.
+/** DIR-CONSTITUCIONAL — reinício simples por decisão explícita, sem upload obrigatório.
  * Opera sobre a versão mais recente do navegador, nunca sobre snapshot antigo.
  */
 import { STORAGE_KEY } from './storage.js';
@@ -10,7 +10,7 @@ import { questionsForModule } from '../data/questions.js';
 const obj = value => value && typeof value === 'object' && !Array.isArray(value) ? value : {};
 const clone = value => JSON.parse(JSON.stringify(value));
 export function planProgressReset(current, scope = 'total', moduleId = '') {
-  if (!current || typeof current !== 'object' || !current.progress || !current.navigation || !current.preferences) {
+  if (!validateStateForSaving(current)) {
     return { ok: false, message: 'Os dados salvos não puderam ser interpretados. Nenhum registro foi apagado.' };
   }
   if (scope === 'total') {
@@ -88,7 +88,7 @@ export function inspectResetReadOnly(storage=window.localStorage) {
     }
     add('Nenhum arquivo de backup é obrigatório',true);
   } catch(e) {add('Leitura dos dados existentes',false);}
-  return {version:'PT-CORR-01',date:new Date().toISOString(),checks,ok:checks.every(x=>x.passed),readOnly:true};
+  return {version:'CONST-B',date:new Date().toISOString(),checks,ok:checks.every(x=>x.passed),readOnly:true};
 }
 export function installResetUI(main) {
   const card=main.querySelector('#settings-reset');
@@ -122,14 +122,14 @@ export function installResetUI(main) {
   let report='';const output=card.querySelector('#reset-audit-result');const download=card.querySelector('#reset-audit-download');
   card.querySelector('#reset-audit').addEventListener('click',()=>{
     const r=inspectResetReadOnly();
-    report=['PT-ESTUDO | VERIFICAÇÃO DE REINÍCIO',r.date,
+    report=['DIR-CONSTITUCIONAL | VERIFICAÇÃO DE REINÍCIO',r.date,
       ...r.checks.map(x=>(x.passed?'OK':'FALHA')+' — '+x.name),'Somente leitura.'].join('\n');
     output.textContent=report;download.disabled=false;
   });
   download.addEventListener('click',()=>{
     if(!report)return;
     const blob=new Blob([report],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');
-    a.href=url;a.download='pt-estudo-verificacao-reinicio.txt';document.body.appendChild(a);
+    a.href=url;a.download='dir-constitucional-verificacao-reinicio.txt';document.body.appendChild(a);
     try{a.click();}finally{a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);}
   });
 }

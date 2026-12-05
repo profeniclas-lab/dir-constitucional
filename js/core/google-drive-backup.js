@@ -1,7 +1,8 @@
-/** PT-ESTUDO — Google Drive manual (GIS / drive.file), separado do ADM-ESTUDO.
+/** DIR-CONSTITUCIONAL — Google Drive manual (GIS / drive.file), separado do ADM-ESTUDO.
  * Token somente em memória. Não mescla dispositivos; confirma e verifica cada gravação.
  */
 import { DRIVE_OAUTH_CONFIG } from '../config/google-drive-oauth.js';
+import { APP_ID } from '../config/identity.js';
 import { STORAGE_KEY } from './storage.js';
 import { inspectStoredProgress } from './storage-safety.js';
 import { BACKUP_FORMAT, BACKUP_MAX_BYTES, validateProgressBackup } from './progress-backup-validator.js';
@@ -12,10 +13,10 @@ const UPLOAD='https://www.googleapis.com/upload/drive/v3/files';
 const FOLDER_MIME='application/vnd.google-apps.folder';
 const FILE_MIME='application/json';
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const configured=()=>/^\d+-[a-z0-9_-]+\.apps\.googleusercontent\.com$/i.test(DRIVE_OAUTH_CONFIG.clientId);
+export const configured=()=>DRIVE_OAUTH_CONFIG.enabled===true && /^\d+-[a-z0-9_-]+\.apps\.googleusercontent\.com$/i.test(DRIVE_OAUTH_CONFIG.clientId);
 const dateText=x=>typeof x==='string'&&Number.isFinite(Date.parse(x))?new Date(x).toLocaleString('pt-BR'):'não disponível';
 let token=null,expiresAt=0,gisLoading=null,operationBusy=false;
-const authorized=()=>!!token&&Date.now()<expiresAt-30000;
+const authorized=()=>configured()&&!!token&&Date.now()<expiresAt-30000;
 
 export function buildDriveBackup(rawState,now=new Date()) {
   if(typeof rawState!=='string')throw Error('Não existe progresso local para copiar.');
@@ -28,7 +29,8 @@ export function buildDriveBackup(rawState,now=new Date()) {
   return {payload,serialized,validation};
 }
 export function samePedagogicalProgress(a,b){
-  return a?.format===BACKUP_FORMAT&&b?.format===BACKUP_FORMAT&&
+  return validateProgressBackup(a).valid&&validateProgressBackup(b).valid&&
+    a?.format===BACKUP_FORMAT&&b?.format===BACKUP_FORMAT&&
     a?.storageKey===STORAGE_KEY&&b?.storageKey===STORAGE_KEY&&
     !!a?.state?.progress&&!!b?.state?.progress&&
     JSON.stringify(a.state.progress)===JSON.stringify(b.state.progress)&&
@@ -48,6 +50,7 @@ function readableError(error){
   return message;
 }
 function loadGIS(){
+  if(!configured())return Promise.reject(Error('Google Drive desativado até configuração exclusiva.'));
   if(typeof window.google?.accounts?.oauth2?.initTokenClient==='function')return Promise.resolve();
   if(gisLoading)return gisLoading;
   gisLoading=new Promise((resolve,reject)=>{
@@ -58,30 +61,53 @@ function loadGIS(){
   }).catch(e=>{gisLoading=null;throw e;});return gisLoading;
 }
 async function call(url,{method='GET',body,headers={},format='json'}={}){
+  if(!configured())throw Error('Google Drive desativado até configuração exclusiva.');
   if(!authorized())throw Error('Sessão Google expirada. Conecte novamente.');
   let response;try{response=await fetch(url,{method,body,headers:{Authorization:`Bearer ${token}`,...headers},cache:'no-store'});}
   catch{throw Error('Falha de conexão com Drive; nada foi alterado localmente.');}
   if(!response.ok){let detail='';try{detail=(await response.json()).error?.message||'';}catch{}throw Error(`Google Drive HTTP ${response.status}: ${detail}`);}
   return format==='text'?response.text():response.json();
 }
-async function findNamed(name,parent=null,mime=null){
+// Consulta exclusivamente nomes reservados do DIR-CONSTITUCIONAL; nenhum
+// conteúdo de item sem marcador é lido. Colisão de nomes bloqueia a operação.
+const FILE_FIELDS='id,name,mimeType,parents,version,modifiedTime,size,appProperties,trashed';
+export function isOwnedDriveItem(item,name,mime,parent=null) {
+  return !!item?.id && item.name===name && item.mimeType===mime
+    && item.trashed!==true && item.appProperties?.appId===APP_ID
+    && (!parent || (Array.isArray(item.parents)&&item.parents.includes(parent)));
+}
+export function selectOwnedDriveItem(data,name,mime,parent=null) {
+  if(data?.nextPageToken||!Array.isArray(data?.files)||data.files.length>1)
+    throw Error('Itens ambíguos no Google Drive; operação bloqueada.');
+  const item=data.files[0];
+  if(item&&!isOwnedDriveItem(item,name,mime,parent))
+    throw Error('Item sem identidade exclusiva do DIR-CONSTITUCIONAL; operação bloqueada.');
+  return item||null;
+}
+export function driveLookupQuery(name,parent=null,mime=null) {
+  if(![DRIVE_OAUTH_CONFIG.folderName,DRIVE_OAUTH_CONFIG.fileName].includes(name))
+    throw Error('Nome de destino não autorizado.');
   const quote=s=>String(s).replace(/\\/g,'\\\\').replace(/'/g,"\\'");
   const clauses=[`name = '${quote(name)}'`,'trashed = false'];
   if(parent)clauses.push(`'${quote(parent)}' in parents`);
   if(mime)clauses.push(`mimeType = '${quote(mime)}'`);
-  const params=new URLSearchParams({q:clauses.join(' and '),fields:'nextPageToken,files(id,name,mimeType,parents,version,modifiedTime,size)',pageSize:'100',spaces:'drive'});
-  const data=await call(API+'?'+params);
-  if(data.nextPageToken||(data.files||[]).length>1)throw Error('Há múltiplos itens com o mesmo nome no Google Drive; operação bloqueada.');
-  return data.files?.[0]||null;
+  return clauses.join(' and ');
+}
+async function findNamed(name,parent=null,mime=null){
+  const params=new URLSearchParams({q:driveLookupQuery(name,parent,mime),fields:'nextPageToken,files('+FILE_FIELDS+')',pageSize:'100',spaces:'drive'});
+  return selectOwnedDriveItem(await call(API+'?'+params),name,mime,parent);
 }
 async function findFolder(create=false){
   let folder=await findNamed(DRIVE_OAUTH_CONFIG.folderName,null,FOLDER_MIME);
-  if(!folder&&create)folder=await call(API+'?fields=id,name,mimeType',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:DRIVE_OAUTH_CONFIG.folderName,mimeType:FOLDER_MIME})});
+  if(!folder&&create){
+    folder=await call(API+'?fields='+FILE_FIELDS,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:DRIVE_OAUTH_CONFIG.folderName,mimeType:FOLDER_MIME,appProperties:DRIVE_OAUTH_CONFIG.appProperties})});
+    if(!isOwnedDriveItem(folder,DRIVE_OAUTH_CONFIG.folderName,FOLDER_MIME))throw Error('Pasta criada sem identidade confirmada.');
+  }
   return folder;
 }
 async function locate(){const folder=await findFolder(false);return {folder,file:folder?await findNamed(DRIVE_OAUTH_CONFIG.fileName,folder.id,FILE_MIME):null};}
 async function remoteText(file){
-  if(!file?.id)throw Error('Arquivo remoto não identificado.');
+  if(!isOwnedDriveItem(file,DRIVE_OAUTH_CONFIG.fileName,FILE_MIME))throw Error('Arquivo remoto não identificado ou incompatível.');
   if(file.size!==undefined&&Number(file.size)>BACKUP_MAX_BYTES)throw Error('Backup remoto maior que 20 MB.');
   const text=await call(`${API}/${encodeURIComponent(file.id)}?alt=media`,{format:'text'});
   if(new TextEncoder().encode(text).byteLength>BACKUP_MAX_BYTES)throw Error('Backup remoto maior que 20 MB.');
@@ -94,24 +120,26 @@ function parseRemote(raw){
   return {payload,summary:checked.summary};
 }
 async function createRemote(folderId,serialized){
-  const boundary=`ptEstudo${Date.now()}${Math.random().toString(16).slice(2)}`;
-  const meta={name:DRIVE_OAUTH_CONFIG.fileName,mimeType:FILE_MIME,parents:[folderId],description:'Backup manual PT-ESTUDO — Português e Redação Oficial'};
+  const boundary=`dirConstitucional${Date.now()}${Math.random().toString(16).slice(2)}`;
+  const meta={name:DRIVE_OAUTH_CONFIG.fileName,mimeType:FILE_MIME,parents:[folderId],appProperties:DRIVE_OAUTH_CONFIG.appProperties,description:'Backup manual DIR-CONSTITUCIONAL — Direito Constitucional'};
   const body=new Blob([`--${boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n${JSON.stringify(meta)}\r\n`,
     `--${boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n`,serialized,`\r\n--${boundary}--`]);
-  return call(UPLOAD+'?uploadType=multipart&fields=id,name,version,modifiedTime',{method:'POST',headers:{'Content-Type':`multipart/related; boundary=${boundary}`},body});
+  return call(UPLOAD+'?uploadType=multipart&fields='+FILE_FIELDS,{method:'POST',headers:{'Content-Type':`multipart/related; boundary=${boundary}`},body});
 }
-const metadata=id=>call(`${API}/${encodeURIComponent(id)}?fields=id,name,version,modifiedTime,size,parents`);
+const metadata=id=>call(`${API}/${encodeURIComponent(id)}?fields=${FILE_FIELDS}`);
 async function archiveRemote(id){
-  const name=`PT-ESTUDO-progresso-anterior-${new Date().toISOString().replace(/[:.]/g,'-')}.json`;
-  return call(`${API}/${encodeURIComponent(id)}/copy?fields=id,name`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name})});
+  const name=`DIR-CONSTITUCIONAL-progresso-anterior-${new Date().toISOString().replace(/[:.]/g,'-')}.json`;
+  return call(`${API}/${encodeURIComponent(id)}/copy?fields=id,name`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name,appProperties:DRIVE_OAUTH_CONFIG.appProperties})});
 }
 async function saveOnDrive(ask,show){
+  if(!configured())throw Error('Google Drive desativado até configuração exclusiva.');
   const local=readLocalBackup();const {folder,file}=await locate();
   if(!file){
-    if(!ask('Criar o primeiro backup do PT-ESTUDO no Google Drive?'))return 'Envio cancelado.';
+    if(!ask('Criar o primeiro backup do DIR-CONSTITUCIONAL no Google Drive?'))return 'Envio cancelado.';
     if(window.localStorage.getItem(STORAGE_KEY)!==local.raw)throw Error('Progresso local alterado durante o envio.');
     const destination=folder||await findFolder(true);
     const created=await createRemote(destination.id,local.serialized);
+    if(!isOwnedDriveItem(created,DRIVE_OAUTH_CONFIG.fileName,FILE_MIME,destination.id))throw Error('Arquivo criado sem identidade ou pasta confirmada.');
     const remote=parseRemote(await remoteText(created));
     if(!samePedagogicalProgress(remote.payload,local.payload))throw Error('Backup criado, mas conferência falhou. Não envie outra cópia sem verificar.');
     return `Primeiro backup salvo: ${DRIVE_OAUTH_CONFIG.folderName}/${DRIVE_OAUTH_CONFIG.fileName}.`;
@@ -119,28 +147,29 @@ async function saveOnDrive(ask,show){
   const old=parseRemote(await remoteText(file));
   if(samePedagogicalProgress(local.payload,old.payload))return 'O progresso pedagógico já está salvo no Drive. Nenhuma gravação necessária.';
   show('Comparando versões do progresso local e remoto…');
-  if(!ask(`Substituir backup do PT-ESTUDO no Drive (${dateText(file.modifiedTime)}) pelo deste aparelho? Será feita uma cópia remota anterior. Não haverá mesclagem.`))return 'Envio cancelado.';
+  if(!ask(`Substituir backup do DIR-CONSTITUCIONAL no Drive (${dateText(file.modifiedTime)}) pelo deste aparelho? Será feita uma cópia remota anterior. Não haverá mesclagem.`))return 'Envio cancelado.';
   if(!ask('CONFIRMAÇÃO FINAL: arquivar o backup anterior e substituir pelo progresso atual?'))return 'Envio cancelado.';
   if(window.localStorage.getItem(STORAGE_KEY)!==local.raw)throw Error('Progresso local alterado. Operação cancelada.');
   const before=await metadata(file.id);
-  if(String(before.version)!==String(file.version))throw Error('Arquivo remoto modificado por outro dispositivo.');
+  if(!isOwnedDriveItem(before,DRIVE_OAUTH_CONFIG.fileName,FILE_MIME,folder.id)||String(before.version)!==String(file.version))throw Error('Arquivo remoto modificado por outro dispositivo.');
   await archiveRemote(file.id);
   const latest=await metadata(file.id);
-  if(String(latest.version)!==String(file.version)||window.localStorage.getItem(STORAGE_KEY)!==local.raw)throw Error('Alteração concorrente detectada. Arquivo principal preservado.');
+  if(!isOwnedDriveItem(latest,DRIVE_OAUTH_CONFIG.fileName,FILE_MIME,folder.id)||String(latest.version)!==String(file.version)||window.localStorage.getItem(STORAGE_KEY)!==local.raw)throw Error('Alteração concorrente detectada. Arquivo principal preservado.');
   await call(`${UPLOAD}/${encodeURIComponent(file.id)}?uploadType=media&fields=id,name,version,modifiedTime`,{method:'PATCH',headers:{'Content-Type':'application/json'},body:local.serialized});
   const verified=parseRemote(await remoteText(file));
   if(!samePedagogicalProgress(verified.payload,local.payload))throw Error('Atualização realizada mas conteúdo não confere; preserve os backups.');
-  return 'Backup PT-ESTUDO atualizado e verificado. A versão anterior foi arquivada.';
+  return 'Backup DIR-CONSTITUCIONAL atualizado e verificado. A versão anterior foi arquivada.';
 }
 async function restoreFromDrive(ask){
-  const {file}=await locate();if(!file)throw Error('Nenhum backup PT-ESTUDO encontrado no Drive.');
+  if(!configured())throw Error('Google Drive desativado até configuração exclusiva.');
+  const {file}=await locate();if(!file)throw Error('Nenhum backup DIR-CONSTITUCIONAL encontrado no Drive.');
   const raw=await remoteText(file);const checked=parseRemote(raw);
   const local=inspectStoredProgress();if(!local.ok)throw Error('Restauração bloqueada: '+local.message);
   const before=window.localStorage.getItem(STORAGE_KEY);
   const prepared=await prepareProgressRestore(new File([raw],DRIVE_OAUTH_CONFIG.fileName,{type:FILE_MIME}));
   if(!prepared.ok)throw Error('Restauração bloqueada: '+prepared.message);
   const summary=checked.summary;
-  if(!ask(`Restaurar backup PT-ESTUDO de ${dateText(file.modifiedTime)}? ${summary.modules} módulos; ${summary.lessons} aulas; ${summary.errors} erros. O progresso local será substituído, não mesclado.`))return 'Restauração cancelada.';
+  if(!ask(`Restaurar backup DIR-CONSTITUCIONAL de ${dateText(file.modifiedTime)}? ${summary.modules} módulos; ${summary.lessons} aulas; ${summary.errors} erros. O progresso local será substituído, não mesclado.`))return 'Restauração cancelada.';
   if(!ask('CONFIRMAÇÃO FINAL: a restauração solicitará download do estado anterior. Continuar?'))return 'Restauração cancelada.';
   if(window.localStorage.getItem(STORAGE_KEY)!==before)throw Error('Progresso local alterado; restauração cancelada.');
   const result=restoreProgressBackup(prepared,true);if(!result.ok)throw Error(result.message);
@@ -151,9 +180,9 @@ export function renderDriveBackupPanel(){
   const ready=configured();
   return `<section class="settings-card drive-settings" id="settings-drive-direct" style="background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:18px;margin:12px 0;min-width:0">
   <h2 style="font-size:17px;margin:0 0 8px">☁️ Google Drive — Salvar e restaurar diretamente</h2>
-  <p style="font-size:14px">Conecte sua conta e escolha quando enviar ou recuperar seu progresso. Não há sincronização automática.</p>
+  <p style="font-size:14px">Após configuração exclusiva, conecte sua conta e escolha quando enviar ou recuperar seu progresso. Não há sincronização automática.</p>
   <p style="font-size:13px;color:var(--text-muted)">Pasta: <strong>${esc(DRIVE_OAUTH_CONFIG.folderName)}</strong> · Arquivo: <strong>${esc(DRIVE_OAUTH_CONFIG.fileName)}</strong>. A autorização usa o escopo drive.file.</p>
-  ${!ready?'<div class="notice">Informe o Client ID OAuth público em js/config/google-drive-oauth.js.</div>':''}
+  ${!ready?'<div class="notice">Conexão desativada nesta fase. É necessário configurar um Client ID OAuth público exclusivo e homologar antes de ativar.</div>':''}
   <div style="display:flex;flex-wrap:wrap;gap:9px;margin:14px 0">
   <button type="button" class="btn btn-primary" data-drive-connect="1" disabled>Conectar conta Google</button>
   <button type="button" class="btn" data-drive-save="1" disabled>Salvar no Google Drive</button>
@@ -172,7 +201,7 @@ export function installDriveBackupUI(root){
     save.disabled=operationBusy||!authorized();restore.disabled=operationBusy||!authorized();disconnect.disabled=operationBusy||!token;
   };
   const run=async(task,title)=>{
-    if(operationBusy)return;operationBusy=true;update();show(title);
+    if(operationBusy)return;if(!configured()){show('Google Drive desativado até configuração exclusiva.');return;}operationBusy=true;update();show(title);
     try{show(await task());}catch(e){show('Operação não concluída: '+readableError(e));}
     finally{operationBusy=false;update();}
   };
@@ -190,7 +219,7 @@ export function installDriveBackupUI(root){
     }catch(e){operationBusy=false;show(readableError(e));update();}
   });
   save.addEventListener('click',()=>run(()=>saveOnDrive(window.confirm.bind(window),show),'Validando progresso local…'));
-  restore.addEventListener('click',()=>run(()=>restoreFromDrive(window.confirm.bind(window)),'Consultando backup PT-ESTUDO…'));
+  restore.addEventListener('click',()=>run(()=>restoreFromDrive(window.confirm.bind(window)),'Consultando backup DIR-CONSTITUCIONAL…'));
   disconnect.addEventListener('click',()=>{if(operationBusy)return;
     if(token&&window.google?.accounts?.oauth2?.revoke)try{window.google.accounts.oauth2.revoke(token,()=>{});}catch{}
     token=null;expiresAt=0;show('Conta desconectada. Progresso e backups preservados.');update();});

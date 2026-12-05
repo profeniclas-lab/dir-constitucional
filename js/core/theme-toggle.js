@@ -1,7 +1,8 @@
-/** PT-ESTUDO — preferência visual isolada, sem alterar estado pedagógico. */
+/** DIR-CONSTITUCIONAL — preferência visual isolada, sem alterar estado pedagógico. */
+import { THEME_KEY } from '../config/identity.js';
 (function () {
   'use strict';
-  const THEME_KEY = 'ptEstudo.ui.theme';
+  try { if (window.localStorage.getItem(THEME_KEY) === 'dark') document.body.classList.add('dark'); } catch (_) {}
   const buttonSelector = '[data-theme-toggle]';
 
   function isDark() {
@@ -32,7 +33,7 @@
     try {
       window.localStorage.setItem(THEME_KEY, next);
     } catch (error) {
-      console.warn('[PT-ESTUDO] Não foi possível salvar a preferência visual.', error);
+      console.warn('[DIR-CONSTITUCIONAL] Não foi possível salvar a preferência visual.', error);
     }
     refreshThemeControls();
   }

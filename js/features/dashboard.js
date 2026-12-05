@@ -1,4 +1,4 @@
-/** PT-ESTUDO — Dashboard focado, somente leitura.
+/** DIR-CONSTITUCIONAL — Dashboard focado, somente leitura.
  * Mantém export dashboardSummary; testes técnicos estão em Configurações.
  * Não grava, migra, apaga ou recalcula os registros persistidos.
  */
@@ -72,10 +72,10 @@ export function dashboardLayoutChecks(root) {
     ['Navegação para estatísticas disponível',!!root?.querySelector('[data-nav="estatisticas"]')],
     ['Navegação para Configurações disponível',!!root?.querySelector('[data-nav="configuracoes"]')]
   ];
-  return {version:'PT-CORR-01',generatedAt:new Date().toISOString(),readOnly:true,ok:checks.every(x=>x[1]),checks:checks.map(([name,passed])=>({name,passed}))};
+  return {version:'CONST-B',generatedAt:new Date().toISOString(),readOnly:true,ok:checks.every(x=>x[1]),checks:checks.map(([name,passed])=>({name,passed}))};
 }
 export function formatDashboardLayoutReport(r) {
-  return ['PT-ESTUDO | VERIFICAÇÃO DO DASHBOARD','Gerado em: '+r.generatedAt,
+  return ['DIR-CONSTITUCIONAL | VERIFICAÇÃO DO DASHBOARD','Gerado em: '+r.generatedAt,
     'Teste estrutural: '+(r.ok?'APROVADO':'COM FALHAS'),
     ...r.checks.map(x=>`${x.passed?'OK':'FALHA'} — ${x.name}`),
     'Somente leitura; nenhuma resposta é alterada.',
@@ -87,7 +87,7 @@ export function renderDashboard(mainElement,state) {
   const nextDue=s.scheduled.filter(x=>Date.parse(x.dueAt)>Date.now()).sort((a,b)=>Date.parse(a.dueAt)-Date.parse(b.dueAt))[0];
   const copy=s.active.length?
     `Você iniciou ${s.active.length} módulo(s). Os módulos concluídos saem das pendências, mas continuam disponíveis em Módulos.`:
-    'Escolha um módulo para começar. Seu progresso aparecerá aqui à medida que estudar.';
+    MODULES.length ? 'Escolha um módulo para começar. Seu progresso aparecerá aqui à medida que estudar.' : 'Direito Constitucional em preparação. Identidade e progresso separados; os módulos serão disponibilizados nas próximas fases.';
   mainElement.innerHTML=`<section aria-labelledby="pageTitle" id="dashboard-focus">
     <h1 class="page-title" id="pageTitle">Seu painel de estudos</h1>
     <p class="page-subtitle">${esc(copy)}</p>
@@ -102,7 +102,7 @@ export function renderDashboard(mainElement,state) {
     <section id="dashboard-pending" aria-labelledby="dashboard-pending-heading">
       <h2 class="section-title" id="dashboard-pending-heading">O que estudar agora</h2>
       ${next.length?`<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:12px">${next.map(moduleCard).join('')}</div>`:
-      `<p class="notice">${s.active.length?'Não há módulos iniciados pendentes. Continue revisando ou escolha outro módulo.':'Nenhum módulo iniciado. Escolha um módulo para começar.'}</p>`}
+      `<p class="notice">${s.active.length?'Não há módulos iniciados pendentes. Continue revisando ou escolha outro módulo.':MODULES.length?'Nenhum módulo iniciado. Escolha um módulo para começar.':'Nenhum módulo publicado nesta fase.'}</p>`}
       <p style="margin:12px 0"><button type="button" class="btn" data-nav="modulos">Ver todos os módulos</button></p>
     </section>
     <section id="dashboard-reviews" aria-labelledby="dashboard-reviews-heading">
@@ -117,7 +117,7 @@ export function renderDashboard(mainElement,state) {
       </div>
     </section>
     <section style="margin:20px 0;border-top:1px solid var(--border,#e2e8f0);padding-top:14px" aria-label="Verificação estrutural do Dashboard">
-      <details><summary style="cursor:pointer">Verificação do Dashboard — PT-ESTUDO</summary>
+      <details><summary style="cursor:pointer">Verificação do Dashboard — DIR-CONSTITUCIONAL</summary>
         <p>Teste estrutural de leitura, sem alterações no progresso.</p>
         <button type="button" class="btn" id="dashboard-audit">Verificar estrutura</button>
         <button type="button" class="btn" id="dashboard-audit-download" disabled>Baixar relatório TXT</button>
@@ -138,7 +138,7 @@ export function renderDashboard(mainElement,state) {
   down?.addEventListener('click',()=>{
     if(!report)return;
     const url=URL.createObjectURL(new Blob([report],{type:'text/plain;charset=utf-8'}));
-    const a=document.createElement('a');a.href=url;a.download='pt-estudo-verificacao-dashboard.txt';
+    const a=document.createElement('a');a.href=url;a.download='dir-constitucional-verificacao-dashboard.txt';
     document.body.appendChild(a);try{a.click();}finally{a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);}
   });
 }
