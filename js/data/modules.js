@@ -795,7 +795,7 @@ const catalog = [
       "CONST-03",
       "CONST-10"
     ],
-    "status": "planejado",
+    "status": "disponivel",
     "legalBasis": "CF, arts. 76–91",
     "conditional": false,
     "subtopics": [
@@ -841,7 +841,7 @@ const catalog = [
       "CONST-03",
       "CONST-10"
     ],
-    "status": "planejado",
+    "status": "disponivel",
     "legalBasis": "CF, arts. 92–126",
     "conditional": false,
     "subtopics": [
@@ -891,7 +891,7 @@ const catalog = [
     "prerequisites": [
       "CONST-18"
     ],
-    "status": "planejado",
+    "status": "disponivel",
     "legalBasis": "CF, arts. 127–135",
     "conditional": false,
     "subtopics": [
@@ -938,7 +938,7 @@ const catalog = [
       "CONST-02",
       "CONST-18"
     ],
-    "status": "planejado",
+    "status": "disponivel",
     "legalBasis": "CF, arts. 97, 102, 103 e 125, § 2º",
     "conditional": false,
     "subtopics": [

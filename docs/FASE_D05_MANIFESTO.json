@@ -1,0 +1,108 @@
+{
+  "fase": "D05",
+  "base": "a09900d56bed9e35bc45e14813f1d52e2acf720e",
+  "branch": "nova-arquitetura",
+  "modules": 20,
+  "questions": 536,
+  "lessons": 134,
+  "diagnostic_cards": 134,
+  "tests_passed": 132,
+  "files": [
+    {
+      "path": "docs/FASE_D05_DIR_CONSTITUCIONAL.md",
+      "sha256": "28c0e4b7125a55a918ae55b3c83a07146924f6a47e8fe32380cdc90c36fc4d0a"
+    },
+    {
+      "path": "js/data/constitucional/const-17-diagnostics.js",
+      "sha256": "71850cad3d009e91fba7e4f72cb9740b37266259327271a27d2d092feea80e79"
+    },
+    {
+      "path": "js/data/constitucional/const-17-lessons.js",
+      "sha256": "3aa399f7a52644b0ea7f31df1230c1c257632c6a2c40d7b62a3649fe052d1eed"
+    },
+    {
+      "path": "js/data/constitucional/const-17-questions.js",
+      "sha256": "9c1e2a431fc000e0c1912132fa306559631cd426fbd32a5adc97a3d2bf6286d8"
+    },
+    {
+      "path": "js/data/constitucional/const-18-diagnostics.js",
+      "sha256": "adaf63f24553aeb4eddc2b3cbd592c034a6cc2f97845c87ded3fb423ba8281f6"
+    },
+    {
+      "path": "js/data/constitucional/const-18-lessons.js",
+      "sha256": "02524f1cb8718a42c048bb9d61f6ce033ac335ca764700442d31a3394609b60b"
+    },
+    {
+      "path": "js/data/constitucional/const-18-questions.js",
+      "sha256": "bc2f0697df096241fa2ab9adb02f126d6a3cdab81cba6ccdc99387050e646fb0"
+    },
+    {
+      "path": "js/data/constitucional/const-19-diagnostics.js",
+      "sha256": "0906bde153cb6ae880ea7463a3be1e441a771d0e013a1630fba3344f40fad412"
+    },
+    {
+      "path": "js/data/constitucional/const-19-lessons.js",
+      "sha256": "7e68ca69eae22b1aa90474d2eaa925b99fe39754ede202e6efd021b5e999d589"
+    },
+    {
+      "path": "js/data/constitucional/const-19-questions.js",
+      "sha256": "ec9dd41ea3ed8d30f20992c62a3bdb3b0f8a53fc0bfd85baf5d17f109f1b3e0e"
+    },
+    {
+      "path": "js/data/constitucional/const-20-diagnostics.js",
+      "sha256": "35a89cfb5b671b037424282108e742111441f62c3c3164e69353c8d7aca82354"
+    },
+    {
+      "path": "js/data/constitucional/const-20-lessons.js",
+      "sha256": "deb7bd87c6b800f4d3f4d3d6d40bb82484c4f255f7e3601177a434d68d9264bd"
+    },
+    {
+      "path": "js/data/constitucional/const-20-questions.js",
+      "sha256": "e505324d931d4c7311ea730b98217fb196866d3c8ab3a871894daaf02bbb8947"
+    },
+    {
+      "path": "js/data/diagnostics.js",
+      "sha256": "161f3b41a80379c23f338036d30013a6cb96bd1b34f3bf2c9df04e61b1cc113f"
+    },
+    {
+      "path": "js/data/lessons.js",
+      "sha256": "d9ced6455c435c3349cee2586e066ae8b9826edbe4114d1dc3f955b65456e778"
+    },
+    {
+      "path": "js/data/modules.js",
+      "sha256": "65528f4c6f45dad2834b6462b9f32d2c2ffd40609cce4c4c6758086de6bd6644"
+    },
+    {
+      "path": "js/data/questions.js",
+      "sha256": "aa4e601422af4366e41b0d3c4ef3ae5da6100f654ccb3a8a5a9b308fa375b895"
+    },
+    {
+      "path": "tests/LEIA-ME-CONST.md",
+      "sha256": "a905195fe01a31c1a0df4dc956c1810df811ed6fb4f100263d9f51c1c059fd78"
+    },
+    {
+      "path": "tests/const-phase-b.test.mjs",
+      "sha256": "abc914bf17ff387fe30b3af78fd93821f22935ca65ced9f360b270526e904a09"
+    },
+    {
+      "path": "tests/const-phase-c.test.mjs",
+      "sha256": "fe71f27dfbd9d932318bff26058afef2cf1b88dedf29d37e888023694fd9aa34"
+    },
+    {
+      "path": "tests/const-phase-d01.test.mjs",
+      "sha256": "0d5cdb01f60c90a6ee75d95d68b24d3febc193659dfd68aa15a0881ff8eb95a7"
+    },
+    {
+      "path": "tests/const-phase-d03.test.mjs",
+      "sha256": "0306cbf9889630b3272d571accd07751b0060964c9eca342832839b49a8fe251"
+    },
+    {
+      "path": "tests/const-phase-d04.test.mjs",
+      "sha256": "eb29066e00257900a151fa465c5320fbe5198626af54bbb88b2c7d0595d3960b"
+    },
+    {
+      "path": "tests/const-phase-d05.test.mjs",
+      "sha256": "e84f5b06200dbb9a8f5252cffc41f4dd4b59e9d51961707e8163bd468bc732ff"
+    }
+  ]
+}

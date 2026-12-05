@@ -1,4 +1,4 @@
-/** DIR-CONSTITUCIONAL — Fase D04: somente módulos publicados. */
+/** DIR-CONSTITUCIONAL — Fase D05: somente módulos publicados. */
 import { CONST_01_LESSONS } from './constitucional/const-01-lessons.js';
 import { CONST_02_LESSONS } from './constitucional/const-02-lessons.js';
 import { CONST_03_LESSONS } from './constitucional/const-03-lessons.js';
@@ -15,5 +15,9 @@ import { CONST_13_LESSONS } from './constitucional/const-13-lessons.js';
 import { CONST_14_LESSONS } from './constitucional/const-14-lessons.js';
 import { CONST_15_LESSONS } from './constitucional/const-15-lessons.js';
 import { CONST_16_LESSONS } from './constitucional/const-16-lessons.js';
-export const LESSONS = Object.freeze({...CONST_01_LESSONS, ...CONST_02_LESSONS, ...CONST_03_LESSONS, ...CONST_04_LESSONS, ...CONST_05_LESSONS, ...CONST_06_LESSONS, ...CONST_07_LESSONS, ...CONST_08_LESSONS, ...CONST_09_LESSONS, ...CONST_10_LESSONS, ...CONST_11_LESSONS, ...CONST_12_LESSONS, ...CONST_13_LESSONS, ...CONST_14_LESSONS, ...CONST_15_LESSONS, ...CONST_16_LESSONS});
+import { CONST_17_LESSONS } from './constitucional/const-17-lessons.js';
+import { CONST_18_LESSONS } from './constitucional/const-18-lessons.js';
+import { CONST_19_LESSONS } from './constitucional/const-19-lessons.js';
+import { CONST_20_LESSONS } from './constitucional/const-20-lessons.js';
+export const LESSONS = Object.freeze({...CONST_01_LESSONS, ...CONST_02_LESSONS, ...CONST_03_LESSONS, ...CONST_04_LESSONS, ...CONST_05_LESSONS, ...CONST_06_LESSONS, ...CONST_07_LESSONS, ...CONST_08_LESSONS, ...CONST_09_LESSONS, ...CONST_10_LESSONS, ...CONST_11_LESSONS, ...CONST_12_LESSONS, ...CONST_13_LESSONS, ...CONST_14_LESSONS, ...CONST_15_LESSONS, ...CONST_16_LESSONS, ...CONST_17_LESSONS, ...CONST_18_LESSONS, ...CONST_19_LESSONS, ...CONST_20_LESSONS});
 export const getLesson = id => LESSONS[id] || null;
