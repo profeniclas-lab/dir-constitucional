@@ -1,6 +1,11 @@
 # Testes ativos do DIR-CONSTITUCIONAL
-Na Fase D — Lote 06 execute na raiz:
+Na Fase E01 execute a partir da raiz (Node.js 22 ou superior):
 ```sh
 node --test tests/const-phase-*.test.mjs
 ```
-As suítes B/C/D01 preservam isolamento, matriz e fluxos, com expectativas cumulativas dos 23 módulos publicados. D02–D06 testam os lotes específicos, as atualizações normativas, sorteios, retomada e filtros. As suítes históricas PT-* e C03-* permanecem como referência, não como CI constitucional.
+As suítes B/C/D01–D06 preservam isolamento, matriz, fluxos e distribuição da produção autoral. A auditoria E01 verifica o banco completo e aceita questões reais adicionais sem alterar as metas da Opção A. Os testes históricos PT-* e C03-* ficam preservados como referência, não como CI constitucional.
+Para inspeção de contagens, erros e avisos estruturais, na raiz:
+```sh
+node --input-type=module -e "import {auditData} from './tests/const-audit-data.mjs'; const r=auditData(); console.log(JSON.stringify(r,null,2)); if(r.errors.length) process.exitCode=1"
+```
+A auditoria não faz leitura/escrita de progresso, autenticação Drive nem alteração de gabaritos. Sucesso técnico não substitui auditoria de mérito jurídico e homologação visual.

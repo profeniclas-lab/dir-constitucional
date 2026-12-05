@@ -1,3 +1,4 @@
+import {authorQuestions,verifyRealBankScope} from './const-audit-data.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {MODULES,PENDING_MODULES,ALL_PLANNED_MODULES,validateCatalog} from '../js/data/modules.js';
@@ -23,9 +24,9 @@ test('catálogo completo: todos os módulos publicados',()=>{
  assert.deepEqual(MODULES.map(m=>m.id),['CONST-01','CONST-02','CONST-03','CONST-04','CONST-05','CONST-06','CONST-07','CONST-08','CONST-09','CONST-10','CONST-11','CONST-12','CONST-13','CONST-14','CONST-15','CONST-16','CONST-17','CONST-18','CONST-19','CONST-20','CONST-21','CONST-22','CONST-23']);
  assert.equal(ALL_PLANNED_MODULES.length,23);assert.equal(PENDING_MODULES.length,0);
  assert.equal(Object.keys(LESSONS).length,155);assert.equal(Object.keys(DIAGNOSTICS).length,23);
- assert.equal(QUESTIONS.length,620);assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,620);
- assert.equal(new Set(QUESTIONS.map(q=>q.stem)).size,620);
- assert.equal(new Set(QUESTIONS.map(q=>q.newExample)).size,620);
+ assert.equal(authorQuestions(QUESTIONS).length,MODULES.reduce((n,m)=>n+4*m.subtopics.length,0));assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,QUESTIONS.length);
+ assert.equal(new Set(authorQuestions(QUESTIONS).map(q=>q.stem)).size,authorQuestions(QUESTIONS).length);
+ assert.equal(new Set(authorQuestions(QUESTIONS).map(q=>q.newExample)).size,authorQuestions(QUESTIONS).length);
  assert.equal(new Set(Object.values(LESSONS).map(l=>l.id)).size,155);
  for(const m of PENDING_MODULES){assert.equal(questionsForModule(m.id).length,0);assert.equal(getDiagnosticCards(m),null);for(const t of m.subtopics)assert.equal(getLesson(t.id),null);}
 });
@@ -33,7 +34,7 @@ test('Opção A: quatro questões por subtópico, duas médias e duas difíceis,
  for(const m of MODULES){
   assert.equal(getDiagnosticCards(m).length,m.subtopics.length);
   for(const t of m.subtopics){
-   const q=QUESTIONS.filter(q=>q.subtopicId===t.id);
+   const q=authorQuestions(QUESTIONS).filter(q=>q.subtopicId===t.id);
    assert.equal(q.length,4);
    assert.equal(q.filter(q=>q.difficulty==='media').length,2);
    assert.equal(q.filter(q=>q.difficulty==='dificil').length,2);
@@ -60,8 +61,8 @@ test('Opção A: quatro questões por subtópico, duas médias e duas difíceis,
    assert.ok(filled(card.question)&&filled(card.answer));
   }
  }
- assert.equal(QUESTIONS.filter(q=>q.type==='ce'&&q.answer===0).length,76);
- assert.equal(QUESTIONS.filter(q=>q.type==='ce'&&q.answer===1).length,79);
+ assert.equal(authorQuestions(QUESTIONS).filter(q=>q.type==='ce'&&q.answer===0).length,76);
+ assert.equal(authorQuestions(QUESTIONS).filter(q=>q.type==='ce'&&q.answer===1).length,79);
 });
 for(const m of MODULES){
  test(m.id+' diagnóstico, aulas e nota parcial',()=>{
@@ -85,7 +86,7 @@ for(const m of MODULES){
   const a=s.progress.exercises[m.id],picked=a.ids.map(id=>pool.find(q=>q.id===id));
   assert.equal(a.ids.length,2*m.subtopics.length+6);
   assert.equal(new Set(a.ids).size,a.ids.length);
-  assert.deepEqual(picked.filter(q=>q.difficulty==='media').map(q=>q.id),pool.filter(q=>q.difficulty==='media').map(q=>q.id));
+  assert.deepEqual(picked.filter(q=>q.difficulty==='media').map(q=>q.id),authorQuestions(pool).filter(q=>q.difficulty==='media').map(q=>q.id));
   assert.equal(picked.filter(q=>q.difficulty==='dificil').length,6);
   assert.equal(new Set(picked.filter(q=>q.difficulty==='dificil').map(q=>q.subtopicId)).size,Math.min(6,m.subtopics.length));
   for(let i=0;i<a.ids.length;i++){
@@ -116,7 +117,7 @@ for(const m of MODULES){
 test('banco autoral filtra por subtópico e origem; avaliação alimenta revisão',()=>{
  const s=createInitialState(),n=node();
  assert.ok(updateBankFilter(s,'moduleId','CONST-01'));assert.ok(updateBankFilter(s,'subtopicId','CONST-01-001'));
- assert.ok(updateBankFilter(s,'origem','real'));assert.equal(startBankSession(s),false);
+ assert.ok(updateBankFilter(s,'origem','real'));verifyRealBankScope(assert,s,QUESTIONS.filter(q=>q.subtopicId==='CONST-01-001'),startBankSession);
  assert.ok(updateBankFilter(s,'origem','autoral'));assert.ok(updateBankFilter(s,'situation','nao-respondidas'));
  assert.ok(startBankSession(s));const a=s.progress.questionBank.session;
  assert.equal(a.ids.length,4);assert.ok(a.ids.every(id=>id.startsWith('Q-CONST-01-001-')));

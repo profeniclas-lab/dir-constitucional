@@ -1,3 +1,4 @@
+import {authorQuestions,verifyRealBankScope} from './const-audit-data.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {MODULES,PENDING_MODULES} from '../js/data/modules.js';
@@ -13,14 +14,14 @@ const q=id=>QUESTIONS.find(x=>x.id===id);
 test('D05: quatro módulos, 26 subtópicos, 104 autorais e equilíbrio C/E',()=>{
  assert.deepEqual(mods.map(m=>m.id),['CONST-17','CONST-18','CONST-19','CONST-20']);
  assert.deepEqual(mods.map(m=>m.subtopics.length),[6,7,6,7]);
- const qs=mods.flatMap(m=>questionsForModule(m.id));
+ const qs=authorQuestions(mods.flatMap(m=>questionsForModule(m.id)));
  assert.equal(qs.length,104);assert.equal(qs.filter(q=>q.difficulty==='media').length,52);
  assert.equal(qs.filter(q=>q.difficulty==='dificil').length,52);
  assert.equal(qs.filter(q=>q.type==='ce'&&q.answer===0).length,13);
  assert.equal(qs.filter(q=>q.type==='ce'&&q.answer===1).length,13);
  assert.deepEqual([...new Set(qs.map(q=>q.type))].sort(),['afirmacoes','associacao','ce','classica','lacunas','vf']);
  for(const m of mods)assert.deepEqual(getDiagnosticCards(m).map(c=>c.subtopicId),m.subtopics.map(t=>t.id));
- assert.equal(QUESTIONS.length,620);assert.equal(PENDING_MODULES.length,0);
+ assert.equal(authorQuestions(QUESTIONS).length,MODULES.reduce((n,m)=>n+4*m.subtopics.length,0));assert.equal(PENDING_MODULES.length,0);
 });
 test('D05: 200 sorteios com todas as médias e seis difíceis distintas',()=>{
  for(const m of mods)for(let i=0;i<50;i++){
@@ -68,7 +69,7 @@ test('D05: retomada, revisão, filtro autoral e progresso anterior',()=>{
   assert.ok(assessExercise(s,m.id,item.id,'desconhecimento'));assert.equal(s.progress.reviewSchedule[item.id].intervalDays,1);
   const restored=JSON.parse(JSON.stringify(s));assert.ok(validateStateForSaving(restored));assert.ok(nextExercise(restored,m.id));
   assert.equal(JSON.stringify(restored.progress.exercises['CONST-01']),before);
-  assert.ok(updateBankFilter(restored,'moduleId',m.id));assert.ok(updateBankFilter(restored,'origem','real'));assert.equal(startBankSession(restored),false);
+  assert.ok(updateBankFilter(restored,'moduleId',m.id));assert.ok(updateBankFilter(restored,'origem','real'));verifyRealBankScope(assert,restored,questionsForModule(m.id),startBankSession);
   assert.ok(updateBankFilter(restored,'origem','autoral'));assert.ok(startBankSession(restored));
   assert.equal(restored.progress.questionBank.session.ids.length,4*m.subtopics.length);
  }

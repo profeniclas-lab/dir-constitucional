@@ -1,3 +1,4 @@
+import {authorQuestions,verifyRealBankScope} from './const-audit-data.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {ALL_PLANNED_MODULES as catalog,MODULES,PENDING_MODULES,validateCatalog,getModuleById,getSubtopicById} from '../js/data/modules.js';
@@ -48,7 +49,7 @@ test('validador rejeita dados inválidos',()=>{
 test('catálogo completo entra no motor pedagógico',()=>{
  assert.equal(MODULES.length,23);assert.equal(PENDING_MODULES.length,0);
  for(const m of PENDING_MODULES){assert.equal(m.status,'planejado');assert.equal(getModuleById(m.id),null);assert.deepEqual(questionsForModule(m.id),[]);for(const t of m.subtopics)assert.equal(getSubtopicById(t.id),null);}
- assert.equal(QUESTIONS.length,620);assert.equal(Object.keys(LESSONS).length,155);assert.equal(Object.keys(DIAGNOSTICS).length,23);
+ assert.equal(authorQuestions(QUESTIONS).length,MODULES.reduce((n,m)=>n+4*m.subtopics.length,0));assert.equal(Object.keys(LESSONS).length,155);assert.equal(Object.keys(DIAGNOSTICS).length,23);
  const s=createInitialState();
  assert.equal(startBankSession(s),true);assert.equal(startSimulado(s,'modulo:CONST-99',20).ok,false);
 });

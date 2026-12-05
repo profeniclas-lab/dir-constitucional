@@ -1,3 +1,4 @@
+import {authorQuestions,verifyRealBankScope} from './const-audit-data.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {MODULES} from '../js/data/modules.js';
@@ -9,7 +10,7 @@ import {createExerciseSession,answerExercise,assessExercise,nextExercise,exercis
 import {validateStateForSaving} from '../js/core/storage-safety.js';
 import {startBankSession,updateBankFilter} from '../js/features/banco-questoes.js';
 test('D02: 25 subtópicos, 100 autorais, 50 médias e 50 difíceis, 25 C/E',()=>{
- const mods=MODULES.slice(4,8),qs=mods.flatMap(m=>questionsForModule(m.id));
+ const mods=MODULES.slice(4,8),qs=authorQuestions(mods.flatMap(m=>questionsForModule(m.id)));
  assert.deepEqual(mods.map(m=>m.id),['CONST-05','CONST-06','CONST-07','CONST-08']);
  assert.equal(mods.reduce((n,m)=>n+m.subtopics.length,0),25);
  assert.equal(qs.length,100);assert.equal(qs.filter(q=>q.difficulty==='media').length,50);
@@ -40,7 +41,7 @@ test('exercícios D02: erro, autoavaliação, retomada e agendamento em estado t
 });
 test('Banco D02 distingue seus quatro módulos e origem real/autoral sem conteúdo de outra área',()=>{
  for(const m of MODULES.slice(4,8)){
-  const s=createInitialState();assert.ok(updateBankFilter(s,'moduleId',m.id));assert.ok(updateBankFilter(s,'origem','real'));assert.equal(startBankSession(s),false);
+  const s=createInitialState();assert.ok(updateBankFilter(s,'moduleId',m.id));assert.ok(updateBankFilter(s,'origem','real'));verifyRealBankScope(assert,s,questionsForModule(m.id),startBankSession);
   assert.ok(updateBankFilter(s,'origem','autoral'));assert.ok(startBankSession(s));assert.equal(s.progress.questionBank.session.ids.length,m.subtopics.length*4);
   assert.ok(s.progress.questionBank.session.ids.every(id=>id.startsWith('Q-'+m.id+'-')));
  }
