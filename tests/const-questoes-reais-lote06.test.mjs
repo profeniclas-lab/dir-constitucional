@@ -1,0 +1,58 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { QUESTIONS } from '../js/data/questions.js';
+import { CONST_REAL_LOTE_06 as lote } from '../js/data/constitucional/questoes-reais-lote-06.js';
+import { CONST_REAL_LOTE_05 as anterior } from '../js/data/constitucional/questoes-reais-lote-05.js';
+import { MODULES } from '../js/data/modules.js';
+import { auditData,isReal,authorQuestions } from './const-audit-data.mjs';
+import { createInitialState } from '../js/core/state.js';
+import { validateStateForSaving } from '../js/core/storage-safety.js';
+import { exercisePool } from '../js/features/exercises.js';
+import { startBankSession,updateBankFilter,answerBankQuestion,assessBankQuestion,renderQuestionBank,nextBankQuestion } from '../js/features/banco-questoes.js';
+import { beginReview,answerReview,assessReview,renderReviewQuestion } from '../js/features/review-errors.js';
+const expected={UFMG:{13:'B',16:'C',17:'D',18:'A',20:'C',22:'A',32:'C'},IFES:{21:'C',22:'E',24:'C',28:'B',29:'C',30:'C',39:'E'}};
+const node=()=>({innerHTML:'',querySelector:()=>null,querySelectorAll:()=>[]});
+test('F06: 14 questões cumulativas, classificação, gabaritos e metadados',()=>{
+ assert.deepEqual(auditData().errors,[]);
+ assert.equal(lote.length,14);assert.equal(anterior.length,41);
+ assert.equal(authorQuestions(QUESTIONS).length,620);
+ assert.ok(QUESTIONS.filter(isReal).length>=125);
+ assert.ok(anterior.every(q=>QUESTIONS.includes(q)));
+ assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,QUESTIONS.length);
+ for(const q of lote){
+  const origem=q.fonte.identificacao.split('-')[0],letra=expected[origem][q.numeroQuestao];
+  assert.ok(QUESTIONS.includes(q));assert.ok(isReal(q));
+  assert.equal(q.options.length,origem==='UFMG'?4:5);
+  assert.equal(q.answer,letra.charCodeAt(0)-65);
+  assert.equal(q.fonte.gabaritoInformado,letra);
+  assert.equal(q.fonte.gabaritoPDFConferido,origem==='UFMG');
+  assert.equal(q.fonte.gabaritoPreliminarConferido,origem==='IFES');
+  assert.equal(q.optionComments.length,q.options.length);
+  assert.equal(q.topic,MODULES.find(m=>m.id===q.moduleId).subtopics.find(t=>t.id===q.subtopicId).title);
+  for(const k of ['concept','trap','examTip','newExample','challenge','legalBasis','observacaoTecnicaGabarito'])assert.ok(q[k]?.trim());
+ }
+ for(const m of MODULES)assert.equal(exercisePool(m.id).length,4*m.subtopics.length);
+ assert.ok(!lote.some(q=>/UFMG2026-009$|IFES2026-050$/.test(q.id)));
+});
+test('F06: filtro real, permutação de alternativas e autoavaliação',()=>{
+ const s=createInitialState(),v=node();updateBankFilter(s,'origem','real');assert.ok(startBankSession(s));
+ const session=s.progress.questionBank.session;
+ assert.ok(lote.every(q=>session.ids.includes(q.id)));
+ for(let i=0;i<session.ids.length;i++){
+  const q=QUESTIONS.find(x=>x.id===session.ids[i]);assert.ok(isReal(q));
+  assert.deepEqual([...session.orders[q.id]].sort((a,b)=>a-b),q.options.map((_,i)=>i));
+  renderQuestionBank(v,s);assert.doesNotMatch(v.innerHTML,/Observação técnica sobre o gabarito/);
+  assert.ok(answerBankQuestion(s,q.id,q.answer));renderQuestionBank(v,s);
+  if(lote.includes(q))assert.match(v.innerHTML,/Gabarito (oficial definitivo conferido|definitivo informado no TXT)/);
+  assert.ok(assessBankQuestion(s,q.id,'seguro'));
+  if(i<session.ids.length-1)assert.ok(nextBankQuestion(s));
+ }
+ assert.ok(validateStateForSaving(s));
+});
+test('F06: atualização do STF aparece em revisão sem alterar resposta oficial informada',()=>{
+ const s=createInitialState(),v=node(),q=lote.find(x=>x.id.endsWith('IFES2026-021'));
+ assert.equal(q.answer,2);assert.equal(q.revisao.situacaoJuridica,'ATUALIZACAO_JURISPRUDENCIAL');
+ assert.ok(beginReview(s,q.id));assert.ok(answerReview(s,q.id,0));
+ renderReviewQuestion(v,s,'erros',q.id);assert.match(v.innerHTML,/Informativo STF 1225/);
+ assert.ok(assessReview(s,q.id,'desconhecimento'));assert.ok(s.progress.errors.some(e=>e.questionId===q.id));assert.ok(validateStateForSaving(s));
+});
