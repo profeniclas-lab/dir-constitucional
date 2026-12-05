@@ -9,6 +9,7 @@ import {QUESTIONS} from '../js/data/questions.js';
 import {MODULES,ALL_PLANNED_MODULES} from '../js/data/modules.js';
 import {LESSONS} from '../js/data/lessons.js';
 import {DIAGNOSTICS} from '../js/data/diagnostics.js';
+import {TEXTOS_BASE} from '../js/data/constitutional-texts.js';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const base=()=>({catalog:structuredClone(ALL_PLANNED_MODULES),modules:structuredClone(MODULES),lessons:structuredClone(LESSONS),diagnostics:structuredClone(DIAGNOSTICS),questions:structuredClone(QUESTIONS)});
 const fixture=()=>({id:'Q-REAL-CONST-01-E01-FIXTURE-0001',moduleId:'CONST-01',subtopicId:'CONST-01-001',type:'classica',difficulty:'media',tipo:'REAL',origem:'REAL',stem:'Item fictício apenas para testar a estrutura de importação.',options:['A','B','C','D','E'],answer:1,explanation:'Texto sintético para teste, não publicado.'});
@@ -37,7 +38,7 @@ test('E01: rejeita órfãos, ID duplicado, gabarito inválido, comentário incoe
 });
 test('E01: contexto compartilhado válido, ausência e imagem inválida não passam silenciosamente',()=>{
  const d=base(),q=fixture();q.textoBaseId='TXT-TESTE-CONST';q.imagens=[{src:'assets/questoes-reais/fixture.png',alt:'Descrição',obrigatoria:true}];d.questions.push(q);
- d.texts={'TXT-TESTE-CONST':{id:'TXT-TESTE-CONST',blocos:[{tipo:'paragrafo',texto:'Teste sintético'}]}};
+ d.texts={...structuredClone(TEXTOS_BASE),'TXT-TESTE-CONST':{id:'TXT-TESTE-CONST',blocos:[{tipo:'paragrafo',texto:'Teste sintético'}]}};
  d.assetExists=()=>true;assert.deepEqual(auditData(d).errors,[]);
  d.assetExists=()=>false;assert.match(auditData(d).errors.join('\n'),/imagem local ausente/);
  delete d.texts[q.textoBaseId];assert.match(auditData(d).errors.join('\n'),/texto-base inexistente/);
