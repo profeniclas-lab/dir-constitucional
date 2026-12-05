@@ -10,3 +10,25 @@ Para inspeção de contagens, erros e avisos estruturais, na raiz:
 node --input-type=module -e "import {auditData} from './tests/const-audit-data.mjs'; const r=auditData(); console.log(JSON.stringify(r,null,2)); if(r.errors.length) process.exitCode=1"
 ```
 A auditoria não faz leitura/escrita de progresso, autenticação Drive nem alteração de gabaritos. Sucesso técnico não substitui auditoria de mérito jurídico e homologação visual.
+
+## E04 — homologação de navegador em perfil descartável
+A suíte Node possui quatro testes E04 adicionais (auditoria do Dashboard,
+recuperação sem/com cópia e Drive desativado). Execute todos os testes
+constitucionais com o comando acima. O workflow `.github/workflows/const-ci.yml`
+executa duas tarefas: contratos Node e navegador Chromium, sem credenciais.
+
+Para executar localmente, se houver Python 3.12 e acesso à instalação de
+dependências (não é necessário para usar o aplicativo):
+
+```sh
+python -m pip install playwright==1.51.1
+python -m playwright install chromium
+python tests/const-browser-e04.py
+```
+
+O script usa somente servidor HTTP em 127.0.0.1, contexto novo, dados artificiais
+e pasta temporária. Não aponta para GitHub Pages, não autentica no Google
+Drive, não usa o progresso pessoal e não publica nada. No GitHub, consulte
+Actions → DIR-CONSTITUCIONAL - homologacao após o commit do ZIP.
+Os testes de navegador foram escritos e a sintaxe foi validada, mas a execução
+integral continua pendente de um ambiente com Chromium instalado.

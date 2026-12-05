@@ -61,7 +61,7 @@ function moduleCard(item) {
   </article>`;
 }
 const statsCard=(label,value,help)=>`<article class="stat-card"><div class="stat-label">${esc(label)}</div><div class="stat-value">${esc(value)}</div><div class="stat-hint">${esc(help)}</div></article>`;
-export function dashboardLayoutChecks(root) {
+export function dashboardLayoutChecks(root, navigationRoot = globalThis.document) {
   const checks=[
     ['Título do painel presente',!!root?.querySelector('#pageTitle')],
     ['Resumo principal com quatro indicadores',root?.querySelectorAll('[data-dashboard-summary-card]').length===4],
@@ -70,7 +70,7 @@ export function dashboardLayoutChecks(root) {
     ['Controles de backup ausentes do Dashboard',!root?.querySelector('[data-backup-export],[data-backup-restore],[data-backup-inspect]')],
     ['Ferramentas técnicas transferidas para Configurações',!root?.querySelector('#dashboard-technical-tools, [data-integration-report], [data-persistence-diagnostics]')],
     ['Navegação para estatísticas disponível',!!root?.querySelector('[data-nav="estatisticas"]')],
-    ['Navegação para Configurações disponível',!!root?.querySelector('[data-nav="configuracoes"]')]
+    ['Navegação para Configurações disponível',!!root?.querySelector('[data-nav="configuracoes"]') || !!navigationRoot?.querySelector('#sidebar [data-nav="configuracoes"]')]
   ];
   return {version:'CONST-B',generatedAt:new Date().toISOString(),readOnly:true,ok:checks.every(x=>x[1]),checks:checks.map(([name,passed])=>({name,passed}))};
 }

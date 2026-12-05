@@ -1,0 +1,34 @@
+{
+  "base": "bcc44fbeb4986ff714151b12d4fd7bb5a447e01b",
+  "branch": "nova-arquitetura",
+  "arquivos": [
+    {
+      "path": ".github/workflows/const-ci.yml",
+      "sha256": "6d395b1a18a4d1356ecbb05262d14b683f58604f7db404385dc32cf134983a17"
+    },
+    {
+      "path": "docs/FASE_E04_DIR_CONSTITUCIONAL.md",
+      "sha256": "1a6d0d1dc5066cb5729135e99cf1428b80afa56019adcf7ea32d3b2accac47b7"
+    },
+    {
+      "path": "js/core/recovery-manager.js",
+      "sha256": "1ab1137b3dd2e4f9730465620d91aad0db05cc88134f72b3cc2efea37618cf34"
+    },
+    {
+      "path": "js/features/dashboard.js",
+      "sha256": "cc27747d77e96e782eaf29a71b4dbd7b9b170c8d207cddf75b37130aefcb0caf"
+    },
+    {
+      "path": "tests/LEIA-ME-CONST.md",
+      "sha256": "562a13507ade28b6f4f48a9605d24004a9a06c9da50693d5036613ca91593ca4"
+    },
+    {
+      "path": "tests/const-browser-e04.py",
+      "sha256": "5409a86c21797012a84916b8b70c97cd6ca68c2018b8310c5d491156518fd818"
+    },
+    {
+      "path": "tests/const-phase-e04.test.mjs",
+      "sha256": "b9d544622940f770323fd4a2ed80757814b93cdfe3663f7e1934e3f65bde7ba6"
+    }
+  ]
+}
